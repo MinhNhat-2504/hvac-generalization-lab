@@ -4,6 +4,18 @@ Transferable HVAC control policies for the
 [NeurIPS 2026 Smart Buildings competition](https://www.kaggle.com/competitions/neurips-2026-smart-buildings/).
 Lower competition scores are better.
 
+## Paper
+
+**[Beyond Static Cooling Equivalence: Comfort-Aware Airflow Allocation for
+Building Control](https://openreview.net/forum?id=ZbhwlwqANr)**
+
+Nhat Trinh Ngoc Minh · [ORCID](https://orcid.org/0009-0006-9477-9642)
+
+Publicly available on OpenReview since 1 December 2026, associated with the
+Smart Buildings Challenge (SB26). The study examines airflow allocation,
+controller memory and morning comfort regressions on the Round One simulator.
+See the OpenReview record for the manuscript and citation metadata.
+
 This repository publishes source code, tests and execution tools. Research
 notes, paper files, experiment plans/results and generated submission notebooks
 are maintained locally and are excluded from new commits. Earlier Git history
