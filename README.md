@@ -37,6 +37,41 @@ has not been rewritten.
 
 ## Environment and checks
 
+### Round Two research tools
+
+The source tree also includes research controllers, diagnostic scripts and
+packaging helpers under `reports/scripts/`. Earlier variants are retained for
+comparison; their presence does not mean they passed evaluation or were submitted.
+
+- `elreyleon_guards.py`: adaptive discomfort pricing and deferred occupancy
+  release around an independently obtained public controller.
+- `elreyleon_adaptive_readiness.py`: experimental per-room morning feedback.
+- `run_round2_two_track.py`: separate M1/R2 attribution, public-controller
+  comparisons and a generated cold-climate cohort.
+- `launch_round2_two_track.py`: Windows single-instance launcher with one worker
+  and a 1.5 GiB available-memory gate.
+- `lock_round2_two_track_inputs.py`: checks pinned simulator and scenario inputs
+  before queued jobs start.
+- `public_notebook_adapters_20261212.py`: an inference-only adapter for a pinned
+  public notebook. The Avik adapter evaluates the competition-rerun branch with
+  an empty residual actor state, not an interactively trained neural model.
+
+These schedulers require local frozen protocols, notebook snapshots and matched
+reference results. Those files are not included in this source-only release.
+The adapters do not distribute the downloaded notebooks or grant their licenses.
+Obtain upstream materials separately and retain their attribution and terms.
+Do not edit a source or input file while an evaluation that pins its hash is active.
+
+Lightweight controller tests using synthetic fixtures can be run separately:
+
+```powershell
+python -m unittest discover -s reports/scripts -p "test_round2_state_machine*.py" -q
+```
+
+Some other research tests need local experiment fixtures and are not standalone.
+
+### Project environment
+
 Use the project Python environment with the dependencies declared in
 `environment.yml` and `pyproject.toml`. Run from the repository root:
 
