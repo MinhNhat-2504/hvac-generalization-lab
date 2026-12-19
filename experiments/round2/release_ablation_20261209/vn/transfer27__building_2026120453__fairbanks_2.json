@@ -1,0 +1,77 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "cohort": "transfer27",
+    "building": "building_2026120453",
+    "weather": "fairbanks_2",
+    "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+  },
+  "means": {
+    "loss": 0.00685348551256429,
+    "comfort": 7.271341867805133e-05,
+    "energy_carbon": 0.00678077210077137
+  },
+  "parity_max_abs_diff": null,
+  "audit": {
+    "occupied_zone_steps": 95002,
+    "released_steps": 8056,
+    "false_release_steps": 156,
+    "false_release_comfort_k": 58.005645751953125,
+    "max_false_gap_k": 0.8916015625,
+    "cool_released_steps": 2117
+  },
+  "events": [
+    {
+      "zone": "VAV_29",
+      "start_step": 3000,
+      "hour": 15.999999970313862,
+      "steps": 28,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9394759875899977
+    },
+    {
+      "zone": "VAV_14",
+      "start_step": 4740,
+      "hour": 16.999999991996276,
+      "steps": 23,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9464560453748755
+    },
+    {
+      "zone": "VAV_37",
+      "start_step": 5023,
+      "hour": 16.58333325354517,
+      "steps": 6,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9302806854876093
+    },
+    {
+      "zone": "VAV_33",
+      "start_step": 5584,
+      "hour": 15.33333324545912,
+      "steps": 43,
+      "max_gap_k": 0.8916015625,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9595604227633354
+    },
+    {
+      "zone": "VAV_43",
+      "start_step": 7299,
+      "hour": 14.250000073180521,
+      "steps": 56,
+      "max_gap_k": 0.7518310546875,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9626348909789849
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

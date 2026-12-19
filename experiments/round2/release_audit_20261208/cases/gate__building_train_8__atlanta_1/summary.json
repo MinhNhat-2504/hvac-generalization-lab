@@ -1,0 +1,36 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "gate",
+    "task": {
+      "building": "building_train_8",
+      "weather": "atlanta_1",
+      "scenarios": "smart_buildings/training_scenarios",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/public_rescan_20261208/elreyleon/jobs/bench__building_train_8__atlanta_1__nb.csv",
+    "trace_sha256": "4533a5c217aa74095e5e702a631da30df027aeff9c669fbee2a6b6a19496b475"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 64891,
+    "released_steps": 10144,
+    "false_release_steps": 0,
+    "false_release_people_steps": 0.0,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0
+  },
+  "false_release_rate": 0.0,
+  "events": [],
+  "n_zones": 30,
+  "occupancy_stats": {
+    "departures_seen": 940,
+    "departures_credited": 805,
+    "released_zone_steps": 10144,
+    "ahu_on_steps": 9708,
+    "ahu_off_steps": 16212,
+    "shortfall_k": 100.98659116276104
+  }
+}

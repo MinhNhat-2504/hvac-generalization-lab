@@ -1,0 +1,17 @@
+{
+ "locked_at_local": "2026-12-19 20:22:00",
+ "locked_before_results": true,
+ "plan_sha256": {
+  "plan.json": "2c3eb492fe1c663370d41d2883f744ca29da887401300ff1cbd3159301297c59",
+  "plan_v2.json": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017"
+ },
+ "scope": "OptSplitV4 on 48 cases (P6 18, P7 18, P5 12) vs unchanged elreyleon and M1+R2 on the same cases; Hot Loop Full is the per-case reference. Fused (6 cases) stays descriptive.",
+ "switch_kaggle_base_to_optsplit_if_all": [
+  "pooled loss vs M1+R2 <= -1% over all 48 cases",
+  "pooled loss vs M1+R2 <= 0% in each of P5, P6, P7 separately",
+  "cases above +3% vs Hot Loop Full <= the number for M1+R2 on the same 48 cases"
+ ],
+ "graft_M1_candidate_if": "OptSplitV4 meets the pooled conditions but fails the tail condition; the M1 graft then needs its own locked protocol on unexposed cases.",
+ "otherwise": "Keep elreyleon (best public) + M1+R2 as final Kaggle selections.",
+ "public_leaderboard": "Context only; a public score alone does not trigger a switch."
+}

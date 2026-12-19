@@ -1,0 +1,3234 @@
+{
+  "status": "complete_verified",
+  "task": {
+    "building": "building_2026120457",
+    "weather": "phoenix_8",
+    "scenarios": "smart_buildings/holdout_structural_transfer_20261204",
+    "group": "bench",
+    "arm": "nb",
+    "steps": 8640
+  },
+  "steps": 8640,
+  "means": {
+    "loss": 0.001129001220926882,
+    "comfort": 3.6469108541518614e-05,
+    "energy": 0.0007836425233717504,
+    "carbon": 0.00030888958924096957
+  },
+  "seconds": 422.37051083700044,
+  "controller_seconds": 8.578487898007552,
+  "trace_sha256": "ed7639b955a64c99ded9c02ce02f7d73efb7957e27790443bb1ee76a0e6bcb49",
+  "cached_reference_steps_checked": 0,
+  "by_occupancy_hour": {
+    "empty:6": {
+      "steps": 123,
+      "loss": 0.0233568029361777,
+      "comfort": 0.0,
+      "energy": 0.010669321892783044,
+      "carbon": 0.012687481939792633,
+      "fan_kwh": 1.5634189351399739,
+      "fan_cost_usd": 0.2659021785481771,
+      "fan_carbon_kg": 0.14024904837407123,
+      "fan_weighted_energy": 0.006598431579501436,
+      "fan_weighted_carbon": 0.0015184840588266552,
+      "cooling_kwh": 0.0018478814115126928,
+      "cooling_cost_usd": 0.00029621554483970006,
+      "cooling_carbon_kg": 0.00016576721929595129,
+      "cooling_weighted_energy": 7.726263705639002e-06,
+      "cooling_weighted_carbon": 1.7947706804081281e-06,
+      "pump_kwh": 0.004273343799570178,
+      "pump_cost_usd": 0.0007691901993451707,
+      "pump_carbon_kg": 0.0003833472831843991,
+      "pump_weighted_energy": 1.785259900444884e-05,
+      "pump_weighted_carbon": 4.150521841384811e-06,
+      "boiler_gas_kwh": 5.688365946451823,
+      "boiler_gas_cost_usd": 0.1742974023302176,
+      "boiler_gas_carbon_kg": 1.031033186167167,
+      "boiler_gas_weighted_energy": 0.004045311557791984,
+      "boiler_gas_weighted_carbon": 0.011163052266424806,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:7": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:8": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:9": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:10": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:11": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:12": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:13": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:14": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:15": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:16": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:17": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:18": {
+      "steps": 120,
+      "loss": 0.0,
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:19": {
+      "steps": 360,
+      "loss": 0.028712170314975083,
+      "comfort": 0.0,
+      "energy": 0.023110335413366555,
+      "carbon": 0.005601835006382317,
+      "fan_kwh": 4.073825236002604,
+      "fan_cost_usd": 0.6518120377604167,
+      "fan_carbon_kg": 0.37668034523361,
+      "fan_weighted_energy": 0.01664294881412649,
+      "fan_weighted_carbon": 0.004058149723147491,
+      "cooling_kwh": 1.549648008505503,
+      "cooling_cost_usd": 0.24794368136088055,
+      "cooling_carbon_kg": 0.14328595681419068,
+      "cooling_weighted_energy": 0.006467386375813934,
+      "cooling_weighted_carbon": 0.0015436851785187013,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:20": {
+      "steps": 360,
+      "loss": 0.0004495325902098557,
+      "comfort": 0.0,
+      "energy": 0.00012710298324236646,
+      "carbon": 0.0003224296073312871,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.16490036646525064,
+      "boiler_gas_cost_usd": 0.0050527173864617575,
+      "boiler_gas_carbon_kg": 0.029888680130161313,
+      "boiler_gas_weighted_energy": 0.0001271029840172532,
+      "boiler_gas_weighted_carbon": 0.0003224296085950667,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:21": {
+      "steps": 360,
+      "loss": 0.0005003720689273905,
+      "comfort": 0.0,
+      "energy": 0.00014128827242529952,
+      "carbon": 0.0003590837935917079,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.1833040199279785,
+      "boiler_gas_cost_usd": 0.0056166243189859945,
+      "boiler_gas_carbon_kg": 0.033224396862420506,
+      "boiler_gas_weighted_energy": 0.0001412882725164458,
+      "boiler_gas_weighted_carbon": 0.0003590837966159996,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:22": {
+      "steps": 360,
+      "loss": 0.0005731295041186968,
+      "comfort": 0.0,
+      "energy": 0.00016163860782398846,
+      "carbon": 0.0004114909141208045,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.20970605405171708,
+      "boiler_gas_cost_usd": 0.006425609888360594,
+      "boiler_gas_carbon_kg": 0.03800984379395486,
+      "boiler_gas_weighted_energy": 0.0001616386052245279,
+      "boiler_gas_weighted_carbon": 0.00041149091415216573,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:23": {
+      "steps": 360,
+      "loss": 0.001007471844786778,
+      "comfort": 0.0,
+      "energy": 0.00028375859055813636,
+      "carbon": 0.0007237132445879983,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.3683125980695088,
+      "boiler_gas_cost_usd": 0.011277959239598415,
+      "boiler_gas_carbon_kg": 0.0667577499527753,
+      "boiler_gas_weighted_energy": 0.00028375859109221316,
+      "boiler_gas_weighted_carbon": 0.0007237132471210345,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:0": {
+      "steps": 360,
+      "loss": 0.0014574144188372884,
+      "comfort": 0.0,
+      "energy": 0.0004032138996990398,
+      "carbon": 0.0010542005096795036,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.5357261403401693,
+      "boiler_gas_cost_usd": 0.015860915691500273,
+      "boiler_gas_carbon_kg": 0.09710195064586143,
+      "boiler_gas_weighted_energy": 0.000403213900411622,
+      "boiler_gas_weighted_carbon": 0.0010542005235459955,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:1": {
+      "steps": 360,
+      "loss": 0.0015197724787867628,
+      "comfort": 0.0,
+      "energy": 0.0004199897084617988,
+      "carbon": 0.0010997827746905386,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.5584809176127115,
+      "boiler_gas_cost_usd": 0.016514604708834136,
+      "boiler_gas_carbon_kg": 0.10122632146389353,
+      "boiler_gas_weighted_energy": 0.0004199897083200394,
+      "boiler_gas_weighted_carbon": 0.0010997827768519427,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:2": {
+      "steps": 360,
+      "loss": 0.0015350720605056267,
+      "comfort": 0.0,
+      "energy": 0.0004243288225552532,
+      "carbon": 0.0011107432335847986,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.564132714589437,
+      "boiler_gas_cost_usd": 0.01668679958665706,
+      "boiler_gas_carbon_kg": 0.1022507264159198,
+      "boiler_gas_weighted_energy": 0.0004243288227559733,
+      "boiler_gas_weighted_carbon": 0.0011107432325317248,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:3": {
+      "steps": 360,
+      "loss": 0.001564967657031957,
+      "comfort": 0.0,
+      "energy": 0.00043263564148219306,
+      "carbon": 0.0011323320039082318,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.5750499725341798,
+      "boiler_gas_cost_usd": 0.017015151635869325,
+      "boiler_gas_carbon_kg": 0.10422951177342622,
+      "boiler_gas_weighted_energy": 0.0004326356437645033,
+      "boiler_gas_weighted_carbon": 0.0011323320044994744,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:4": {
+      "steps": 360,
+      "loss": 0.0016271172280539759,
+      "comfort": 0.0,
+      "energy": 0.00045007230510236686,
+      "carbon": 0.001177044882206246,
+      "fan_kwh": 0.0,
+      "fan_cost_usd": 0.0,
+      "fan_carbon_kg": 0.0,
+      "fan_weighted_energy": 0.0,
+      "fan_weighted_carbon": 0.0,
+      "cooling_kwh": 0.0,
+      "cooling_cost_usd": 0.0,
+      "cooling_carbon_kg": 0.0,
+      "cooling_weighted_energy": 0.0,
+      "cooling_weighted_carbon": 0.0,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.597943665822347,
+      "boiler_gas_cost_usd": 0.017704687684848223,
+      "boiler_gas_carbon_kg": 0.10837906153099,
+      "boiler_gas_weighted_energy": 0.00045007230586517074,
+      "boiler_gas_weighted_carbon": 0.0011770449104380896,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "empty:5": {
+      "steps": 360,
+      "loss": 0.904134435189917,
+      "comfort": 0.0,
+      "energy": 0.33704769176911215,
+      "carbon": 0.5670867428183556,
+      "fan_kwh": 30.312396657307936,
+      "fan_cost_usd": 4.849983465169271,
+      "fan_carbon_kg": 2.673446741010013,
+      "fan_weighted_energy": 0.12501683524247434,
+      "fan_weighted_carbon": 0.029024647486914634,
+      "cooling_kwh": 0.5174802614053091,
+      "cooling_cost_usd": 0.08279684182484943,
+      "cooling_carbon_kg": 0.045639938472416985,
+      "cooling_weighted_energy": 0.0021586111067961496,
+      "cooling_weighted_carbon": 0.000495496358751444,
+      "pump_kwh": 0.6079706407685895,
+      "pump_cost_usd": 0.09727530252297432,
+      "pump_carbon_kg": 0.05362087157172034,
+      "pump_weighted_energy": 0.0024498239227473432,
+      "pump_weighted_carbon": 0.0005821424722761949,
+      "boiler_gas_kwh": 272.88595369211816,
+      "boiler_gas_cost_usd": 8.195254559481773,
+      "boiler_gas_carbon_kg": 49.46138784740962,
+      "boiler_gas_weighted_energy": 0.20742242294743404,
+      "boiler_gas_weighted_carbon": 0.5369844569794071,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:6": {
+      "steps": 237,
+      "loss": 0.7269031978066778,
+      "comfort": 0.11396154098223403,
+      "energy": 0.28728115742560456,
+      "carbon": 0.3256604980240811,
+      "fan_kwh": 42.760467358907064,
+      "fan_cost_usd": 7.696884124603268,
+      "fan_carbon_kg": 3.8358975450046744,
+      "fan_weighted_energy": 0.1821255838490328,
+      "fan_weighted_carbon": 0.04153147091484124,
+      "cooling_kwh": 0.7483538840015728,
+      "cooling_cost_usd": 0.13470369912028315,
+      "cooling_carbon_kg": 0.06713230709903353,
+      "cooling_weighted_energy": 0.0032271120627165445,
+      "cooling_weighted_carbon": 0.000726845132597592,
+      "pump_kwh": 0.04726434831998578,
+      "pump_cost_usd": 0.00850758269759743,
+      "pump_carbon_kg": 0.00423992554069019,
+      "pump_weighted_energy": 0.0001979513218957421,
+      "pump_weighted_carbon": 4.5905903952930645e-05,
+      "boiler_gas_kwh": 144.3900961875916,
+      "boiler_gas_cost_usd": 4.367307302245251,
+      "boiler_gas_carbon_kg": 26.17113285690351,
+      "boiler_gas_weighted_energy": 0.10173051006559375,
+      "boiler_gas_weighted_carbon": 0.2833562758917766,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:7": {
+      "steps": 240,
+      "loss": 0.3996153131010942,
+      "comfort": 0.02426409260211811,
+      "energy": 0.20663255611434578,
+      "carbon": 0.16871866347501052,
+      "fan_kwh": 37.45429198710123,
+      "fan_cost_usd": 6.741772557678223,
+      "fan_carbon_kg": 3.5199348476361925,
+      "fan_weighted_energy": 0.15921059592464323,
+      "fan_weighted_carbon": 0.03781892698075933,
+      "cooling_kwh": 0.046653749644756305,
+      "cooling_cost_usd": 0.008397674936056136,
+      "cooling_carbon_kg": 0.004384495085477171,
+      "cooling_weighted_energy": 0.0002008877694280965,
+      "cooling_weighted_carbon": 4.7107945647492185e-05,
+      "pump_kwh": 0.008065435835399988,
+      "pump_cost_usd": 0.0014517784503719976,
+      "pump_carbon_kg": 0.0007579854577994754,
+      "pump_weighted_energy": 3.378845446264587e-05,
+      "pump_weighted_carbon": 8.14395661335793e-06,
+      "boiler_gas_kwh": 67.18862078984587,
+      "boiler_gas_cost_usd": 2.0232239773729144,
+      "boiler_gas_carbon_kg": 12.178136642271134,
+      "boiler_gas_weighted_energy": 0.04718728375097459,
+      "boiler_gas_weighted_carbon": 0.130844484449777,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:8": {
+      "steps": 240,
+      "loss": 0.3593047721660696,
+      "comfort": 0.025757848751888454,
+      "energy": 0.21179852378554662,
+      "carbon": 0.12174840000225227,
+      "fan_kwh": 40.190226145426436,
+      "fan_cost_usd": 7.234240706176759,
+      "fan_carbon_kg": 3.9731528225919046,
+      "fan_weighted_energy": 0.17101951800209697,
+      "fan_weighted_carbon": 0.042318650553988216,
+      "cooling_kwh": 3.0168324658373984,
+      "cooling_cost_usd": 0.5430298438507322,
+      "cooling_carbon_kg": 0.29824008413281283,
+      "cooling_weighted_energy": 0.013035166450039968,
+      "cooling_weighted_carbon": 0.0031766001624309835,
+      "pump_kwh": 0.002621642112696894,
+      "pump_cost_usd": 0.0004718955802854411,
+      "pump_carbon_kg": 0.00025917208632260456,
+      "pump_weighted_energy": 1.0986189869666723e-05,
+      "pump_weighted_carbon": 2.7604810195243095e-06,
+      "boiler_gas_kwh": 39.49666318384805,
+      "boiler_gas_cost_usd": 1.188984308044846,
+      "boiler_gas_carbon_kg": 7.158887256684904,
+      "boiler_gas_weighted_energy": 0.027732853685847766,
+      "boiler_gas_weighted_carbon": 0.0762503889728093,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:9": {
+      "steps": 240,
+      "loss": 0.4280672883614898,
+      "comfort": 0.03311348160345489,
+      "energy": 0.29402222209610046,
+      "carbon": 0.1009315837873146,
+      "fan_kwh": 49.36098366292323,
+      "fan_cost_usd": 8.88497705932617,
+      "fan_carbon_kg": 4.974864118470059,
+      "fan_weighted_energy": 0.2102886574132188,
+      "fan_weighted_carbon": 0.05280741648140186,
+      "cooling_kwh": 16.82160059913745,
+      "cooling_cost_usd": 3.0278881078447406,
+      "cooling_carbon_kg": 1.6953709392696379,
+      "cooling_weighted_energy": 0.07272648075430124,
+      "cooling_weighted_carbon": 0.01799610143080857,
+      "pump_kwh": 0.0007361889026716037,
+      "pump_cost_usd": 0.0001325140024808887,
+      "pump_carbon_kg": 7.419705776787023e-05,
+      "pump_weighted_energy": 3.0791773718295577e-06,
+      "pump_weighted_carbon": 7.875903417533991e-07,
+      "boiler_gas_kwh": 15.658894170125329,
+      "boiler_gas_cost_usd": 0.4719241203423868,
+      "boiler_gas_carbon_kg": 2.8382209759464043,
+      "boiler_gas_weighted_energy": 0.011004004740065841,
+      "boiler_gas_weighted_carbon": 0.03012727856959955,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:10": {
+      "steps": 240,
+      "loss": 0.508128909918014,
+      "comfort": 0.02512633488823893,
+      "energy": 0.3764834242872892,
+      "carbon": 0.10651915087364613,
+      "fan_kwh": 56.671617950439426,
+      "fan_cost_usd": 10.200891231079098,
+      "fan_carbon_kg": 5.745747568256138,
+      "fan_weighted_energy": 0.24112410633536158,
+      "fan_weighted_carbon": 0.060925410358957655,
+      "cooling_kwh": 30.174481076439235,
+      "cooling_cost_usd": 5.431406593759058,
+      "cooling_carbon_kg": 3.059290656214574,
+      "cooling_weighted_energy": 0.1305463395363574,
+      "cooling_weighted_carbon": 0.03243938868232731,
+      "pump_kwh": 0.00014197020333245043,
+      "pump_cost_usd": 2.5554636599841085e-05,
+      "pump_carbon_kg": 1.4393888511805435e-05,
+      "pump_weighted_energy": 5.932062911621927e-07,
+      "pump_weighted_carbon": 1.5262653881416386e-07,
+      "boiler_gas_kwh": 6.844273943583169,
+      "boiler_gas_cost_usd": 0.20643225770627394,
+      "boiler_gas_carbon_kg": 1.2405449363635181,
+      "boiler_gas_weighted_energy": 0.00481238645591178,
+      "boiler_gas_weighted_carbon": 0.013154199417711896,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:11": {
+      "steps": 240,
+      "loss": 0.6144538057851605,
+      "comfort": 0.020325296644762136,
+      "energy": 0.4707238925620914,
+      "carbon": 0.12340462015708914,
+      "fan_kwh": 62.94242189534503,
+      "fan_cost_usd": 11.32963594116211,
+      "fan_carbon_kg": 6.406252081373495,
+      "fan_weighted_energy": 0.2670308697711696,
+      "fan_weighted_carbon": 0.06788198191985811,
+      "cooling_kwh": 46.885661136845755,
+      "cooling_cost_usd": 8.439419004632239,
+      "cooling_carbon_kg": 4.772002017080054,
+      "cooling_weighted_energy": 0.2018940253053197,
+      "cooling_weighted_carbon": 0.05056512771122545,
+      "pump_kwh": 7.038688771138983e-06,
+      "pump_cost_usd": 1.2669639788050166e-06,
+      "pump_carbon_kg": 7.16394654549893e-07,
+      "pump_weighted_energy": 2.9423479562930452e-08,
+      "pump_weighted_carbon": 7.591067034192091e-09,
+      "boiler_gas_kwh": 2.581233774820965,
+      "boiler_gas_cost_usd": 0.07689953897012922,
+      "boiler_gas_carbon_kg": 0.4678562715811204,
+      "boiler_gas_weighted_energy": 0.0017989673436094014,
+      "boiler_gas_weighted_carbon": 0.004957502540510817,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:12": {
+      "steps": 240,
+      "loss": 0.8974797403789125,
+      "comfort": 0.01610659610299763,
+      "energy": 0.7045848848298194,
+      "carbon": 0.17678825870389123,
+      "fan_kwh": 65.37816613769535,
+      "fan_cost_usd": 13.075633227539063,
+      "fan_carbon_kg": 6.707271380935013,
+      "fan_weighted_energy": 0.2851753799924203,
+      "fan_weighted_carbon": 0.07096982840449936,
+      "cooling_kwh": 95.22141889536378,
+      "cooling_cost_usd": 19.044283779072767,
+      "cooling_carbon_kg": 9.768947884891118,
+      "cooling_weighted_energy": 0.41859142828276397,
+      "cooling_weighted_carbon": 0.10336551418716723,
+      "pump_kwh": 1.166409216666516e-07,
+      "pump_cost_usd": 2.3328184333330323e-08,
+      "pump_carbon_kg": 1.1966415731100436e-08,
+      "pump_weighted_energy": 5.041521922450736e-10,
+      "pump_weighted_carbon": 1.2661698369131909e-10,
+      "boiler_gas_kwh": 1.2789978256225585,
+      "boiler_gas_cost_usd": 0.03755184592409973,
+      "boiler_gas_carbon_kg": 0.23182214640657062,
+      "boiler_gas_weighted_energy": 0.0008180745658261355,
+      "boiler_gas_weighted_carbon": 0.0024529166953944745,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:13": {
+      "steps": 240,
+      "loss": 1.0233572898432612,
+      "comfort": 0.009288419522778207,
+      "energy": 0.8104720428120347,
+      "carbon": 0.20359682997222978,
+      "fan_kwh": 68.25454630533852,
+      "fan_cost_usd": 13.650909261067712,
+      "fan_carbon_kg": 7.060275769722719,
+      "fan_weighted_energy": 0.2981543199897124,
+      "fan_weighted_carbon": 0.07459336694788211,
+      "cooling_kwh": 116.87683179219566,
+      "cooling_cost_usd": 23.37536635843913,
+      "cooling_carbon_kg": 12.089783145769077,
+      "cooling_weighted_energy": 0.5119004723036429,
+      "cooling_weighted_carbon": 0.12773121899572634,
+      "pump_kwh": 4.5713023641424927e-10,
+      "pump_cost_usd": 9.142604728284987e-11,
+      "pump_carbon_kg": 4.728572243854627e-11,
+      "pump_weighted_energy": 2.034710663514177e-12,
+      "pump_weighted_carbon": 4.995840616283334e-13,
+      "boiler_gas_kwh": 0.6643651262919109,
+      "boiler_gas_cost_usd": 0.01902453129930408,
+      "boiler_gas_carbon_kg": 0.12041814809160893,
+      "boiler_gas_weighted_energy": 0.0004172477244543547,
+      "boiler_gas_weighted_carbon": 0.0012722442296520331,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:14": {
+      "steps": 240,
+      "loss": 1.013229891192168,
+      "comfort": 0.009671766193332583,
+      "energy": 0.8012990799732507,
+      "carbon": 0.20225904680555684,
+      "fan_kwh": 67.89537301635737,
+      "fan_cost_usd": 13.579074603271494,
+      "fan_carbon_kg": 7.0704903513013955,
+      "fan_weighted_energy": 0.2965492269613273,
+      "fan_weighted_carbon": 0.0746096297243994,
+      "cooling_kwh": 115.52116381963096,
+      "cooling_cost_usd": 23.1042327639262,
+      "cooling_carbon_kg": 12.030146354170943,
+      "cooling_weighted_energy": 0.5045184216113144,
+      "cooling_weighted_carbon": 0.1269451933909819,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.36819668324788407,
+      "boiler_gas_cost_usd": 0.01055525627695197,
+      "boiler_gas_carbon_kg": 0.06673674004782393,
+      "boiler_gas_weighted_energy": 0.00023142918506129955,
+      "boiler_gas_weighted_carbon": 0.0007042232174272275,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:15": {
+      "steps": 240,
+      "loss": 0.939768327458296,
+      "comfort": 0.01263597455980517,
+      "energy": 0.7398107570596033,
+      "carbon": 0.18732159510254864,
+      "fan_kwh": 67.30455751546224,
+      "fan_cost_usd": 13.460911503092454,
+      "fan_carbon_kg": 7.049205370776781,
+      "fan_weighted_energy": 0.2936641340346492,
+      "fan_weighted_carbon": 0.07430688907005857,
+      "cooling_kwh": 102.24428953679403,
+      "cooling_cost_usd": 20.44885790735881,
+      "cooling_carbon_kg": 10.708650670029963,
+      "cooling_weighted_energy": 0.44610455460863097,
+      "cooling_weighted_carbon": 0.11288173284420003,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.06959672037760417,
+      "boiler_gas_cost_usd": 0.001890291983462336,
+      "boiler_gas_carbon_kg": 0.012614611829336595,
+      "boiler_gas_weighted_energy": 4.2068943919307643e-05,
+      "boiler_gas_weighted_carbon": 0.00013297279800504274,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:16": {
+      "steps": 240,
+      "loss": 0.8472749281791039,
+      "comfort": 0.011804399028324041,
+      "energy": 0.6695499312598256,
+      "carbon": 0.16592059435788545,
+      "fan_kwh": 65.57314107259114,
+      "fan_cost_usd": 13.114628214518232,
+      "fan_carbon_kg": 6.693145367385256,
+      "fan_weighted_energy": 0.285882433632629,
+      "fan_weighted_carbon": 0.07088542295784185,
+      "cooling_kwh": 87.91306392256419,
+      "cooling_cost_usd": 17.582612784512843,
+      "cooling_carbon_kg": 8.9734136096144,
+      "cooling_weighted_energy": 0.38366749944883516,
+      "cooling_weighted_carbon": 0.09503517168366293,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:17": {
+      "steps": 240,
+      "loss": 0.628256008902099,
+      "comfort": 0.008551451538522768,
+      "energy": 0.5008264295756816,
+      "carbon": 0.1188781299628318,
+      "fan_kwh": 64.03362645467121,
+      "fan_cost_usd": 12.806725290934251,
+      "fan_carbon_kg": 6.213967939856264,
+      "fan_weighted_energy": 0.2790505051391913,
+      "fan_weighted_carbon": 0.06640001726049453,
+      "cooling_kwh": 50.60787646516163,
+      "cooling_cost_usd": 10.12157529303233,
+      "cooling_carbon_kg": 4.911102795049962,
+      "cooling_weighted_energy": 0.22177592432636137,
+      "cooling_weighted_carbon": 0.052478112780048096,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    },
+    "occupied:18": {
+      "steps": 240,
+      "loss": 0.4022928174235858,
+      "comfort": 0.004485895380264538,
+      "energy": 0.3235151222441342,
+      "carbon": 0.0742917990894057,
+      "fan_kwh": 52.956187357584675,
+      "fan_cost_usd": 10.591237471516926,
+      "fan_carbon_kg": 4.955584753670824,
+      "fan_weighted_energy": 0.23090737373817738,
+      "fan_weighted_carbon": 0.05328206901222008,
+      "cooling_kwh": 20.88123086516062,
+      "cooling_cost_usd": 4.176246173032126,
+      "cooling_carbon_kg": 1.9540437950061353,
+      "cooling_weighted_energy": 0.09260774862212749,
+      "cooling_weighted_carbon": 0.021009729731954294,
+      "pump_kwh": 0.0,
+      "pump_cost_usd": 0.0,
+      "pump_carbon_kg": 0.0,
+      "pump_weighted_energy": 0.0,
+      "pump_weighted_carbon": 0.0,
+      "boiler_gas_kwh": 0.0,
+      "boiler_gas_cost_usd": 0.0,
+      "boiler_gas_carbon_kg": 0.0,
+      "boiler_gas_weighted_energy": 0.0,
+      "boiler_gas_weighted_carbon": 0.0,
+      "boiler_electric_kwh": 0.0,
+      "boiler_electric_cost_usd": 0.0,
+      "boiler_electric_carbon_kg": 0.0,
+      "boiler_electric_weighted_energy": 0.0,
+      "boiler_electric_weighted_carbon": 0.0
+    }
+  },
+  "tariffs": {
+    "6:6:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:7:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:8:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:9:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:10:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:11:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:12:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:13:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:14:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:15:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:16:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:17:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:18:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:19:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:20:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:21:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:22:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:23:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:0:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:1:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:2:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:3:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:4:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:5:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:6:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:7:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:8:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:9:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:10:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:11:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:12:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:13:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:14:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:15:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:16:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:17:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:18:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:19:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:20:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:21:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:22:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:23:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:0:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:1:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:2:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:3:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:4:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:5:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:6:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:7:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:8:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:9:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:10:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:11:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:12:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:13:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:14:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:15:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:16:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:17:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:18:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:19:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:20:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:21:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:22:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:23:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:0:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:1:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:2:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:3:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:4:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:5:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:6:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:7:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:8:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:9:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:10:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:11:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:12:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:13:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:14:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:15:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:16:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:17:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:18:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:19:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:20:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:21:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:22:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:23:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:0:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:1:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:2:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:3:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:4:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:5:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:6:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:7:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:8:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:9:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:10:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:11:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:12:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:13:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:14:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:15:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:16:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:17:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:18:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:19:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:20:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:21:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:22:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:23:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:0:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:1:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:2:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:3:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:4:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:5:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:6:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:7:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:8:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:9:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:10:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:11:11": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:12:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:13:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:14:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:15:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:16:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:17:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:18:11": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:19:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:20:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:21:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:22:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:23:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:0:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:1:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:2:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:3:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:4:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:5:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:6:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:7:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:8:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:9:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:10:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:11:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:12:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:13:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:14:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:15:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:16:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:17:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:18:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:19:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:20:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:21:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:22:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:23:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:0:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:1:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:2:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:3:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:4:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:5:11": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.027160647415659277,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:0:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:1:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:2:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:3:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:4:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:5:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:6:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:7:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:8:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:9:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:10:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:11:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:12:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:13:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:14:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:15:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:16:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:17:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:18:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:19:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:20:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:21:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:22:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "4:23:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:0:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:1:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:2:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:3:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:4:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:5:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:6:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:7:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:8:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:9:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:10:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:11:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:12:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:13:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:14:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:15:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:16:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:17:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:18:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:19:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:20:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:21:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:22:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "5:23:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:0:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:1:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:2:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:3:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:4:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:5:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:6:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:7:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:8:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:9:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:10:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:11:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:12:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:13:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:14:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:15:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:16:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:17:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:18:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:19:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:20:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:21:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:22:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "6:23:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:0:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:1:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:2:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:3:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:4:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:5:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:6:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:7:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:8:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:9:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:10:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:11:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:12:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:13:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:14:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:15:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:16:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:17:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:18:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:19:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:20:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:21:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:22:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "0:23:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:0:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:1:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:2:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:3:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:4:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:5:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:6:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:7:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:8:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:9:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:10:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:11:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:12:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:13:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:14:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:15:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:16:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:17:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:18:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:19:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:20:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:21:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:22:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "1:23:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:0:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:1:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:2:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:3:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:4:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:5:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:6:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:7:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:8:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:9:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:10:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:11:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:12:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:13:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:14:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:15:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:16:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:17:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:18:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:19:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:20:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:21:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:22:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "2:23:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:0:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819666493,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:1:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08779190866,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:2:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08787607685999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:3:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08783054163,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:4:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08800279618000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:5:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08819648182999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:6:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.08970663283000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:7:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09397947901,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:8:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.09885868291,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:9:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1007853521,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:10:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.10138668660000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:11:12": {
+      "electric_usd_per_kwh": 0.18,
+      "electric_kg_per_kwh": 0.1017795612,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:12:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1025919168,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:13:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1034403736,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:14:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1041380294,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:15:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.1047359292,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:16:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.10207144659999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:17:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09704226176,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:18:12": {
+      "electric_usd_per_kwh": 0.20000000000000004,
+      "electric_kg_per_kwh": 0.09357895650999999,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:19:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09246355045,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:20:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09172914657,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:21:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.09069209747000001,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:22:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08976552213,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    },
+    "3:23:12": {
+      "electric_usd_per_kwh": 0.16,
+      "electric_kg_per_kwh": 0.08899950995,
+      "gas_usd_per_kwh": 0.030641031883495012,
+      "gas_kg_per_kwh": 0.18125296365826896
+    }
+  },
+  "timezone": "US/Pacific",
+  "naive_clock": true,
+  "policy_counts": {
+    "changed_steps": 0,
+    "offhour_handler_steps": 0,
+    "pump_off_steps": 0
+  },
+  "totaloccupancy": 121513.0
+}

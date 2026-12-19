@@ -1,0 +1,36 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "transfer27",
+    "task": {
+      "building": "building_2026120453",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/elreyleon_transfer_20261208/elreyleon/jobs/bench__building_2026120453__fairbanks_2__nb.csv",
+    "trace_sha256": "b2ed300d42c1d6610627238a137217c3d08703e5f07342af67af54eaa0af48f9"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 95002,
+    "released_steps": 8098,
+    "false_release_steps": 0,
+    "false_release_people_steps": 0.0,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0
+  },
+  "false_release_rate": 0.0,
+  "events": [],
+  "n_zones": 43,
+  "occupancy_stats": {
+    "departures_seen": 1334,
+    "departures_credited": 882,
+    "released_zone_steps": 8098,
+    "ahu_on_steps": 19925,
+    "ahu_off_steps": 31915,
+    "shortfall_k": 4327.078325934317
+  }
+}

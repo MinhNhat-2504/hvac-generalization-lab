@@ -1,0 +1,33 @@
+{
+  "parent_protocol_sha256": "4bba0cab162d600055e0ab893846ffcb8e4b7c8015bd13183a74a27c697b25e4",
+  "parent_review_sha256": "5fcb933c76fc8a4cc63f028755af5f2c055864c09bd03df20082fdad64c2994d",
+  "manifest_sha256": "c3bb6633df18a7b9443ae20c7ade1b0cfbe799ddabcb21a8f995fac8196c565f",
+  "base_notebook_sha256": "036faa08959a9579ae121ba80542a2e703930dd73f3434d3e7bdbf317206d094",
+  "sources": {
+    "reports/scripts/run_round2_k4_p5.py": "4e9d7fe50c5632a8d7bd6b71765a4292a46fdccf99e3f73d8bba8601c3b014d5",
+    "hvaclab/holdout.py": "fa138cce85784c46d01b99e733dfc0a8a9bd362e0f0ab72d4c9a4e7e9ad8a9d5",
+    "reports/scripts/run_round2_baselines.py": "36bb4f5c507774b6d81c5552b069adc263c16895ebde395d2499ce07ea0ea71b",
+    "reports/scripts/run_round2_k4_needed_early_soon.py": "f0205e956aa5d8a42ddcaeab9992da21984b9426efc9181e70a668899537417c"
+  },
+  "weather_inputs": {
+    "smart_buildings/weather/fairbanks_2.yaml": "055ab1298297c4089c6c042bbefe7a8e741d7c9be66138f10440036189e8b494",
+    "smart_buildings/weather/atlanta_4.yaml": "34893ad9c5887e8ecdbf1c9d6260ad77b3037a1b350995a8e55dbe3c441e5ef5",
+    "smart_buildings/weather/csv/fairbanks.csv": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46",
+    "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+  },
+  "seed_start": 2026120800,
+  "seed_attempts": 30,
+  "buildings": 6,
+  "weather": [
+    "fairbanks_2",
+    "atlanta_4"
+  ],
+  "scenarios": "smart_buildings/holdout_k4_p5_20261207",
+  "steps": 8640,
+  "reset_seed": 20261202,
+  "primary": "Unchanged K4-2 vs exact frozen hot_loop_full. Pooled change <= -1%; every case <= +3%.",
+  "secondary": "Per-climate loss, comfort, gas, activation and leave-one-building-out sensitivity.",
+  "selection": "First six structurally valid seeds in ascending order. No episode-based replacement.",
+  "scope": "New generated geometry, known public weather. Fixed paired evaluation on two climates.",
+  "locked_at": "2026-12-07T11:10:02.191265+00:00"
+}

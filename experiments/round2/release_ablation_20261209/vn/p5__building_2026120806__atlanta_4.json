@@ -1,0 +1,87 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "cohort": "p5",
+    "building": "building_2026120806",
+    "weather": "atlanta_4",
+    "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+  },
+  "means": {
+    "loss": 0.01727964973617933,
+    "comfort": 0.0001504876580355112,
+    "energy_carbon": 0.017129162077516427
+  },
+  "parity_max_abs_diff": null,
+  "audit": {
+    "occupied_zone_steps": 106482,
+    "released_steps": 6045,
+    "false_release_steps": 161,
+    "false_release_comfort_k": 76.29916381835938,
+    "max_false_gap_k": 1.90118408203125,
+    "cool_released_steps": 2294
+  },
+  "events": [
+    {
+      "zone": "VAV_45",
+      "start_step": 695,
+      "hour": 15.91666665445318,
+      "steps": 35,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9452833484952656
+    },
+    {
+      "zone": "VAV_49",
+      "start_step": 3291,
+      "hour": 16.25000000685375,
+      "steps": 32,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9731002137983669
+    },
+    {
+      "zone": "VAV_19",
+      "start_step": 3582,
+      "hour": 16.499999980583677,
+      "steps": 29,
+      "max_gap_k": 1.873138427734375,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9922058270019765
+    },
+    {
+      "zone": "VAV_7",
+      "start_step": 5021,
+      "hour": 16.416666674242887,
+      "steps": 30,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9574585257388862
+    },
+    {
+      "zone": "VAV_10",
+      "start_step": 5316,
+      "hour": 16.999999991996276,
+      "steps": 9,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9341239512363195
+    },
+    {
+      "zone": "VAV_10",
+      "start_step": 7321,
+      "hour": 16.0833333104844,
+      "steps": 26,
+      "max_gap_k": 1.90118408203125,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9919093369316477
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

@@ -1,0 +1,622 @@
+{
+  "groups": {
+    "optsplit_all": {
+      "elreyleon": {
+        "n": 24,
+        "pooled_pct": -5.116988338034134,
+        "worst_pct": 5.13458436961165,
+        "wins": 20
+      },
+      "m1r2": {
+        "n": 24,
+        "pooled_pct": -4.664286194147893,
+        "worst_pct": 4.880692190476599,
+        "wins": 21
+      }
+    },
+    "optsplit_P6": {
+      "elreyleon": {
+        "n": 18,
+        "pooled_pct": -3.9919526205102196,
+        "worst_pct": 5.13458436961165,
+        "wins": 14
+      },
+      "m1r2": {
+        "n": 18,
+        "pooled_pct": -4.7005731363490515,
+        "worst_pct": 4.880692190476599,
+        "wins": 15
+      }
+    },
+    "optsplit_P7": {
+      "elreyleon": {
+        "n": 6,
+        "pooled_pct": -6.247484046438679,
+        "worst_pct": -0.6612453843611865,
+        "wins": 6
+      },
+      "m1r2": {
+        "n": 6,
+        "pooled_pct": -4.626917044202417,
+        "worst_pct": -0.7421085148224482,
+        "wins": 6
+      }
+    },
+    "fused_all": {
+      "elreyleon": {
+        "n": 4,
+        "pooled_pct": -5.789036922903589,
+        "worst_pct": -3.396131962090032,
+        "wins": 4
+      },
+      "m1r2": {
+        "n": 4,
+        "pooled_pct": -5.301488301899804,
+        "worst_pct": -2.3560139585740325,
+        "wins": 4
+      }
+    },
+    "fused_P6": {
+      "elreyleon": {
+        "n": 2,
+        "pooled_pct": -4.965894930291103,
+        "worst_pct": -4.715547827971389,
+        "wins": 2
+      },
+      "m1r2": {
+        "n": 2,
+        "pooled_pct": -5.283645269253867,
+        "worst_pct": -4.978850914443944,
+        "wins": 2
+      }
+    },
+    "fused_P7": {
+      "elreyleon": {
+        "n": 2,
+        "pooled_pct": -6.226105686232398,
+        "worst_pct": -3.396131962090032,
+        "wins": 2
+      },
+      "m1r2": {
+        "n": 2,
+        "pooled_pct": -5.311087067226761,
+        "worst_pct": -2.3560139585740325,
+        "wins": 2
+      }
+    }
+  },
+  "rows": [
+    {
+      "job": 0,
+      "model": "optsplit",
+      "case": "building_2026120901__atlanta_5",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.007657939410208209,
+      "comfort": 3.954915996485072e-05,
+      "energy_carbon": 0.0076183902556585395,
+      "routes": {
+        "warm_v10_fused": 8640
+      },
+      "seconds": 1151.9356977529999,
+      "group": "P6",
+      "elreyleon": 0.008119343460991713,
+      "elreyleon_pct": -5.682775374637828,
+      "m1r2": 0.008161410889086401,
+      "m1r2_pct": -6.168926987262013
+    },
+    {
+      "job": 1,
+      "model": "fused",
+      "case": "building_2026120901__atlanta_5",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.007652551043588258,
+      "comfort": 4.524626588448853e-06,
+      "energy_carbon": 0.007648026408780406,
+      "routes": {
+        "warm_v10_fused": 8640
+      },
+      "seconds": 1109.1802954050002,
+      "group": "P6",
+      "elreyleon": 0.008119343460991713,
+      "elreyleon_pct": -5.7491399353420185,
+      "m1r2": 0.008161410889086401,
+      "m1r2_pct": -6.234949476426932
+    },
+    {
+      "job": 2,
+      "model": "optsplit",
+      "case": "building_2026120901__denver_2",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.004492099061447426,
+      "comfort": 3.0562838280374664e-05,
+      "energy_carbon": 0.004461536217276504,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 1110.54986172,
+      "group": "P6",
+      "elreyleon": 0.004473515598691283,
+      "elreyleon_pct": 0.4154107065498902,
+      "m1r2": 0.004485940140590064,
+      "m1r2_pct": 0.13729387072365373
+    },
+    {
+      "job": 3,
+      "model": "optsplit",
+      "case": "building_2026120901__minneapolis_7",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.0022020873804714717,
+      "comfort": 6.237769186487041e-05,
+      "energy_carbon": 0.0021397096845109194,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 1027.8698009309996,
+      "group": "P6",
+      "elreyleon": 0.002189569999510531,
+      "elreyleon_pct": 0.571682155114428,
+      "m1r2": 0.0022033288273293978,
+      "m1r2_pct": -0.05634414811477306
+    },
+    {
+      "job": 4,
+      "model": "optsplit",
+      "case": "building_2026120902__atlanta_5",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.011981107910327603,
+      "comfort": 0.00039456773757900944,
+      "energy_carbon": 0.011586540182955062,
+      "routes": {
+        "warm_v10_fused": 8640
+      },
+      "seconds": 552.1960018529999,
+      "group": "P6",
+      "elreyleon": 0.012666241929173023,
+      "elreyleon_pct": -5.409134158944273,
+      "m1r2": 0.012910294610832105,
+      "m1r2_pct": -7.197254040391055
+    },
+    {
+      "job": 5,
+      "model": "optsplit",
+      "case": "building_2026120902__denver_2",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.023900530005896894,
+      "comfort": 0.0004351733381220215,
+      "energy_carbon": 0.023465356696390854,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 578.5695722549999,
+      "group": "P6",
+      "elreyleon": 0.025402471812886747,
+      "elreyleon_pct": -5.912581334812916,
+      "m1r2": 0.025472861923896063,
+      "m1r2_pct": -6.172576613875358
+    },
+    {
+      "job": 6,
+      "model": "fused",
+      "case": "building_2026120902__denver_2",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.02420460610506312,
+      "comfort": 0.0004031776415113813,
+      "energy_carbon": 0.02380142846543218,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 578.9102492299999,
+      "group": "P6",
+      "elreyleon": 0.025402471812886747,
+      "elreyleon_pct": -4.715547827971389,
+      "m1r2": 0.025472861923896063,
+      "m1r2_pct": -4.978850914443944
+    },
+    {
+      "job": 7,
+      "model": "optsplit",
+      "case": "building_2026120902__minneapolis_7",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.007487050960640073,
+      "comfort": 6.977728763235156e-05,
+      "energy_carbon": 0.007417273680335859,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 653.2032523379994,
+      "group": "P6",
+      "elreyleon": 0.007581868237843149,
+      "elreyleon_pct": -1.2505793325425674,
+      "m1r2": 0.0076322234410522724,
+      "m1r2_pct": -1.9020994541557146
+    },
+    {
+      "job": 8,
+      "model": "optsplit",
+      "case": "building_2026120903__atlanta_5",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.008815520333716357,
+      "comfort": 0.00024873891862563517,
+      "energy_carbon": 0.008566781416542985,
+      "routes": {
+        "warm_v10_fused": 8640
+      },
+      "seconds": 647.9752049859999,
+      "group": "P6",
+      "elreyleon": 0.009496784515325077,
+      "elreyleon_pct": -7.173629985068697,
+      "m1r2": 0.009711930111628122,
+      "m1r2_pct": -9.229985879310343
+    },
+    {
+      "job": 9,
+      "model": "optsplit",
+      "case": "building_2026120903__denver_2",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.00695800025379522,
+      "comfort": 2.6243229355426604e-05,
+      "energy_carbon": 0.006931757035347935,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 629.188987036001,
+      "group": "P6",
+      "elreyleon": 0.007008785713558323,
+      "elreyleon_pct": -0.7245971247895278,
+      "m1r2": 0.007027184693149761,
+      "m1r2_pct": -0.9845257009109765
+    },
+    {
+      "job": 10,
+      "model": "optsplit",
+      "case": "building_2026120903__minneapolis_7",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.0028506280530909527,
+      "comfort": 1.7245421400705002e-05,
+      "energy_carbon": 0.0028333826330144488,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 638.8462842160006,
+      "group": "P6",
+      "elreyleon": 0.0029810494325010527,
+      "elreyleon_pct": -4.375015656841308,
+      "m1r2": 0.0030680022301724976,
+      "m1r2_pct": -7.085202707604388
+    },
+    {
+      "job": 11,
+      "model": "optsplit",
+      "case": "building_2026120907__atlanta_5",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.014432363977158344,
+      "comfort": 0.0006727757223172193,
+      "energy_carbon": 0.013759588236506292,
+      "routes": {
+        "warm_v10_fused": 8640
+      },
+      "seconds": 1429.416553645,
+      "group": "P6",
+      "elreyleon": 0.015573219363989947,
+      "elreyleon_pct": -7.325751729084418,
+      "m1r2": 0.015658450488120198,
+      "m1r2_pct": -7.830190553605954
+    },
+    {
+      "job": 12,
+      "model": "optsplit",
+      "case": "building_2026120907__denver_2",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.0173877334327161,
+      "comfort": 0.0009270749858906586,
+      "energy_carbon": 0.016460658437108717,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 1520.1782407200008,
+      "group": "P6",
+      "elreyleon": 0.01755745537292615,
+      "elreyleon_pct": -0.9666659353824381,
+      "m1r2": 0.017591074929129036,
+      "m1r2_pct": -1.1559355936584748
+    },
+    {
+      "job": 13,
+      "model": "optsplit",
+      "case": "building_2026120907__minneapolis_7",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.006196290085483146,
+      "comfort": 9.12255617090728e-05,
+      "energy_carbon": 0.006105064520381493,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 1515.580347264,
+      "group": "P6",
+      "elreyleon": 0.006200481753285835,
+      "elreyleon_pct": -0.06760229236167925,
+      "m1r2": 0.006208959988680994,
+      "m1r2_pct": -0.20405838048473957
+    },
+    {
+      "job": 14,
+      "model": "optsplit",
+      "case": "building_2026120909__atlanta_5",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.006688252394160614,
+      "comfort": 1.0152414347326129e-05,
+      "energy_carbon": 0.006678099981291743,
+      "routes": {
+        "warm_v10_fused": 8640
+      },
+      "seconds": 822.9566857459995,
+      "group": "P6",
+      "elreyleon": 0.007399813167977717,
+      "elreyleon_pct": -9.615928911507421,
+      "m1r2": 0.0074644196942029095,
+      "m1r2_pct": -10.39822694649779
+    },
+    {
+      "job": 15,
+      "model": "optsplit",
+      "case": "building_2026120909__denver_2",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.0021285114384882084,
+      "comfort": 0.00012344844441923577,
+      "energy_carbon": 0.002005062994204837,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 830.318388867001,
+      "group": "P6",
+      "elreyleon": 0.002024558760802443,
+      "elreyleon_pct": 5.13458436961165,
+      "m1r2": 0.00203646805587141,
+      "m1r2_pct": 4.5197557777262976
+    },
+    {
+      "job": 16,
+      "model": "optsplit",
+      "case": "building_2026120909__minneapolis_7",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.0015116528732057254,
+      "comfort": 8.637899651508478e-05,
+      "energy_carbon": 0.001425273876182941,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 837.9543762269986,
+      "group": "P6",
+      "elreyleon": 0.0016056435919333959,
+      "elreyleon_pct": -5.853772231887023,
+      "m1r2": 0.0016305244026462425,
+      "m1r2_pct": -7.2903864086667935
+    },
+    {
+      "job": 17,
+      "model": "optsplit",
+      "case": "building_2026120911__atlanta_5",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.005612964201670652,
+      "comfort": 5.681859056486534e-06,
+      "energy_carbon": 0.005607282345084803,
+      "routes": {
+        "warm_v10_fused": 8640
+      },
+      "seconds": 522.4199360929997,
+      "group": "P6",
+      "elreyleon": 0.006008837545744499,
+      "elreyleon_pct": -6.588185169928695,
+      "m1r2": 0.00606448979462839,
+      "m1r2_pct": -7.445401150772413
+    },
+    {
+      "job": 18,
+      "model": "optsplit",
+      "case": "building_2026120911__denver_2",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.006033323064964954,
+      "comfort": 0.0001770694021018689,
+      "energy_carbon": 0.005856253666863173,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 526.6939006000011,
+      "group": "P6",
+      "elreyleon": 0.005746416881434816,
+      "elreyleon_pct": 4.992784015671714,
+      "m1r2": 0.005752558396551842,
+      "m1r2_pct": 4.880692190476599
+    },
+    {
+      "job": 19,
+      "model": "optsplit",
+      "case": "building_2026120911__minneapolis_7",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.0019710333791905484,
+      "comfort": 3.0053303463138836e-05,
+      "energy_carbon": 0.0019409800793992555,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 526.1213640440001,
+      "group": "P6",
+      "elreyleon": 0.0020217505053479997,
+      "elreyleon_pct": -2.508574921746909,
+      "m1r2": 0.0020488595477862266,
+      "m1r2_pct": -3.798511649066849
+    },
+    {
+      "job": 20,
+      "model": "optsplit",
+      "case": "building_2026120932__minneapolis_1",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.03812969539783921,
+      "comfort": 0.0035777532552713535,
+      "energy_carbon": 0.03455194217348777,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 497.3675639279991,
+      "group": "P7",
+      "elreyleon": 0.041558059368885465,
+      "elreyleon_pct": -8.249576672035541,
+      "m1r2": 0.041177797608765505,
+      "m1r2_pct": -7.4022953822995285
+    },
+    {
+      "job": 21,
+      "model": "fused",
+      "case": "building_2026120932__minneapolis_1",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.03836006160515976,
+      "comfort": 0.0033946588943664993,
+      "energy_carbon": 0.034965402701810665,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 497.0477263169996,
+      "group": "P7",
+      "elreyleon": 0.041558059368885465,
+      "elreyleon_pct": -7.695252887867143,
+      "m1r2": 0.041177797608765505,
+      "m1r2_pct": -6.8428526226131385
+    },
+    {
+      "job": 22,
+      "model": "optsplit",
+      "case": "building_2026120932__phoenix_6",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.010415810495507704,
+      "comfort": 0.00017025345930118623,
+      "energy_carbon": 0.010245557035853241,
+      "routes": {
+        "warm_v10_fused": 8640
+      },
+      "seconds": 499.38620618000095,
+      "group": "P7",
+      "elreyleon": 0.011120008441478976,
+      "elreyleon_pct": -6.332710534144281,
+      "m1r2": 0.011276475983244518,
+      "m1r2_pct": -7.632397648127476
+    },
+    {
+      "job": 23,
+      "model": "optsplit",
+      "case": "building_2026120932__singapore_3",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.006363199246503318,
+      "comfort": 2.3050302106118633e-05,
+      "energy_carbon": 0.006340148942701426,
+      "routes": {
+        "warm_v10_fused": 8640
+      },
+      "seconds": 523.6379448690004,
+      "group": "P7",
+      "elreyleon": 0.006731405493605601,
+      "elreyleon_pct": -5.469975734667232,
+      "m1r2": 0.006790887460346019,
+      "m1r2_pct": -6.297972339257541
+    },
+    {
+      "job": 24,
+      "model": "optsplit",
+      "case": "building_2026120933__minneapolis_1",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.041317320649683874,
+      "comfort": 0.006806681213099345,
+      "energy_carbon": 0.03451063944801578,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 1388.1468511130006,
+      "group": "P7",
+      "elreyleon": 0.044932670347043735,
+      "elreyleon_pct": -8.046149203766895,
+      "m1r2": 0.042876594259278936,
+      "m1r2_pct": -3.6366545350266954
+    },
+    {
+      "job": 25,
+      "model": "optsplit",
+      "case": "building_2026120933__phoenix_6",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.020849326876164052,
+      "comfort": 0.0010678771986844442,
+      "energy_carbon": 0.01978144967580499,
+      "routes": {
+        "warm_v10_fused": 8640
+      },
+      "seconds": 1398.7790226999987,
+      "group": "P7",
+      "elreyleon": 0.0215743722658312,
+      "elreyleon_pct": -3.360678960821728,
+      "m1r2": 0.02134455890078968,
+      "m1r2_pct": -2.3201792406555843
+    },
+    {
+      "job": 26,
+      "model": "fused",
+      "case": "building_2026120933__phoenix_6",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.020841678113691017,
+      "comfort": 0.0008431552599480881,
+      "energy_carbon": 0.019998522848397555,
+      "routes": {
+        "warm_v10_fused": 8640
+      },
+      "seconds": 1370.5687435300006,
+      "group": "P7",
+      "elreyleon": 0.0215743722658312,
+      "elreyleon_pct": -3.396131962090032,
+      "m1r2": 0.02134455890078968,
+      "m1r2_pct": -2.3560139585740325
+    },
+    {
+      "job": 28,
+      "model": "optsplit",
+      "case": "building_2026120935__minneapolis_1",
+      "plan": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+      "steps": 8640,
+      "loss": 0.017330173407246664,
+      "comfort": 0.00039888788324780823,
+      "energy_carbon": 0.016931285518919134,
+      "routes": {
+        "cold_h25c_fused": 8640
+      },
+      "seconds": 529.0855073740004,
+      "group": "P7",
+      "elreyleon": 0.017445531176931414,
+      "elreyleon_pct": -0.6612453843611865,
+      "m1r2": 0.017459743651550997,
+      "m1r2_pct": -0.7421085148224482
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "cohort": "transfer27",
+    "building": "building_2026120404",
+    "weather": "fairbanks_2",
+    "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+  },
+  "means": {
+    "loss": 0.023685613419088567,
+    "comfort": 0.00120347116239252,
+    "energy_carbon": 0.022482142226287864
+  },
+  "parity_max_abs_diff": null,
+  "audit": {
+    "occupied_zone_steps": 106629,
+    "released_steps": 4055,
+    "false_release_steps": 36,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0,
+    "cool_released_steps": 92
+  },
+  "events": [
+    {
+      "zone": "VAV_41",
+      "start_step": 6762,
+      "hour": 17.50000003935113,
+      "steps": 17,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9813489699701381
+    },
+    {
+      "zone": "VAV_42",
+      "start_step": 7624,
+      "hour": 17.333333314459626,
+      "steps": 19,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9689200867863361
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

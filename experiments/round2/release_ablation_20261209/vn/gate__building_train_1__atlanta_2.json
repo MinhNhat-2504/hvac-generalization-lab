@@ -1,0 +1,87 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "building": "building_train_1",
+    "weather": "atlanta_2",
+    "scenarios": "smart_buildings/training_scenarios",
+    "cohort": "gate"
+  },
+  "means": {
+    "loss": 0.0026764254978183365,
+    "comfort": 3.12281444618259e-05,
+    "energy_carbon": 0.0026451973499108257
+  },
+  "parity_max_abs_diff": 0.0,
+  "audit": {
+    "occupied_zone_steps": 86981,
+    "released_steps": 9587,
+    "false_release_steps": 106,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0,
+    "cool_released_steps": 3267
+  },
+  "events": [
+    {
+      "zone": "VAV_33",
+      "start_step": 5276,
+      "hour": 13.666666647412361,
+      "steps": 10,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9862549420014212
+    },
+    {
+      "zone": "VAV_9",
+      "start_step": 6733,
+      "hour": 15.08333328252619,
+      "steps": 40,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9625727855664106
+    },
+    {
+      "zone": "VAV_27",
+      "start_step": 6760,
+      "hour": 17.333333314459626,
+      "steps": 18,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9818827278684931
+    },
+    {
+      "zone": "VAV_9",
+      "start_step": 7321,
+      "hour": 16.0833333104844,
+      "steps": 5,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9772741295991388
+    },
+    {
+      "zone": "VAV_8",
+      "start_step": 7335,
+      "hour": 17.24999997158031,
+      "steps": 20,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9740640197904904
+    },
+    {
+      "zone": "VAV_37",
+      "start_step": 8477,
+      "hour": 16.416666674242887,
+      "steps": 13,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9633837704130757
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

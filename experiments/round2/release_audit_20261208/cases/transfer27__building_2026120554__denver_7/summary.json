@@ -1,0 +1,36 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "transfer27",
+    "task": {
+      "building": "building_2026120554",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/elreyleon_transfer_20261208/elreyleon/jobs/bench__building_2026120554__denver_7__nb.csv",
+    "trace_sha256": "a4a38e366cf347197ef033c19a0b78cf4d6dde8afa884dda50d4452905b58c73"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 61987,
+    "released_steps": 0,
+    "false_release_steps": 0,
+    "false_release_people_steps": 0.0,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0
+  },
+  "false_release_rate": 0.0,
+  "events": [],
+  "n_zones": 29,
+  "occupancy_stats": {
+    "departures_seen": 917,
+    "departures_credited": 0,
+    "released_zone_steps": 0,
+    "ahu_on_steps": 15149,
+    "ahu_off_steps": 28051,
+    "shortfall_k": 188.1729818555391
+  }
+}

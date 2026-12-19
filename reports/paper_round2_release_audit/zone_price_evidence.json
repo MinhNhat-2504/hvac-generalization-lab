@@ -1,0 +1,139 @@
+{
+  "protocol_sha256": "f3a9936867eae2886fc373c690b4a7a3aacd54b00c2d5286497e0c82a70a53de",
+  "raw_values": {
+    "MeterMoneEnergy": 7.30029909987937,
+    "MeterMoneFan": 5.789314132985698,
+    "MeterMoneCooling": 1.5109849247611626,
+    "ZonePricePooled": 0.007922678213767576,
+    "ZonePriceWorst": 0.05515983313320039
+  },
+  "device_deltas_pp": {
+    "fan": 5.789314132985698,
+    "cooling": 1.5109849247611626,
+    "pump": 0.0,
+    "boiler_gas": 0.0,
+    "boiler_electric": 0.0
+  },
+  "screen": {
+    "stage": "screen",
+    "completed": 4,
+    "total": 4,
+    "complete": true,
+    "cases": [
+      {
+        "case": {
+          "building": "building_2026120936",
+          "weather": "phoenix_6",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "candidate": {
+          "loss": 0.028021238653509337,
+          "comfort": 0.0006539978883789187,
+          "energy_carbon": 0.027367240759512985
+        },
+        "reference": {
+          "loss": 0.028031511020888137,
+          "comfort": 0.0006494359363466715,
+          "energy_carbon": 0.027382075079922765
+        },
+        "hot_loop": {
+          "loss": 0.027547140973158864,
+          "comfort": 0.00024314431378065328,
+          "energy_carbon": 0.027303996645660876
+        },
+        "vs_r2_pct": -0.0366457854203639,
+        "vs_hot_loop_pct": 1.7210413262574997
+      },
+      {
+        "case": {
+          "building": "building_2026120936",
+          "weather": "singapore_3",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "candidate": {
+          "loss": 0.019859580916991342,
+          "comfort": 0.0002528504446561084,
+          "energy_carbon": 0.019606730473187894
+        },
+        "reference": {
+          "loss": 0.01984863244445576,
+          "comfort": 0.0002485529487179298,
+          "energy_carbon": 0.01960007950731148
+        },
+        "hot_loop": {
+          "loss": 0.01991650000227336,
+          "comfort": 5.7859509713852726e-05,
+          "energy_carbon": 0.019858640498161474
+        },
+        "vs_r2_pct": 0.05515983313320039,
+        "vs_hot_loop_pct": -0.28578859375653076
+      },
+      {
+        "case": {
+          "building": "building_2026120932",
+          "weather": "phoenix_6",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "candidate": {
+          "loss": 0.01128076963820577,
+          "comfort": 0.00022436043241082194,
+          "energy_carbon": 0.011056409212513555
+        },
+        "reference": {
+          "loss": 0.011276475983244518,
+          "comfort": 0.0002142647062206352,
+          "energy_carbon": 0.011062211287241165
+        },
+        "hot_loop": {
+          "loss": 0.011186841897991368,
+          "comfort": 5.578830367584532e-05,
+          "energy_carbon": 0.01113105359640676
+        },
+        "vs_r2_pct": 0.038076212529802866,
+        "vs_hot_loop_pct": 0.839626957016959
+      },
+      {
+        "case": {
+          "building": "building_2026120550",
+          "weather": "denver_7",
+          "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+        },
+        "candidate": {
+          "loss": 0.003083512573116696,
+          "comfort": 4.3060255141767466e-05,
+          "energy_carbon": 0.0030404523201515068
+        },
+        "reference": {
+          "loss": 0.003083551244790994,
+          "comfort": 4.297273723641702e-05,
+          "energy_carbon": 0.003040578509810195
+        },
+        "hot_loop": {
+          "loss": 0.0031179533976809478,
+          "comfort": 4.110381335117296e-05,
+          "energy": 0.0021922780280143723,
+          "carbon": 0.0008845715578216308
+        },
+        "vs_r2_pct": -0.00125412782949752,
+        "vs_hot_loop_pct": -1.10459715625858
+      }
+    ],
+    "passed": false,
+    "pooled_vs_r2_pct": 0.007922678213767576,
+    "worst_vs_r2_pct": 0.05515983313320039,
+    "worst_vs_hot_loop_pct": 1.7210413262574997
+  },
+  "provenance": {
+    "experiments/round2/zone_price_20261213/diagnostics/elreyleon/building_2026120936__phoenix_6/summary.json": "2278c0cd8c2a1362f39361d2c46beb24a258a3e601defeb3b5674f995468c23d",
+    "experiments/round2/zone_price_20261213/diagnostics/m1/building_2026120936__phoenix_6/summary.json": "98b65fff6372db1c86b6b0d6888e73bd15c33b09b53ed740ab3ca7b7d9d4af17",
+    "experiments/round2/zone_price_20261213/screen/candidate/building_2026120550__denver_7/summary.json": "7933a22f850ea959165eef6c6b57374399abf65ccd8b3bb78269db9db793dc5d",
+    "experiments/round2/zone_price_20261213/screen/candidate/building_2026120932__phoenix_6/summary.json": "ae2479e28e1467c8f22138809acef978195cb00a74314c6ef46c17b7bb1b9234",
+    "experiments/round2/zone_price_20261213/screen/candidate/building_2026120936__phoenix_6/summary.json": "2da5aa9dfcb6ed9304399ea8528dbf146c248b610fbf5faa32dafa4830e07cdd",
+    "experiments/round2/zone_price_20261213/screen/candidate/building_2026120936__singapore_3/summary.json": "9120d93bf11ad488ef50819c90cb733dae24277734a57c25c9e0dda4f1e716db",
+    "experiments/round2/zone_price_20261213/screen/m1_r2/building_2026120550__denver_7/summary.json": "3336efe5f46c107a85b900b73244ff2770d4173311f6722c982eba410c86d509",
+    "experiments/round2/zone_price_20261213/screen/m1_r2/building_2026120932__phoenix_6/summary.json": "30457cbde7e4bdae704fb524aea811ccfc74ecf53d9907e09192f90809e04c3c",
+    "experiments/round2/zone_price_20261213/screen/m1_r2/building_2026120936__phoenix_6/summary.json": "a8b37e83abf61c02aeda581ba0033c85681d87d2081f8dd62057cde7aec9ebc1",
+    "experiments/round2/zone_price_20261213/screen/m1_r2/building_2026120936__singapore_3/summary.json": "09a16f7c9c5ad01f93c02ed0da3fc3629dd67ca929eb096621a59567908da29e"
+  },
+  "source_sha256": "3d80eaaf56953031ef34aff74e5febe63e564c928be5bbc5eb4a91c5e2ce5612"
+}

@@ -1,0 +1,77 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "building": "building_train_8",
+    "weather": "singapore_7",
+    "scenarios": "smart_buildings/training_scenarios",
+    "cohort": "gate"
+  },
+  "means": {
+    "loss": 0.0051715592604174975,
+    "comfort": 3.156236239405529e-06,
+    "energy_carbon": 0.005168403023226725
+  },
+  "parity_max_abs_diff": 0.0,
+  "audit": {
+    "occupied_zone_steps": 64891,
+    "released_steps": 7036,
+    "false_release_steps": 126,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0,
+    "cool_released_steps": 3436
+  },
+  "events": [
+    {
+      "zone": "VAV_29",
+      "start_step": 983,
+      "hour": 15.91666665445318,
+      "steps": 36,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9554573178419461
+    },
+    {
+      "zone": "VAV_21",
+      "start_step": 3009,
+      "hour": 16.749999942195448,
+      "steps": 11,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9481764066471563
+    },
+    {
+      "zone": "VAV_26",
+      "start_step": 3571,
+      "hour": 15.58333323426656,
+      "steps": 7,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9667388370395607
+    },
+    {
+      "zone": "VAV_25",
+      "start_step": 4715,
+      "hour": 14.916666717473808,
+      "steps": 48,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9778030199109207
+    },
+    {
+      "zone": "VAV_16",
+      "start_step": 5309,
+      "hour": 16.416666674242887,
+      "steps": 24,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9410932025330615
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

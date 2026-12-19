@@ -1,0 +1,47 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "cohort": "transfer27",
+    "building": "building_2026120550",
+    "weather": "phoenix_8",
+    "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+  },
+  "means": {
+    "loss": 0.002691091953438887,
+    "comfort": 4.046685463971281e-06,
+    "energy_carbon": 0.00268704526750476
+  },
+  "parity_max_abs_diff": null,
+  "audit": {
+    "occupied_zone_steps": 77085,
+    "released_steps": 25112,
+    "false_release_steps": 55,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0,
+    "cool_released_steps": 9515
+  },
+  "events": [
+    {
+      "zone": "VAV_31",
+      "start_step": 7009,
+      "hour": 14.083333345546817,
+      "steps": 3,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.9354618942967516
+    },
+    {
+      "zone": "VAV_43",
+      "start_step": 7290,
+      "hour": 13.500000019416321,
+      "steps": 52,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.9363500429657882
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

@@ -1,0 +1,87 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "cohort": "transfer27",
+    "building": "building_2026120400",
+    "weather": "phoenix_8",
+    "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+  },
+  "means": {
+    "loss": 0.002351989079142248,
+    "comfort": 4.44797211688079e-05,
+    "energy_carbon": 0.0023075093575866453
+  },
+  "parity_max_abs_diff": null,
+  "audit": {
+    "occupied_zone_steps": 82693,
+    "released_steps": 30380,
+    "false_release_steps": 216,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0,
+    "cool_released_steps": 16464
+  },
+  "events": [
+    {
+      "zone": "VAV_31",
+      "start_step": 665,
+      "hour": 13.416666746454826,
+      "steps": 35,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.9477502668747886
+    },
+    {
+      "zone": "VAV_24",
+      "start_step": 4990,
+      "hour": 13.833333324525666,
+      "steps": 39,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.9358918888406904
+    },
+    {
+      "zone": "VAV_34",
+      "start_step": 5582,
+      "hour": 15.166666619681957,
+      "steps": 23,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.978935602354559
+    },
+    {
+      "zone": "VAV_18",
+      "start_step": 6711,
+      "hour": 13.250000057804556,
+      "steps": 68,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.9468733908315147
+    },
+    {
+      "zone": "VAV_22",
+      "start_step": 7590,
+      "hour": 14.500000051475118,
+      "steps": 7,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.977602396438544
+    },
+    {
+      "zone": "VAV_23",
+      "start_step": 7590,
+      "hour": 14.500000051475118,
+      "steps": 44,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.9825619866206279
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

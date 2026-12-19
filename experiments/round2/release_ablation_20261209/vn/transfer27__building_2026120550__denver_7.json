@@ -1,0 +1,67 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "cohort": "transfer27",
+    "building": "building_2026120550",
+    "weather": "denver_7",
+    "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+  },
+  "means": {
+    "loss": 0.0028668216100033693,
+    "comfort": 1.5014873352354736e-05,
+    "energy_carbon": 0.0028518067367673703
+  },
+  "parity_max_abs_diff": null,
+  "audit": {
+    "occupied_zone_steps": 77085,
+    "released_steps": 22845,
+    "false_release_steps": 142,
+    "false_release_comfort_k": 0.131378173828125,
+    "max_false_gap_k": 0.017913818359375,
+    "cool_released_steps": 8772
+  },
+  "events": [
+    {
+      "zone": "VAV_31",
+      "start_step": 962,
+      "hour": 14.166666802314806,
+      "steps": 47,
+      "max_gap_k": 0.017913818359375,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.9652562779583692
+    },
+    {
+      "zone": "VAV_2",
+      "start_step": 5002,
+      "hour": 14.833333380318042,
+      "steps": 30,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.9353669929827128
+    },
+    {
+      "zone": "VAV_43",
+      "start_step": 7299,
+      "hour": 14.250000073180521,
+      "steps": 43,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.9562621212788656
+    },
+    {
+      "zone": "VAV_31",
+      "start_step": 7599,
+      "hour": 15.250000050049847,
+      "steps": 22,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 1.0,
+      "p_vacant": 0.9793978092204565
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

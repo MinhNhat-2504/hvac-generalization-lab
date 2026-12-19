@@ -1,0 +1,50 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "p5",
+    "task": {
+      "building": "building_2026120805",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/elreyleon_p5_20261208/elreyleon/jobs/bench__building_2026120805__fairbanks_2__nb.csv",
+    "trace_sha256": "45d805761b38ea9377d1770c9502e21f0d8f34ef9b9bd3539a77bd23fa35c4e7"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 149117,
+    "released_steps": 6297,
+    "false_release_steps": 43,
+    "false_release_people_steps": 43.0,
+    "false_release_comfort_k": 190.18283081054688,
+    "max_false_gap_k": 6.05926513671875
+  },
+  "false_release_rate": 0.006828648562807686,
+  "events": [
+    {
+      "zone": "VAV_67",
+      "start_step": 5296,
+      "hour": 15,
+      "steps": 43,
+      "max_gap_k": 6.05926513671875,
+      "people": 1.0,
+      "area_m2": 85.24,
+      "ahu_size": 10,
+      "capacity": 2,
+      "departures": 2,
+      "n_zones": 68
+    }
+  ],
+  "n_zones": 68,
+  "occupancy_stats": {
+    "departures_seen": 2133,
+    "departures_credited": 909,
+    "released_zone_steps": 6297,
+    "ahu_on_steps": 23639,
+    "ahu_off_steps": 36841,
+    "shortfall_k": 268241.25633526326
+  }
+}

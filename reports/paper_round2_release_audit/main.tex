@@ -1,0 +1,204 @@
+\documentclass{article}
+\PassOptionsToPackage{numbers,compress}{natbib}
+\usepackage[main,final]{neurips_2026}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,booktabs,amsmath,hyperref,url,array}
+\hypersetup{hidelinks}
+\input{audit_macros}
+\input{followup_macros}
+\input{zone_price_macros}
+\input{pressure_macros}
+\input{joint_macros}
+% Public leaderboard score for M1+R2, submission 59583207.
+\newcommand{\LBguard}{0.00960}
+\title{Released Too Soon: Auditing Occupancy Inference When a Tuned HVAC Controller Meets New Buildings}
+\author{Nhat Trinh Ngoc Minh\\Faculty of Information Technology, Van Lang School of Technology, Van Lang University\\69/68 Dang Thuy Tram Street, Binh Loi Trung Ward, Ho Chi Minh City, Vietnam\\\texttt{nhat.2474802010280@vanlanguni.vn}\\ORCID: 0009-0006-9477-9642}
+\begin{document}\maketitle
+\begin{center}\textbf{Draft, not submitted.} Target: Final Paper Awards, OpenReview, deadline 15 January 2027.\end{center}
+\begin{abstract}
+Widening the comfort band of an apparently empty room saves HVAC energy, but a building-wide head count cannot identify which room became vacant. We audit two public Smart Buildings Challenge controllers against simulator zone occupancy. In 49 trace-matched episodes of elreyleon, the share of released zone-steps that were still occupied rises from \AuditGateRate\% on two training buildings to \AuditTransRate\% on nine generated buildings in the transfer cohort. The second controller shows no increase under its own release definition. Turning off zone release in elreyleon isolates the trade-off: keeping it on lowers pooled loss by 0.25\% across 57 generated-building episodes but raises loss by 15.51\% in the worst episode. We also diagnose a separate failure in which a fixed discomfort price leads to under-cooling in large zones. A guard that combines adaptive discomfort pricing with a load test and deferred release brings both development failures within a predeclared 3\% loss bound relative to Hot Loop Full. On 18 fresh cases, the guarded controller meets the bound and scores 3.09\% below Hot Loop Full, while costing 0.74\% more than unchanged elreyleon, which also meets the bound. On a second fresh cohort where unchanged elreyleon exceeds the bound in four of 18 cases (worst +6.26\%), the guard keeps every case within it and lowers pooled loss by 1.83\%. These results motivate reporting occupancy errors, per-case loss, and the cost of mitigation together.
+\end{abstract}
+
+\section{Introduction}
+The Smart Buildings Challenge~\cite{challenge,challengepaper} asks one policy to run air handlers (AHUs), reheat boxes and a boiler in commercial buildings it has never seen, scoring each five-minute step as $0.6$ comfort $+\,0.2$ energy cost $+\,0.2$ carbon. Round One produced a clear recipe~\cite{seventy,thermidor,mpc3,floorplan,cleanedge,emptyrooms,kelvin}: a zone heat-balance model identified online, a one-step search over AHU operating points priced in score units, scheduled morning starts, and occupancy-based \emph{zone release}. Release matters because the public observation gives only a building-wide head count. When the count drops, a controller can look for the zone whose heat balance just lost about one occupant's 70\,W~\cite{seventy,thermalocc}, and then let that zone drift in a much wider band.
+
+The value of release depends on correctly identifying vacant zones. Prior work estimates that perfect per-room occupancy information reduces loss by 3.7--5.8\%~\cite{specialization,kelvin}, and that disabling release raises loss by about 2.7--3\% in the reported settings~\cite{thermalocc,emptyrooms}. An occupied zone can accumulate comfort loss once its band is widened, even if only one person remains. Round One papers report 0 occupied among 2.47 million released zone-steps~\cite{seventy} and 14 false releases out of 44,890~\cite{thermalocc}. Those results motivate testing whether low error rates persist on new building geometries.
+
+We audit public controller snapshots with simulator occupancy as an offline label. Our main subject is elreyleon~\cite{elrey}, whose author tuned the controller constants with CMA-ES. We make three contributions:
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Occupancy audit and paired ablation} (Section~\ref{sec:audit}). We verify reward parity for 49 elreyleon episodes, count false release against simulator occupancy, and isolate the loss effect of enabling release across 67 paired cases. A second controller provides a check on how the false-release rate changes across cohorts.
+\item \textbf{Two mechanisms behind large losses} (Section~\ref{sec:modes}). We trace underperformance to occupied zones released by mistake and, in a separate case, to the fixed price placed on discomfort in the dispatch objective.
+\item \textbf{Guard evaluation} (Section~\ref{sec:guards}). We select a guard by a predeclared rule, test fresh cohorts including cold-weather geometries, and separate its components in an exposed diagnostic pilot.
+\end{itemize}
+
+\section{Related work}
+\paragraph{Occupancy release in Round One.} Dolhopolov sizes the comfort margin by one 70\,W occupant and releases the zone that loses it~\cite{seventy}. Liu infers a count-constrained posterior and releases only at $P(\text{empty})\ge0.995$~\cite{thermalocc}. Tiwari et al.\ attribute head-count drops with a Bayesian model and a lagged heat input~\cite{cleanedge}. Hamouda adds afternoon release and a holiday guard to a public model-based controller~\cite{emptyrooms}; Zimmermann uses a learned vacancy detector~\cite{startinglate}. We extend these audits by labeling released zone-steps against simulator occupancy across multiple generated geometries and pairing the labels with a release ablation.
+\paragraph{Pricing and transfer.} Sigalov and Antsev argue that the reward itself is the transferable object and price every kelvin~\cite{kelvin}; Tang adapts the comfort margin online with conformal quantiles~\cite{edge}. We test a per-AHU price that responds to measured comfort violations after a fixed price under-cools two large zones in one generated building.
+\paragraph{Evaluation practice.} Shieh and Fu caution that competition gains need not transfer~\cite{shieh}; Tiwari et al.\ and Zimmermann evaluate under both shipped and corrected gas accounting~\cite{cleanedge,startinglate}. We use the energy-balanced accounting throughout and report public leaderboard scores only as context.
+
+\section{Setting and protocol}
+\label{sec:setting}
+\paragraph{Simulator and controllers.} All local episodes run 8,640 five-minute steps on a pinned, energy-balanced simulator (commit \texttt{1fb7560}), reset seed 20261202. The main audited controller is the public elreyleon notebook~\cite{elrey} (heat-balance dispatch with weather-regime constants; occupancy release with a 70\,W signature; release widens the band by 7.1\,K cold and 10.5\,K warm). The paired reference is the frozen public Hot Loop Full notebook~\cite{hotloop}; K4-2 is our earlier locked supervisory layer on that reference. Controllers receive only public observations and building metadata. We use simulator zone occupancy only in offline analysis.
+\paragraph{Cohorts.} \emph{Gate}: 10 cases on two training buildings. \emph{Transfer}: 27 cases, nine generated buildings $\times$ three weather windows. \emph{P5}: 12 cases, six further generated buildings $\times$ two windows. \emph{P6}: 18 cases, six buildings generated after all designs were frozen (first six valid seeds from 2026120900; rejected seeds are the generator's own) $\times$ three weather windows never used with this controller (Atlanta July--August, Denver February--April, Minneapolis September--October). Generated geometry uses the organizers' floor and scenario generators.
+\paragraph{Locking.} Every evaluation stores model source, runner, plan and pass rule with SHA-256 hashes before its first rollout. A candidate must reach a pooled loss at least 1\% below the reference and keep every case within +3\% of it. Cases used to design something are \emph{exposed}; confirmation uses only unexposed cases.
+
+\section{The release audit}
+\label{sec:audit}
+For each of the 49 Gate, Transfer and P5 episodes of unchanged elreyleon, we re-instantiate the policy, replay all 8,640 steps and assert that every reward equals the frozen trace (maximum absolute difference 0.0 in all 49). During occupied-schedule steps we read the controller's own release set and targets, and the simulator's per-zone average occupancy. A \emph{released step} is a zone in the release set whose target band is wider than the comfort band; it is \emph{false} if the simulator has more than zero people in that zone. The controller is never modified.
+
+\begin{table}[t]
+\centering\small
+\caption{False release of unchanged elreyleon, by cohort. A zone-step is false if the zone was released while the simulator still had people in it. Intervals resample whole buildings (10,000 draws), since episodes of one building are correlated.}
+\label{tab:audit}
+\begin{tabular}{lrrrrr}\toprule
+Cohort & Episodes & Released zone-steps & False & Rate & 95\% interval\\\midrule
+Gate (2 training buildings) & 10 & \AuditGateRel & \AuditGateFalse & \AuditGateRate\% & \AuditGateCI\%\\
+Transfer (9 generated) & 27 & \AuditTransRel & \AuditTransFalse & \AuditTransRate\% & \AuditTransCI\%\\
+P5 (6 generated) & 12 & \AuditPfiveRel & \AuditPfiveFalse & \AuditPfiveRate\% & \AuditPfiveCI\%\\\bottomrule
+\end{tabular}
+\end{table}
+
+The false-release rate rises from \AuditGateRate\% on Gate to \AuditTransRate\% on Transfer and is \AuditPfiveRate\% on P5 (Table~\ref{tab:audit}). The Transfer interval is wide because errors concentrate in a few buildings. All \AuditEvents{} false-release events occur in buildings with estimated zone capacity of one or two people (peak building head count divided by zone count, rounded up). Events start between 13:00 and 17:00, with 53\% of false zone-steps in events starting at 13:00. The longest events last 50--68 steps in zones of 390--930\,m$^2$.
+
+On transfer building 2026120550 under Denver weather, zone VAV\_30 is released repeatedly while one person is inside. It accumulates 241 false steps with a temperature gap up to 3.26\,K above the cooling setpoint. The episode scores 14.3\% worse than Hot Loop Full, even though pooled loss on the 39 development episodes is 5.3\% lower than that reference. With M1+R2, the episode scores 1.1\% better than Hot Loop Full. Figure~\ref{fig:denver} shows the sixth day: at 13:35 the controller credits a building-wide departure to VAV\_30, raises its upper target to 36.3\,\textdegree C, and lets the room warm to 27\,\textdegree C while the person remains.
+
+\begin{figure}[t]
+\centering\includegraphics[width=.9\linewidth]{figures/denver_timeline.pdf}
+\caption{One false release (transfer building 2026120550, Denver weather, zone VAV\_30, day 6; simulator clock). Top: the unchanged controller releases the zone at 13:35 although one person is present (grey) and lets it drift 3.3\,K above the cooling setpoint. Bottom: with the confirm-before-release guard (Section~\ref{sec:guards}) the zone's load test actually passes at 14:05 (a 372\,W drop, although the person stays), but the release is deferred to the next credited departure, which never comes that afternoon; that day's comfort loss falls from 2.22 to 0.02. The top replay reproduces the frozen trace reward-for-reward. Values in \texttt{figures/denver\_timeline.csv}.}
+\label{fig:denver}
+\end{figure}
+
+\paragraph{Value of widening the band.} We paired 67 frozen elreyleon runs with reruns that disable zone release via \texttt{OCC\_ENABLED=False} (Table~\ref{tab:releasevalue}). With release enabled, pooled loss on the 57 generated-building cases falls by 0.25\%. On Transfer, 19 of 27 cases improve, yet pooled loss rises by 0.42\%, comfort loss rises by 8.5\%, and the worst individual loss increases by 15.51\% relative to release off.
+
+\begin{table}[t]
+\centering\small
+\caption{Value of widening the comfort band with elreyleon. Loss is averaged over episodes of equal length. Change is $100(\mathrm{ON}/\mathrm{OFF}-1)$, so negative values favor release. Wins count cases whose loss is lower with release on.}
+\label{tab:releasevalue}
+\begin{tabular}{lrrrr}\toprule
+Cohort (cases) & Loss, ON & Loss, OFF & Change & ON wins\\\midrule
+Gate (10) & 0.010889 & 0.010943 & $-0.50\%$ & 9/10\\
+Transfer (27) & 0.006484 & 0.006457 & $+0.42\%$ & 19/27\\
+P5 (12) & 0.013752 & 0.013783 & $-0.22\%$ & 9/12\\
+P6 (18) & 0.008003 & 0.008089 & $-1.06\%$ & 17/18\\\midrule
+All generated (57) & 0.008494 & 0.008515 & $-0.25\%$ & 45/57\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Second controller.} We also audited the unchanged public vietnguyen1004 controller~\cite{vietnguyen} on 49 Gate, Transfer and P5 cases. During scheduled comfort hours outside holidays, the audit counts zones flagged by the controller's occupancy tracker whose learned vacancy probability meets its heating threshold of 0.93. The cooling decision uses the stricter threshold of 0.987. Under this audit definition, false release is 1.66\% (1,373/82,737) on Gate, 1.11\% (3,632/325,851) on Transfer and 1.43\% (1,362/95,294) on P5. We observe no rise in this controller's false-release rate on either generated cohort. The ten Gate cases reproduce their frozen rewards exactly. The different definitions of a released step support comparisons across cohorts within each controller.
+
+\section{Two transfer failures}
+\label{sec:modes}
+On P5 building 2026120806 under Atlanta summer weather, elreyleon has zero false-release steps and scores 5.15\% worse than Hot Loop Full. A zone-level replay (again with exact parity) shows why. Two zones of 1,039 and 1,107\,m$^2$ sit on average 0.78\,K above the cooling setpoint and exceed it by more than 0.1\,K during 72--74\% of occupied steps, while their airflow averages 0.86--0.92\,m$^3$/s against a reachable 2.0\,m$^3$/s. The controller's internal model is accurate (mean estimate error below 0.01\,K) and its own plan reports the shortfall. The dispatch objective uses a fixed price of 34,146\,W per zone-kelvin. At that price, its objective favors saving chiller power over closing the cooling gap. Occupied comfort loss is fourteen times that of Hot Loop Full, alongside an energy-plus-carbon saving of a few percent. A second Atlanta building shows the same pattern at smaller scale.
+
+The Denver case motivates checking when the controller releases a zone. The Atlanta case motivates adapting the price applied to comfort violations in zones that remain active.
+
+\section{Locked guards}
+\label{sec:guards}
+We froze three candidates on top of the unchanged notebook, before running any of them on full episodes:
+\begin{description}\setlength{\itemsep}{1pt}
+\item[M1, adaptive comfort price.] While the building is occupied, if any non-released zone of an AHU reads more than 0.15\,K outside the band, that AHU's comfort price is multiplied by 1.05 (cap $\times$8); otherwise it decays by 0.995 per occupied step. Unoccupied steps hold it, so a learned price carries into the next morning.
+\item[R1, release cap.] A released zone's band widens by at most 2\,K.
+\item[R2, confirm before release.] A newly released zone keeps its normal band for six steps and passes only if its learned disturbance load fell by at least half of 70\,W per credited departure; otherwise it is vetoed until the day's departures reset. As implemented (and as evaluated), a zone that passes is not released at once: it re-enters the release set only at the controller's next credited departure anywhere in the building. R2 combines a load test with a deferral until the next departure the controller credits. Section~\ref{sec:whyr2} traces which part kept VAV\_30 in band.
+\end{description}
+Arms were M1, M1+R1 and M1+R2. The predeclared rule picks, among arms whose worst case stays within +3\% of the reference, the lowest pooled loss. Development used the 39 exposed transfer and P5 cases; a parity run of the unchanged controller inside the same runner reproduced its frozen loss exactly.
+
+\begin{table}[t]
+\centering\small
+\caption{Locked guard evaluation versus Hot Loop Full. Dev cases were exposed; P6 and Cold geometries were generated after selection. Cold uses a known weather window. Worst case and counts above +3\% are relative to Hot Loop Full.}
+\label{tab:guards}
+\begin{tabular}{llrrrr}\toprule
+Stage & Arm & vs reference & vs unchanged & Worst case & Cases $>+3\%$\\\midrule
+Dev (39) & unchanged & $\DevElrey\%$ & -- & +14.32\% & 2\\
+ & M1 & $\DevMonePooled\%$ & $\DevMoneVsElrey\%$ & +\DevMoneWorst\% & \DevMoneTails\\
+ & M1+R1 & $\DevRonePooled\%$ & $\DevRoneVsElrey\%$ & +\DevRoneWorst\% & \DevRoneTails\\
+ & M1+R2 (selected) & $\DevRtwoPooled\%$ & $\DevRtwoVsElrey\%$ & +\DevRtwoWorst\% & \DevRtwoTails\\\midrule
+P6 (18) & K4-2 & $\PsixKfour\%$ & & & \\
+ & unchanged & $\PsixElrey\%$ & -- & +\PsixElreyWorst\% & 0\\
+ & M1+R2 & $\PsixGuard\%$ & +\PsixVsElrey\% & +\PsixWorst\% & 0\\\midrule
+Cold (6) & unchanged & $\ColdOriginalVsReference\%$ & -- & $\ColdOriginalWorst\%$ & 0\\
+ & M1+R2 & $\ColdGuardVsReference\%$ & $\ColdGuardVsOriginal\%$ & $\ColdGuardWorst\%$ & 0\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering\includegraphics[width=.9\linewidth]{figures/insurance.pdf}
+\caption{Per-case loss change versus the reference (Hot Loop Full) for the unchanged controller (x) and the selected guards M1+R2 (y). Points above the diagonal are cases where the guards cost; below, where they help. The two dev tails move from +14.3\% and +5.2\% to $-1.1\%$ and +1.3\%; most other cases sit slightly above the diagonal. Values in \texttt{figures/insurance.csv}.}
+\label{fig:insurance}
+\end{figure}
+
+Table~\ref{tab:guards} and Figure~\ref{fig:insurance} give the outcome. M1 alone already improves the pooled loss by 0.76\% against the unchanged controller; it more than doubles the comfort price somewhere in 21 of 39 cases and reaches its cap in 8. It fixes the Atlanta failure (+5.15\% to +1.14\%) but barely changes the Denver release tail (+14.32\% unchanged, +14.26\% with M1). Adding R1 reduces the Denver excess to +8.74\%. M1+R2 is the only arm with no development case above +3\%, so the rule selects it.
+
+On P6, M1+R2 passes its locked criteria: $\PsixGuard\%$ pooled against the reference, worst case +\PsixWorst\%, and between $\PsixLoboMin\%$ and $\PsixLoboMax\%$ when any one building is left out. It is also $\PsixVsKfour\%$ against K4-2. Unchanged elreyleon also stays within the per-case bound on P6 ($\PsixElrey\%$ pooled, worst +\PsixElreyWorst\%). M1+R2 costs \PsixVsElrey\% against that baseline. R2 vetoes about 46\% of the release candidates it tests in both stages; the P6 arms measure the cost of the combined guard.
+
+\paragraph{What kept the Denver zone in band.}
+\label{sec:whyr2}
+We logged every R2 decision on eight development cases against the simulator's zone occupancy, with the run reproducing the locked result exactly. Of 1,529 load tests, only seven concerned a zone that was occupied in the following hour, all between 14:00 and 15:40. The load test did not separate them: five of the seven occupied zones \emph{passed} with drops of 260--919\,W, far above one occupant's 70\,W, while 561 of the 1,522 tests on truly empty zones ended in a veto. On the five cases without any false release, every one of R2's 523 vetoes hit an empty zone. The protection on the Denver tail comes from the deferral: the occupied zone passed its test but no further departure was credited that afternoon, so it was never released (Figure~\ref{fig:denver}). The measured load changes show why the 70\,W signature was insufficient in this diagnostic. We then locked R3, which keeps the deferral and drops the load test, before any of its rollouts. Against M1+R2 it changes pooled loss by $-0.13\%$ on the 39 development cases and $-0.12\%$ on P7 (below), so the load test accounts for little of the guard's cost.
+
+\paragraph{Cost of the guard.} Against the unchanged controller, M1+R2 improves pooled loss by 0.83\% on the development cohort containing the tails and costs 0.74\% on the fresh P6 cohort without them. On the public leaderboard~\cite{sbboard}, M1+R2 scores \LBguard{} versus 0.00946 for the unchanged controller, a 1.48\% increase (reference 0.01001, K4-2 0.00995). The higher public score is consistent with a mitigation cost. The public score aggregates cases and cannot identify where the guard helps.
+
+\paragraph{A second fresh cohort with tails (P7).} After the R2 diagnosis we locked a new protocol and generated P7: six unused buildings $\times$ three unused weather windows (Phoenix late summer, Singapore, Minneapolis January), 18 cases, run with Hot Loop Full, unchanged elreyleon, M1+R2 and M1+R3. Here the unchanged controller has a tail: four cases exceed the +3\% per-case bound (worst +6.26\%), all in Phoenix or Singapore weather. M1+R2 brings every case within the bound (worst +2.93\%) and improves pooled loss by 1.83\% against unchanged elreyleon ($-9.11\%$ versus $-7.42\%$ against Hot Loop Full). M1+R3 is 0.12\% better pooled but its worst case is +3.02\%, so under the locked rule it fails and M1+R2 remains our selection. Across the three fresh or exposed cohorts the guard costs 0.74\% where no tail occurs (P6) and gains 0.83\% and 1.83\% where tails occur (development, P7).
+
+\paragraph{Independent geometry check.}
+We tested six new buildings across three known windows (Phoenix, Fairbanks and Atlanta) in 54 prespecified runs. The original exceeded Hot Loop Full's loss by more than 3\% in three of 18 cases. M1+R2 brought all three within bounds and introduced no new failures (worst $+2.02\%$). Relative to the original, pooled loss fell 0.735\% overall but rose 0.079\% on the other 15 cases. Omitting one building at a time gave reductions of 0.13--0.97\%. The central 95\% of 10,000 paired bootstrap changes, resampling buildings with all three windows, spanned $-2.09\%$ to $+0.34\%$. With six clusters, the evidence for a mean gain remains uncertain.
+
+\paragraph{Uncertainty across buildings.} Paired bootstrap resampling of whole buildings (20,000 draws, fixed weather windows, six building clusters per cohort) gives a descriptive 95\% interval of $+0.44$ to $+1.17\%$ for M1+R2 versus unchanged elreyleon on P6, and $-2.97$ to $-0.59\%$ on P7. Leaving out any one building preserves the sign in each cohort. Within P7, the Singapore-only interval spans zero ($-3.12$ to $+0.38\%$), so the pooled benefit does not imply a benefit in every weather window. These intervals describe variation within the sampled generator and weather design.
+
+\paragraph{Separating M1 from R2.}
+After P7, we froze a diagnostic $2\times2$ pilot on six exposed P7 cases from five buildings: the four Phoenix/Singapore tails and two controls. Twelve new M1-only/R2-only episodes complete the factorial design using existing original and combined receipts. Table~\ref{tab:factorial} attributes most pooled improvement here to M1. Adding R2 to M1 changes loss by $\PilotRtwoIncrement\%$; the factorial interaction is $\PilotInteraction$ percentage points of original loss. These are different contrasts. The pilot excludes the Denver release failure; it neither supersedes the original selection nor attributes the combined mean benefit to R2.
+
+\begin{table}[t]
+\centering\small
+\caption{Diagnostic factorial pilot, six exposed cases. Loss change is relative to unchanged elreyleon. Component deltas are percentage points of original total loss; before rounding, they sum to the loss change. They are not relative comfort or energy reductions.}
+\label{tab:factorial}
+\begin{tabular}{lrrr}\toprule
+Arm & Loss change & Comfort delta & Energy/carbon delta\\\midrule
+M1-only & $\PilotMoneLoss\%$ & $\PilotMoneComfort$ & $\PilotMoneEnergy$\\
+R2-only & $\PilotRtwoLoss\%$ & $\PilotRtwoComfort$ & $\PilotRtwoEnergy$\\
+M1+R2 & $\PilotCombinedLoss\%$ & $\PilotCombinedComfort$ & $\PilotCombinedEnergy$\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Fresh cold-weather geometries.}
+We locked six further geometries at the known Fairbanks\_3 window, then ran the original, M1+R2 and Hot Loop Full (18 episodes). First-valid seeds were accepted by the generator's geometry checks before any controller outcome. M1+R2 passes the original gate (Table~\ref{tab:guards}), but its $\ColdGuardVsOriginal\%$ change against unchanged elreyleon is concentrated in one building ($\ColdBestVsOriginal\%$). The other five cost $\ColdCostMin\%$ to $\ColdCostMax\%$; excluding the beneficial building changes the pooled result to $\ColdWithoutBest\%$. This checks new geometry, not unseen weather or uniform improvement.
+
+\paragraph{Later extensions.} Three further extensions on top of M1+R2---a cooling margin for morning recovery, a zone-local comfort price, and finer fan-pressure and airflow dispatch---improved some exposed screening cases. None met the unchanged 1\% improvement gate on its screen or regression set (the recovery margin raised loss by 0.38\% on a predeclared ten-case regression set), so none was selected and M1+R2 remains the evaluated guard.
+
+\section{Recommendations}
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item \textbf{Audit release against ground-truth occupancy, by cohort.} Simulator zone occupancy is available offline; reporting the false-release rate on training and on generated buildings separately exposes transfer degradation that pooled loss hides (\AuditGateRate\% versus \AuditTransRate\% here).
+\item \textbf{Report per-case loss and the worst case, not only the pooled score.} Release lowered pooled loss by 0.25\% on 57 generated cases while one case lost 15.51\%.
+\item \textbf{Price mitigation on cohorts with and without failures.} The same guard cost 0.74\% on P6 and gained 0.83\% and 1.83\% where tails occurred; either number alone would mislead.
+\end{enumerate}
+
+\section{Limitations}
+All buildings come from one generator family, and weather windows are drawn from the challenge's set. Release definitions differ across the two audited controllers, so we compare rates only within each controller, and only elreyleon has a paired release ablation. The development cohort informed the guard design, and the factorial pilot deliberately oversamples failures. P6 measures the guard's cost but contains no tails; P7 supplies tails in only two weather windows; the cold-weather benefit depends on a single building. Only seven R2 load tests involved zones occupied in the following hour. Local scores use energy-balanced accounting and may differ from the public leaderboard~\cite{boilerfix,kelvin}.
+
+\section{Conclusion}
+Across 57 generated-building release-ablation episodes, a small pooled benefit coexists with a large loss increase in one episode. M1+R2 bounds the development failures, costs 0.74\% on P6, and removes four P7 tails while improving pooled loss by 1.83\%. The independent check removes three further failures, with uncertain mean savings. Evaluations should report false release, individual losses and mitigation costs together.
+
+\paragraph{Reproducibility.} Protocols and input SHA-256 hashes are stored before rollouts; receipts retain score components and runtime. We check reward parity against frozen traces where available. Original public benchmarks used network-isolated CPU workers; later screens used pinned local CPU runs.
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{challenge} Smart Buildings Challenge organizers. \emph{Official competition description and starter kit}. \url{https://smart-buildings-2026.github.io/competition/competition.html}.
+\bibitem{challengepaper} Judah Goldfeder et al. \emph{The Smart Buildings Challenge: Learning Foundation Models for Real-World Optimization at Scale}. arXiv:2610.18511, 2026.
+\bibitem{seventy} Serhii Dolhopolov. \emph{Seventy Watts: Supervisory HVAC Control from a Floor Plan and a Heat Balance}. SB26 Challenge Round One paper, OpenReview, 2026.
+\bibitem{thermidor} Haritosh Patel and Raphael Ehrmaier. \emph{Buildings That Commission Themselves: Zero-Shot Control from Shared Physics}. SB26 Challenge Round One paper, OpenReview, 2026.
+\bibitem{mpc3} Xiao Han et al. \emph{Identify While Controlling: Training-Free Predictive HVAC Control without a Building-Specific Model}. SB26 Challenge Round One paper, OpenReview, 2026.
+\bibitem{floorplan} Kannappan Sirchabesan. \emph{The Floor Plan Is the Model: A Reduced-Order Twin for HVAC Control of Unseen Buildings}. SB26 Challenge Round One paper, OpenReview, 2026.
+\bibitem{startinglate} Rafael Zimmermann. \emph{Starting Late and Seeing Empty Rooms: A Twin-Driven Supervisory Layer for Building Control}. SB26 Challenge Round One paper, OpenReview, 2026.
+\bibitem{thermalocc} Tsz Chai Alan Liu. \emph{Thermal Inference of Room Occupancy from HVAC Power and Building-Wide Counts}. SB26 Challenge Round One paper, OpenReview, 2026.
+\bibitem{specialization} Shivam Sharma. \emph{Specialization Transfers: An Audit-Driven, Self-Configuring HVAC Controller for Unseen Buildings}. SB26 Challenge Round One paper, OpenReview, 2026.
+\bibitem{cleanedge} Rajneesh Tiwari, Pranshu Rastogi, Partha Pratim Kundu et al. \emph{CleanEdge: Per-Zone Departure Sensing from a Building Head Count for Causal HVAC Control of Unseen Buildings}. SB26 Challenge Round One paper, OpenReview, 2026.
+\bibitem{emptyrooms} Hossam Hamouda Mohamed. \emph{Empty Rooms, Cool Nights and a Virtual Mass Sensor: Physics-Guided Extensions to a Model-Based HVAC Policy that Transfers Zero-Shot}. SB26 Challenge Round One paper, OpenReview, 2026.
+\bibitem{edge} Tze-Hsiang Tang. \emph{Riding the Comfort Edge: Priced Safety Margins for Zero-Shot Cross-Building HVAC Control}. SB26 Challenge Round One paper, OpenReview, 2026.
+\bibitem{kelvin} Konstantin Sigalov and Mikhail Antsev. \emph{Every Kelvin Has a Price: Zero-Shot Building Control by Reward-Priced Dispatch}. SB26 Challenge Round One paper, OpenReview, 2026.
+\bibitem{shieh} Elias T.-H. Shieh and Chun Fu. \emph{Online Identification Can Replace a Floor-Plan Prior on Unseen Buildings}. arXiv:2611.33656, 2026.
+\bibitem{elrey} Kaggle user elreyleon. \emph{alifeofavibecoder}. Public Kaggle notebook, snapshot inspected 8 December 2026; constants tuned by its author with CMA-ES. \url{https://www.kaggle.com/code/elreyleon/alifeofavibecoder}.
+\bibitem{vietnguyen} Kaggle user vietnguyen1004. \emph{Smart Buildings: cpu\_b + occupancy, explained}. Public Kaggle notebook, 2026. \url{https://www.kaggle.com/code/vietnguyen1004/smart-buildings-cpu-b-occupancy-explained}; builds on Kaggle user danielwuu, \emph{cpu-b-conditional-hotwater-20261022}, \url{https://www.kaggle.com/code/danielwuu/cpu-b-conditional-hotwater-20261022}.
+\bibitem{hotloop} Kaggle user penguin069. \emph{Smart Buildings: Hot Loop Full Nov14}. Public notebook, 2026. \url{https://www.kaggle.com/code/penguin069/smart-buildings-hot-loop-full-nov14}.
+\bibitem{boilerfix} Smart Buildings Challenge starter kit. \emph{Energy-balanced hot-water tank}, pull request 2, 2026. \url{https://github.com/smart-buildings-2026/starter-kit/pull/2}.
+\bibitem{sbboard} Smart Buildings Competition. \emph{Public leaderboard}, accessed December 2026. \url{https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard}.
+\end{thebibliography}
+\end{document}

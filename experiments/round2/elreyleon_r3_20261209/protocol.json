@@ -1,0 +1,86 @@
+{
+  "elreyleon": {
+    "kind": "notebook",
+    "path": "experiments/round2/public_rescan_20261208/notebooks/elreyleon/alifeofavibecoder.ipynb",
+    "sha256": "714eb6b4cb84b8cf79207a0c960cbe441506d946c4138c21d26ba6ea97610644",
+    "dependencies": {}
+  },
+  "hot_loop_full": {
+    "kind": "notebook",
+    "kaggle_ref": "penguin069/smart-buildings-hot-loop-full-nov14",
+    "path": "experiments/round2/public_benchmark_20261206/notebooks/smart-buildings-hot-loop-full-nov14/smart-buildings-hot-loop-full-nov14.ipynb",
+    "sha256": "036faa08959a9579ae121ba80542a2e703930dd73f3434d3e7bdbf317206d094",
+    "kernel_metadata": {
+      "id": "penguin069/smart-buildings-hot-loop-full-nov14",
+      "id_no": 144965454,
+      "title": "Smart Buildings: Hot Loop Full Nov14",
+      "code_file": "smart-buildings-hot-loop-full-nov14.ipynb",
+      "language": "python",
+      "kernel_type": "notebook",
+      "is_private": false,
+      "enable_gpu": false,
+      "enable_tpu": false,
+      "enable_internet": false,
+      "keywords": [],
+      "dataset_sources": [],
+      "kernel_sources": [],
+      "competition_sources": [
+        "neurips-2026-smart-buildings"
+      ],
+      "model_sources": [],
+      "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+      "machine_shape": "None"
+    },
+    "scan": {
+      "imports": [
+        "__future__",
+        "collections",
+        "copy",
+        "kaggle_evaluation",
+        "math",
+        "numpy",
+        "pathlib",
+        "re",
+        "sys",
+        "typing"
+      ],
+      "risky": {},
+      "code_chars": 123624
+    }
+  },
+  "dev_plan_sha256": "30b9ca1a2c25f8e295e574da3483d23c44c1e33b24ed64967e743e91fddb19ab",
+  "sources": {
+    "reports/scripts/run_round2_elreyleon_r3.py": "6ac37bc05cfa34abfa41ffed372a1ba9d65ae162386459e47010035606e3f780",
+    "reports/scripts/elreyleon_guards_r3.py": "cf4d8b23c77f868df666ab6c0b76ac865513b9c2d296dfe08dc633062ce9d418",
+    "reports/scripts/elreyleon_guards.py": "4e3b9cc470c0067c9fc79d07819b6d54c1d4972137d0653d142e611f7f0a05f9",
+    "reports/scripts/run_round2_elreyleon_guards.py": "a2a4d0742d45497d60b9251ab9721b6efcb98660aacb387803ce195d6d0298f0",
+    "reports/scripts/run_round2_elreyleon_p6.py": "398d7f0e5f1defb9518bbf61e0083fcdbc086dbb5da159987b5773528df1f15c",
+    "hvaclab/holdout.py": "fa138cce85784c46d01b99e733dfc0a8a9bd362e0f0ab72d4c9a4e7e9ad8a9d5"
+  },
+  "weather_inputs": {
+    "smart_buildings/weather/phoenix_6.yaml": "2ee80b14811bfb4f57440f34b52cac7b38027eeea05e1d254f756b31f3ff9517",
+    "smart_buildings/weather/singapore_3.yaml": "2d1ecadb22b6976be1bf02f06a6e25f50128f9a091839f499d867022287f5677",
+    "smart_buildings/weather/minneapolis_1.yaml": "f4e0c23d9aceeec574236f025510715acae03fa8d5f086cae31bca5138fbc9f1"
+  },
+  "seed_start": 2026120930,
+  "seed_attempts": 30,
+  "buildings": 6,
+  "weather": [
+    "phoenix_6",
+    "singapore_3",
+    "minneapolis_1"
+  ],
+  "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209",
+  "p7_arms": [
+    "hot_loop_full",
+    "elreyleon",
+    "g_m1_r2",
+    "g_m1_r3"
+  ],
+  "steps": 8640,
+  "reset_seed": 20261202,
+  "criteria": "g_m1_r3: pooled <= -1% vs hot_loop_full and every case <= +3%",
+  "kaggle_choice": "r3 if it passes and its P7 pooled loss < r2 P7 pooled loss; else keep r2",
+  "designed_from": "r2_decisions_20261209 diagnostic on 8 exposed dev cases; no R3 rollout before lock",
+  "locked_at": "2026-12-09T08:07:34.639018+00:00"
+}

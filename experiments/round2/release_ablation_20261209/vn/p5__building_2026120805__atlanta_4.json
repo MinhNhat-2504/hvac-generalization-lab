@@ -1,0 +1,107 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "cohort": "p5",
+    "building": "building_2026120805",
+    "weather": "atlanta_4",
+    "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+  },
+  "means": {
+    "loss": 0.005596077087599627,
+    "comfort": 9.129135352060242e-06,
+    "energy_carbon": 0.0055869479518769515
+  },
+  "parity_max_abs_diff": null,
+  "audit": {
+    "occupied_zone_steps": 141659,
+    "released_steps": 8482,
+    "false_release_steps": 75,
+    "false_release_comfort_k": 5.89593505859375,
+    "max_false_gap_k": 0.60150146484375,
+    "cool_released_steps": 4085
+  },
+  "events": [
+    {
+      "zone": "VAV_60",
+      "start_step": 713,
+      "hour": 17.416666661817782,
+      "steps": 18,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9821448931493082
+    },
+    {
+      "zone": "VAV_8",
+      "start_step": 1293,
+      "hour": 17.75000001620092,
+      "steps": 14,
+      "max_gap_k": 0.60150146484375,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9928832524118412
+    },
+    {
+      "zone": "VAV_16",
+      "start_step": 3033,
+      "hour": 18.75000002841969,
+      "steps": 2,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9378340291037924
+    },
+    {
+      "zone": "VAV_19",
+      "start_step": 5026,
+      "hour": 16.83333334651298,
+      "steps": 5,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9467745692505235
+    },
+    {
+      "zone": "VAV_10",
+      "start_step": 5041,
+      "hour": 18.083333334110964,
+      "steps": 10,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9685034323487117
+    },
+    {
+      "zone": "VAV_29",
+      "start_step": 5299,
+      "hour": 15.58333323426656,
+      "steps": 8,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9491664840454633
+    },
+    {
+      "zone": "VAV_40",
+      "start_step": 7338,
+      "hour": 17.50000003935113,
+      "steps": 17,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9530466905106055
+    },
+    {
+      "zone": "VAV_66",
+      "start_step": 8506,
+      "hour": 18.833333354248357,
+      "steps": 1,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.932092666928608
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

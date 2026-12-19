@@ -1,0 +1,87 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "cohort": "transfer27",
+    "building": "building_2026120401",
+    "weather": "fairbanks_2",
+    "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+  },
+  "means": {
+    "loss": 0.010799063726441276,
+    "comfort": 3.7213125693950946e-05,
+    "energy_carbon": 0.010761850594703101
+  },
+  "parity_max_abs_diff": null,
+  "audit": {
+    "occupied_zone_steps": 95357,
+    "released_steps": 8756,
+    "false_release_steps": 123,
+    "false_release_comfort_k": 9.8179931640625,
+    "max_false_gap_k": 0.4637451171875,
+    "cool_released_steps": 2312
+  },
+  "events": [
+    {
+      "zone": "VAV_16",
+      "start_step": 986,
+      "hour": 16.166666675474335,
+      "steps": 33,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9458159474516223
+    },
+    {
+      "zone": "VAV_37",
+      "start_step": 1257,
+      "hour": 14.749999949950153,
+      "steps": 49,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9314586470245545
+    },
+    {
+      "zone": "VAV_22",
+      "start_step": 2704,
+      "hour": 15.33333324545912,
+      "steps": 22,
+      "max_gap_k": 0.4637451171875,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9696510730864101
+    },
+    {
+      "zone": "VAV_10",
+      "start_step": 4731,
+      "hour": 16.25000000685375,
+      "steps": 17,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9503487503965994
+    },
+    {
+      "zone": "VAV_23",
+      "start_step": 5310,
+      "hour": 16.499999980583677,
+      "steps": 1,
+      "max_gap_k": 0.221405029296875,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9739186252620495
+    },
+    {
+      "zone": "VAV_22",
+      "start_step": 7289,
+      "hour": 13.416666746454826,
+      "steps": 1,
+      "max_gap_k": 0.14044189453125,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9877860153034517
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

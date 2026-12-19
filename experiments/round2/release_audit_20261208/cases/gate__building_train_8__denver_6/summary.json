@@ -1,0 +1,36 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "gate",
+    "task": {
+      "building": "building_train_8",
+      "weather": "denver_6",
+      "scenarios": "smart_buildings/training_scenarios",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/public_rescan_20261208/elreyleon/jobs/bench__building_train_8__denver_6__nb.csv",
+    "trace_sha256": "6a29229b48a6d68b096ff7febbd751b504f11c07cbe9edaffd60f2a4546fc2c6"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 64891,
+    "released_steps": 11463,
+    "false_release_steps": 0,
+    "false_release_people_steps": 0.0,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0
+  },
+  "false_release_rate": 0.0,
+  "events": [],
+  "n_zones": 30,
+  "occupancy_stats": {
+    "departures_seen": 940,
+    "departures_credited": 845,
+    "released_zone_steps": 11463,
+    "ahu_on_steps": 9891,
+    "ahu_off_steps": 16029,
+    "shortfall_k": 1.270778022841796
+  }
+}

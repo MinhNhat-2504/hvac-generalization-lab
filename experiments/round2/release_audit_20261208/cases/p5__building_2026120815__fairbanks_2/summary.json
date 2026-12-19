@@ -1,0 +1,36 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "p5",
+    "task": {
+      "building": "building_2026120815",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/elreyleon_p5_20261208/elreyleon/jobs/bench__building_2026120815__fairbanks_2__nb.csv",
+    "trace_sha256": "6ff8e24e52d624b75f7bb37c849f5a35e267c3fe3fccde42825ff873871cc95c"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 86497,
+    "released_steps": 3189,
+    "false_release_steps": 0,
+    "false_release_people_steps": 0.0,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0
+  },
+  "false_release_rate": 0.0,
+  "events": [],
+  "n_zones": 40,
+  "occupancy_stats": {
+    "departures_seen": 1258,
+    "departures_credited": 455,
+    "released_zone_steps": 3189,
+    "ahu_on_steps": 20160,
+    "ahu_off_steps": 31680,
+    "shortfall_k": 86242.39655007566
+  }
+}

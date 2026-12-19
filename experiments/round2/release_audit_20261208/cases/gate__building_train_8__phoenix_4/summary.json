@@ -1,0 +1,36 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "gate",
+    "task": {
+      "building": "building_train_8",
+      "weather": "phoenix_4",
+      "scenarios": "smart_buildings/training_scenarios",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/public_rescan_20261208/elreyleon/jobs/bench__building_train_8__phoenix_4__nb.csv",
+    "trace_sha256": "a1e2dd41745a1ec4e1d5aa3e84a23648d38c7e7979c037a06aaa2332ab8e7ed9"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 64891,
+    "released_steps": 8394,
+    "false_release_steps": 0,
+    "false_release_people_steps": 0.0,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0
+  },
+  "false_release_rate": 0.0,
+  "events": [],
+  "n_zones": 30,
+  "occupancy_stats": {
+    "departures_seen": 940,
+    "departures_credited": 724,
+    "released_zone_steps": 8394,
+    "ahu_on_steps": 9900,
+    "ahu_off_steps": 16020,
+    "shortfall_k": 673.2462219685082
+  }
+}

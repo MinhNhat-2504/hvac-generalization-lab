@@ -1,0 +1,79 @@
+{
+  "models": {
+    "elreyleon": {
+      "kind": "notebook",
+      "path": "experiments/round2/public_rescan_20261208/notebooks/elreyleon/alifeofavibecoder.ipynb",
+      "sha256": "714eb6b4cb84b8cf79207a0c960cbe441506d946c4138c21d26ba6ea97610644",
+      "dependencies": {}
+    },
+    "vietnguyen1004": {
+      "kind": "notebook",
+      "path": "experiments/round2/public_rescan_20261208/notebooks/vietnguyen1004/smart-buildings-cpu-b-occupancy-explained.ipynb",
+      "sha256": "6cf8993124ded99a1fce0d914ce9b983ea631b0439ef44252a2278a4d932bb6b",
+      "dependencies": {
+        "member_0.npz": "3a7338defdb6407e5050cf0226a43fb70f44f4e058459ea9f0cb3dc1088ac577",
+        "member_1.npz": "7cb7aa9d41f4681054b59eb2043e4147a5ce359cd4d051b6b43f1b3ab3aefddc",
+        "policy.py": "185eccbe60fdfc3728b03ecf834de9a2e58943d241d25ce16a1012a043bb33f6",
+        "round2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "round2/runtime.py": "00dab1428d296ac65cb8b9bbb16092a3c49482fc81cd2644f2fe17ac257b28c3"
+      }
+    }
+  },
+  "cases": [
+    {
+      "building": "building_train_1",
+      "weather": "atlanta_2",
+      "scenarios": "smart_buildings/training_scenarios"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "atlanta_1",
+      "scenarios": "smart_buildings/training_scenarios"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/training_scenarios"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "denver_6",
+      "scenarios": "smart_buildings/training_scenarios"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "scenarios": "smart_buildings/training_scenarios"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "fairbanks_8",
+      "scenarios": "smart_buildings/training_scenarios"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "scenarios": "smart_buildings/training_scenarios"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "phoenix_4",
+      "scenarios": "smart_buildings/training_scenarios"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "singapore_8",
+      "scenarios": "smart_buildings/training_scenarios"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "singapore_7",
+      "scenarios": "smart_buildings/training_scenarios"
+    }
+  ],
+  "runner_sha256": "dd95e5ccc8169339b9a0adbd076b0a681b546ffa2fa61fd2675e0dd4485c00c1",
+  "harness_sha256": "f8ada6d771ca7b2e974b50056001955b5fb94b4f69a07c354b4bf7be9ce0219d",
+  "worker_sha256": "de54439ab3bd7be83c65801e3738d520aef80154156c00a94259376ac24ba823",
+  "original_plan_sha256": "d2076090e08e812eef797ab86fcd945705d41efe27414c0d72d645334870a21c",
+  "scope": "Exposed development comparison. Notebook policies unchanged. Network-isolated workers."
+}

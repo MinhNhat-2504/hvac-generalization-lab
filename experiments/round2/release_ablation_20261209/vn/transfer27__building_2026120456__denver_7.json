@@ -1,0 +1,107 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "cohort": "transfer27",
+    "building": "building_2026120456",
+    "weather": "denver_7",
+    "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+  },
+  "means": {
+    "loss": 0.0022039681934688604,
+    "comfort": 1.2435174246397823e-05,
+    "energy_carbon": 0.0021915330212403435
+  },
+  "parity_max_abs_diff": null,
+  "audit": {
+    "occupied_zone_steps": 79022,
+    "released_steps": 4897,
+    "false_release_steps": 165,
+    "false_release_comfort_k": 1.3631591796875,
+    "max_false_gap_k": 0.858428955078125,
+    "cool_released_steps": 1203
+  },
+  "events": [
+    {
+      "zone": "VAV_29",
+      "start_step": 1265,
+      "hour": 15.416666657589477,
+      "steps": 36,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9425843759445915
+    },
+    {
+      "zone": "VAV_2",
+      "start_step": 1535,
+      "hour": 13.9166666895156,
+      "steps": 7,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9351837088721602
+    },
+    {
+      "zone": "VAV_25",
+      "start_step": 1539,
+      "hour": 14.250000073180521,
+      "steps": 56,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9455987502204944
+    },
+    {
+      "zone": "VAV_32",
+      "start_step": 4725,
+      "hour": 15.749999926819479,
+      "steps": 4,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9362150542359138
+    },
+    {
+      "zone": "VAV_25",
+      "start_step": 7026,
+      "hour": 15.499999948524884,
+      "steps": 14,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9317294913269307
+    },
+    {
+      "zone": "VAV_15",
+      "start_step": 7294,
+      "hour": 13.833333324525666,
+      "steps": 7,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9301554402021635
+    },
+    {
+      "zone": "VAV_32",
+      "start_step": 8463,
+      "hour": 15.250000050049847,
+      "steps": 2,
+      "max_gap_k": 0.858428955078125,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9955601340985588
+    },
+    {
+      "zone": "VAV_25",
+      "start_step": 8441,
+      "hour": 13.416666746454826,
+      "steps": 39,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9477944618355505
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

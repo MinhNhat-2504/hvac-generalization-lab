@@ -1,0 +1,300 @@
+{
+  "models": {
+    "hot_loop_full": {
+      "kind": "notebook",
+      "kaggle_ref": "penguin069/smart-buildings-hot-loop-full-nov14",
+      "path": "experiments/round2/public_benchmark_20261206/notebooks/smart-buildings-hot-loop-full-nov14/smart-buildings-hot-loop-full-nov14.ipynb",
+      "sha256": "036faa08959a9579ae121ba80542a2e703930dd73f3434d3e7bdbf317206d094",
+      "kernel_metadata": {
+        "id": "penguin069/smart-buildings-hot-loop-full-nov14",
+        "id_no": 144965454,
+        "title": "Smart Buildings: Hot Loop Full Nov14",
+        "code_file": "smart-buildings-hot-loop-full-nov14.ipynb",
+        "language": "python",
+        "kernel_type": "notebook",
+        "is_private": false,
+        "enable_gpu": false,
+        "enable_tpu": false,
+        "enable_internet": false,
+        "keywords": [],
+        "dataset_sources": [],
+        "kernel_sources": [],
+        "competition_sources": [
+          "neurips-2026-smart-buildings"
+        ],
+        "model_sources": [],
+        "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+        "machine_shape": "None"
+      },
+      "scan": {
+        "imports": [
+          "__future__",
+          "collections",
+          "copy",
+          "kaggle_evaluation",
+          "math",
+          "numpy",
+          "pathlib",
+          "re",
+          "sys",
+          "typing"
+        ],
+        "risky": {},
+        "code_chars": 123624
+      }
+    }
+  },
+  "cases": [
+    {
+      "building": "building_2026120400",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "building": "building_2026120400",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "building": "building_2026120400",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "building": "building_2026120401",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "building": "building_2026120401",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "building": "building_2026120401",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "building": "building_2026120404",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "building": "building_2026120404",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "building": "building_2026120404",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "building": "building_2026120453",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "building": "building_2026120453",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "building": "building_2026120453",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "building": "building_2026120456",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "building": "building_2026120456",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "building": "building_2026120456",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "building": "building_2026120457",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "building": "building_2026120457",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "building": "building_2026120457",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "building": "building_2026120550",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "building": "building_2026120550",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "building": "building_2026120550",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "building": "building_2026120554",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "building": "building_2026120554",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "building": "building_2026120554",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "building": "building_2026120556",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "building": "building_2026120556",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "building": "building_2026120556",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    }
+  ],
+  "references": {
+    "building_2026120400__denver_7": {
+      "path": "experiments/round2/energy_campaign_20261205/jobs/B_exposed_regression__building_2026120400__denver_7__V12.csv",
+      "sha256": "c2d6dbe30e9e494ca3dd45b95d43265b8354e4047831f98a9bb4e862b37c2c28"
+    },
+    "building_2026120400__fairbanks_2": {
+      "path": "experiments/round2/energy_campaign_20261205/jobs/B_exposed_regression__building_2026120400__fairbanks_2__V12.csv",
+      "sha256": "63bf12efb0e0dcc4e84e150157f9e162c1e0c1b22680a89634196eba74da5bfb"
+    },
+    "building_2026120400__phoenix_8": {
+      "path": "experiments/round2/energy_campaign_20261205/jobs/B_exposed_regression__building_2026120400__phoenix_8__V12.csv",
+      "sha256": "e1ba3dabcd553acc75c12155d566b2ba5ca49ccd0daf045dd48c94fab720ddfc"
+    },
+    "building_2026120401__denver_7": {
+      "path": "experiments/round2/energy_campaign_20261205/jobs/B_exposed_regression__building_2026120401__denver_7__V12.csv",
+      "sha256": "2455412f4177b6af82090a62e63ab547c63fd31cf83e16bd900a28cc0a503d51"
+    },
+    "building_2026120401__fairbanks_2": {
+      "path": "experiments/round2/energy_campaign_20261205/jobs/B_exposed_regression__building_2026120401__fairbanks_2__V12.csv",
+      "sha256": "a14d19675a088a59fa1fe7c2d6028e4d5861056e3ec857204a38ab0c7b918bc0"
+    },
+    "building_2026120401__phoenix_8": {
+      "path": "experiments/round2/energy_campaign_20261205/jobs/B_exposed_regression__building_2026120401__phoenix_8__V12.csv",
+      "sha256": "919b4952015865146f413e5130e2d91630a0c989bfa56a6d77a20e72c25e6ec8"
+    },
+    "building_2026120404__denver_7": {
+      "path": "experiments/round2/energy_campaign_20261205/jobs/B_exposed_regression__building_2026120404__denver_7__V12.csv",
+      "sha256": "257e28b923eed7036654b3bc07b2249658d7acc17a11d144f874683c1c3fd8df"
+    },
+    "building_2026120404__fairbanks_2": {
+      "path": "experiments/round2/energy_campaign_20261205/jobs/B_exposed_regression__building_2026120404__fairbanks_2__V12.csv",
+      "sha256": "a9e9f8f76356d5bd1f10f3912f974b33318e048d6468155ad2bcd1acf8059c22"
+    },
+    "building_2026120404__phoenix_8": {
+      "path": "experiments/round2/energy_campaign_20261205/jobs/B_exposed_regression__building_2026120404__phoenix_8__V12.csv",
+      "sha256": "c75dd21442d8c135bd31fdb45fd6fa15998039d6f86b3c75c0415f1052d1fef7"
+    },
+    "building_2026120453__denver_7": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120453__denver_7__V12.csv",
+      "sha256": "32fb2968bf40001245dc9c18ad3622dbb59cbf8fc4f1978f9ae3cf0aa70c7dbd"
+    },
+    "building_2026120453__fairbanks_2": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120453__fairbanks_2__V12.csv",
+      "sha256": "bb213e4d5d4e73b05b6a687ad32126bb44341ec421e9b9fe72f3bb68616814f7"
+    },
+    "building_2026120453__phoenix_8": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120453__phoenix_8__V12.csv",
+      "sha256": "f4e5b033faf70445abc3a92bcf585c03e4538ee4cce9c3476497c1488b98ec0d"
+    },
+    "building_2026120456__denver_7": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120456__denver_7__V12.csv",
+      "sha256": "0288e59aacd3f69be4128dc633b2fb30164c001cd5d7baaa9357d379c7110512"
+    },
+    "building_2026120456__fairbanks_2": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120456__fairbanks_2__V12.csv",
+      "sha256": "6e33cca138e2bff4a0f91cf8bd7bfe020553ca652a86bdb91b1b9585ae086769"
+    },
+    "building_2026120456__phoenix_8": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120456__phoenix_8__V12.csv",
+      "sha256": "0a62e81e8679aac0154d49792a7773af93553dcf5466428a730ff56f5468e8b7"
+    },
+    "building_2026120457__denver_7": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120457__denver_7__V12.csv",
+      "sha256": "635b301f0c648952bfa0d3c0dc57781ffb77d80dd6ed8d7e2f97a9a3f97975db"
+    },
+    "building_2026120457__fairbanks_2": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120457__fairbanks_2__V12.csv",
+      "sha256": "c59100cffe74b312986e922dfae9641084c29a1385e2699aa1032c124148a99c"
+    },
+    "building_2026120457__phoenix_8": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120457__phoenix_8__V12.csv",
+      "sha256": "979be5dc68e2b30e42aac5ca1d5d453c757fa74f532e5e6101a58bbe0b8ecf27"
+    },
+    "building_2026120550__denver_7": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120550__denver_7__V12.csv",
+      "sha256": "6d1682ab672ace485f25b280e5da12b7424976946448ad96350bd946f1d96114"
+    },
+    "building_2026120550__fairbanks_2": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120550__fairbanks_2__V12.csv",
+      "sha256": "da6bd0348e7bdd6bb20f1076c0fad76742e38ddfb7488ad8ce3edc5575020d4b"
+    },
+    "building_2026120550__phoenix_8": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120550__phoenix_8__V12.csv",
+      "sha256": "113de4b083b8e30746e82142f13930bccd8bf0ea2b4b5a2525914826fce23255"
+    },
+    "building_2026120554__denver_7": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120554__denver_7__V12.csv",
+      "sha256": "82f96990d9da2b45d1c198b4e480a1ffefcd4c3fe2b17f4f098f622894c5cbed"
+    },
+    "building_2026120554__fairbanks_2": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120554__fairbanks_2__V12.csv",
+      "sha256": "3d52675cd24c5888487273ff117481d07c5c2b560061e705f9e7c0facd299b4d"
+    },
+    "building_2026120554__phoenix_8": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120554__phoenix_8__V12.csv",
+      "sha256": "48520269b674ada7605fc30880ce740c65e968e152ea946fc49ea4779a6b5d02"
+    },
+    "building_2026120556__denver_7": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120556__denver_7__V12.csv",
+      "sha256": "4e765893e69396b6dc973873941563ef8258adc85989c6c7e3f563e70e907246"
+    },
+    "building_2026120556__fairbanks_2": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120556__fairbanks_2__V12.csv",
+      "sha256": "3f325622bcaa09887356217ea6c017607d48da972416a511bbce7a759d50e587"
+    },
+    "building_2026120556__phoenix_8": {
+      "path": "experiments/round2/v13cand_h3_confirm_20261206/v12_reference/jobs/screen__building_2026120556__phoenix_8__V12.csv",
+      "sha256": "611a9b037bf73606da7c5bc8e89d506f6c4f0023a9604aa66ad0434ab3880b83"
+    }
+  },
+  "source_hashes": {
+    "run_round2_hot_loop_transfer.py": "2914842450904305c31512bb5962ae209934e9b72111b152c9855c46e7532505",
+    "energy_campaign_worker.py": "de54439ab3bd7be83c65801e3738d520aef80154156c00a94259376ac24ba823",
+    "run_public_benchmark.py": "f8ada6d771ca7b2e974b50056001955b5fb94b4f69a07c354b4bf7be9ce0219d"
+  },
+  "scope": "Same 27 generated-geometry cases as H3, known weather, exact public notebook, no tuning. Report all episodes, separate pooled, per-weather and tails."
+}

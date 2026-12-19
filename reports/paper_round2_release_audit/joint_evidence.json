@@ -1,0 +1,1228 @@
+{
+  "review": {
+    "stage": "screen",
+    "completed": 4,
+    "total": 4,
+    "complete": true,
+    "cases": [
+      {
+        "case": {
+          "building": "building_2026120936",
+          "weather": "phoenix_6",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "candidate": {
+          "loss": 0.027988037092760456,
+          "comfort": 0.0006686655609429357,
+          "energy_carbon": 0.027319371542754493
+        },
+        "reference": {
+          "loss": 0.028031511020888137,
+          "comfort": 0.0006494359363466715,
+          "energy_carbon": 0.027382075079922765
+        },
+        "hot_loop": {
+          "loss": 0.027547140973158864,
+          "comfort": 0.00024314431378065328,
+          "energy_carbon": 0.027303996645660876
+        },
+        "vs_r2_pct": -0.1550894923048718,
+        "vs_hot_loop_pct": 1.6005149864052548
+      },
+      {
+        "case": {
+          "building": "building_2026120936",
+          "weather": "singapore_3",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "candidate": {
+          "loss": 0.01983010618850498,
+          "comfort": 0.0002469706026960122,
+          "energy_carbon": 0.019583135579733145
+        },
+        "reference": {
+          "loss": 0.01984863244445576,
+          "comfort": 0.0002485529487179298,
+          "energy_carbon": 0.01960007950731148
+        },
+        "hot_loop": {
+          "loss": 0.01991650000227336,
+          "comfort": 5.7859509713852726e-05,
+          "energy_carbon": 0.019858640498161474
+        },
+        "vs_r2_pct": -0.09333769468815589,
+        "vs_hot_loop_pct": -0.43378010071306594
+      },
+      {
+        "case": {
+          "building": "building_2026120932",
+          "weather": "phoenix_6",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "candidate": {
+          "loss": 0.011310817494466259,
+          "comfort": 0.00024152382285189404,
+          "energy_carbon": 0.011069293675278973
+        },
+        "reference": {
+          "loss": 0.011276475983244518,
+          "comfort": 0.0002142647062206352,
+          "energy_carbon": 0.011062211287241165
+        },
+        "hot_loop": {
+          "loss": 0.011186841897991368,
+          "comfort": 5.578830367584532e-05,
+          "energy_carbon": 0.01113105359640676
+        },
+        "vs_r2_pct": 0.30454116403713094,
+        "vs_hot_loop_pct": 1.1082269473849493
+      },
+      {
+        "case": {
+          "building": "building_2026120550",
+          "weather": "denver_7",
+          "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+        },
+        "candidate": {
+          "loss": 0.0030835363739462897,
+          "comfort": 4.346981064419588e-05,
+          "energy_carbon": 0.0030400665660231074
+        },
+        "reference": {
+          "loss": 0.003083551244790994,
+          "comfort": 4.297273723641702e-05,
+          "energy_carbon": 0.003040578509810195
+        },
+        "hot_loop": {
+          "loss": 0.0031179533976809478,
+          "comfort": 4.110381335117296e-05,
+          "energy": 0.0021922780280143723,
+          "carbon": 0.0008845715578216308
+        },
+        "vs_r2_pct": -0.0004822635825907362,
+        "vs_hot_loop_pct": -1.1038338084288446
+      }
+    ],
+    "passed": false,
+    "pooled_vs_r2_pct": -0.04446251254315303,
+    "worst_vs_r2_pct": 0.30454116403713094,
+    "worst_vs_hot_loop_pct": 1.6005149864052548
+  },
+  "cases": [
+    {
+      "case": {
+        "building": "building_2026120936",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+      },
+      "joint_stats": {
+        "active_calls": 10800,
+        "hard_catalog_chosen": 1,
+        "original_phase_calls": 49680
+      },
+      "vs_r2_pct": -0.1550894923048718,
+      "hourly": [
+        {
+          "hour": "empty:00",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:01",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:02",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:03",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:04",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:05",
+          "same_step_count": true,
+          "loss_delta_pp": -0.004431341056317263,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:06",
+          "same_step_count": true,
+          "loss_delta_pp": -0.010471314517659546,
+          "comfort_delta_pp": -0.0039697938031257075
+        },
+        {
+          "hour": "empty:07",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:08",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:09",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:10",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:11",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:12",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:13",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:14",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:15",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:16",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:17",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:18",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:19",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:20",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:21",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:22",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:23",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "occupied:06",
+          "same_step_count": true,
+          "loss_delta_pp": -0.03593250756479249,
+          "comfort_delta_pp": -0.01153447757243928
+        },
+        {
+          "hour": "occupied:07",
+          "same_step_count": true,
+          "loss_delta_pp": -0.02470495877522502,
+          "comfort_delta_pp": 0.023102528820601397
+        },
+        {
+          "hour": "occupied:08",
+          "same_step_count": true,
+          "loss_delta_pp": -0.028046584888920693,
+          "comfort_delta_pp": 0.018520782171402312
+        },
+        {
+          "hour": "occupied:09",
+          "same_step_count": true,
+          "loss_delta_pp": -0.01942205749528048,
+          "comfort_delta_pp": 0.010403406016146897
+        },
+        {
+          "hour": "occupied:10",
+          "same_step_count": true,
+          "loss_delta_pp": -0.021614819331882924,
+          "comfort_delta_pp": 0.009420822647882186
+        },
+        {
+          "hour": "occupied:11",
+          "same_step_count": true,
+          "loss_delta_pp": -0.020375083982115554,
+          "comfort_delta_pp": 0.007986879183931522
+        },
+        {
+          "hour": "occupied:12",
+          "same_step_count": true,
+          "loss_delta_pp": -0.01092334188467809,
+          "comfort_delta_pp": 0.004279587147081748
+        },
+        {
+          "hour": "occupied:13",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0043881508405451426,
+          "comfort_delta_pp": 0.0030543057093420476
+        },
+        {
+          "hour": "occupied:14",
+          "same_step_count": true,
+          "loss_delta_pp": -0.000872619477050711,
+          "comfort_delta_pp": 0.004672125439617581
+        },
+        {
+          "hour": "occupied:15",
+          "same_step_count": true,
+          "loss_delta_pp": 0.015256560624975907,
+          "comfort_delta_pp": -0.002804095901845605
+        },
+        {
+          "hour": "occupied:16",
+          "same_step_count": true,
+          "loss_delta_pp": 0.011077649512063406,
+          "comfort_delta_pp": 0.0009676917775838995
+        },
+        {
+          "hour": "occupied:17",
+          "same_step_count": true,
+          "loss_delta_pp": -0.008377010699226436,
+          "comfort_delta_pp": -0.0008956320778948303
+        },
+        {
+          "hour": "occupied:18",
+          "same_step_count": true,
+          "loss_delta_pp": 0.005491722629640088,
+          "comfort_delta_pp": 0.005395899109227231
+        },
+        {
+          "hour": "occupied:19",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0026443654421442696,
+          "comfort_delta_pp": 0.0
+        }
+      ],
+      "largest_loss_increases": [
+        {
+          "hour": "occupied:15",
+          "same_step_count": true,
+          "loss_delta_pp": 0.015256560624975907,
+          "comfort_delta_pp": -0.002804095901845605
+        },
+        {
+          "hour": "occupied:16",
+          "same_step_count": true,
+          "loss_delta_pp": 0.011077649512063406,
+          "comfort_delta_pp": 0.0009676917775838995
+        },
+        {
+          "hour": "occupied:18",
+          "same_step_count": true,
+          "loss_delta_pp": 0.005491722629640088,
+          "comfort_delta_pp": 0.005395899109227231
+        },
+        {
+          "hour": "occupied:19",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0026443654421442696,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:00",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        }
+      ]
+    },
+    {
+      "case": {
+        "building": "building_2026120936",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+      },
+      "joint_stats": {
+        "active_calls": 6554,
+        "hard_catalog_chosen": 0,
+        "original_phase_calls": 53926
+      },
+      "vs_r2_pct": -0.09333769468815589,
+      "hourly": [
+        {
+          "hour": "empty:00",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:01",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:02",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:03",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:04",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:05",
+          "same_step_count": true,
+          "loss_delta_pp": -0.002575844464081946,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:06",
+          "same_step_count": true,
+          "loss_delta_pp": -0.011222508594998935,
+          "comfort_delta_pp": -0.0016054539675465775
+        },
+        {
+          "hour": "empty:07",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:08",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:09",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:10",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:11",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:12",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:13",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:14",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:15",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:16",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:17",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:18",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:19",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:20",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:21",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:22",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:23",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "occupied:06",
+          "same_step_count": true,
+          "loss_delta_pp": -0.007660445242012486,
+          "comfort_delta_pp": -0.016660224778330728
+        },
+        {
+          "hour": "occupied:07",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0298882148886684,
+          "comfort_delta_pp": 0.004086749749693006
+        },
+        {
+          "hour": "occupied:08",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0022719332699334257,
+          "comfort_delta_pp": 0.006622989531431886
+        },
+        {
+          "hour": "occupied:09",
+          "same_step_count": true,
+          "loss_delta_pp": -0.004142561718206299,
+          "comfort_delta_pp": 0.005703160542984135
+        },
+        {
+          "hour": "occupied:10",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0006655105402109755,
+          "comfort_delta_pp": 0.003941789426003329
+        },
+        {
+          "hour": "occupied:11",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0010448014770788859,
+          "comfort_delta_pp": 0.0022316895584185777
+        },
+        {
+          "hour": "occupied:12",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0030764371413519453,
+          "comfort_delta_pp": 0.0016294873316524032
+        },
+        {
+          "hour": "occupied:13",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0001618326823729129,
+          "comfort_delta_pp": -0.00035313334018482155
+        },
+        {
+          "hour": "occupied:14",
+          "same_step_count": true,
+          "loss_delta_pp": -0.006039479098170562,
+          "comfort_delta_pp": 0.002152078590099732
+        },
+        {
+          "hour": "occupied:15",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0007642189401495675,
+          "comfort_delta_pp": 0.0015612389556782966
+        },
+        {
+          "hour": "occupied:16",
+          "same_step_count": true,
+          "loss_delta_pp": -0.022459547570437777,
+          "comfort_delta_pp": -0.0036817667906011717
+        },
+        {
+          "hour": "occupied:17",
+          "same_step_count": true,
+          "loss_delta_pp": 0.003559011299687292,
+          "comfort_delta_pp": -0.00606576015461799
+        },
+        {
+          "hour": "occupied:18",
+          "same_step_count": true,
+          "loss_delta_pp": -0.00840725553081725,
+          "comfort_delta_pp": -0.0075349103692665415
+        },
+        {
+          "hour": "occupied:19",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0003007608451826103,
+          "comfort_delta_pp": 0.0
+        }
+      ],
+      "largest_loss_increases": [
+        {
+          "hour": "occupied:17",
+          "same_step_count": true,
+          "loss_delta_pp": 0.003559011299687292,
+          "comfort_delta_pp": -0.00606576015461799
+        },
+        {
+          "hour": "occupied:15",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0007642189401495675,
+          "comfort_delta_pp": 0.0015612389556782966
+        },
+        {
+          "hour": "occupied:10",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0006655105402109755,
+          "comfort_delta_pp": 0.003941789426003329
+        },
+        {
+          "hour": "occupied:19",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0003007608451826103,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "occupied:13",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0001618326823729129,
+          "comfort_delta_pp": -0.00035313334018482155
+        }
+      ]
+    },
+    {
+      "case": {
+        "building": "building_2026120932",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+      },
+      "joint_stats": {
+        "active_calls": 2306,
+        "hard_catalog_chosen": 0,
+        "original_phase_calls": 49534
+      },
+      "vs_r2_pct": 0.30454116403713094,
+      "hourly": [
+        {
+          "hour": "empty:00",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:01",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:02",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:03",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:04",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:05",
+          "same_step_count": true,
+          "loss_delta_pp": 0.010387642160394105,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:06",
+          "same_step_count": true,
+          "loss_delta_pp": -0.006871713429254859,
+          "comfort_delta_pp": -0.0035714454033365373
+        },
+        {
+          "hour": "empty:07",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:08",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:09",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:10",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:11",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:12",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:13",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:14",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:15",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:16",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:17",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:18",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:19",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:20",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:21",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:22",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:23",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "occupied:06",
+          "same_step_count": true,
+          "loss_delta_pp": 0.07798686056202765,
+          "comfort_delta_pp": 0.05988784974024119
+        },
+        {
+          "hour": "occupied:07",
+          "same_step_count": true,
+          "loss_delta_pp": 0.05758794224879838,
+          "comfort_delta_pp": 0.07426522510535147
+        },
+        {
+          "hour": "occupied:08",
+          "same_step_count": true,
+          "loss_delta_pp": 0.045341498665438865,
+          "comfort_delta_pp": 0.035060561948059864
+        },
+        {
+          "hour": "occupied:09",
+          "same_step_count": true,
+          "loss_delta_pp": 0.028103548570450616,
+          "comfort_delta_pp": 0.019440003641242612
+        },
+        {
+          "hour": "occupied:10",
+          "same_step_count": true,
+          "loss_delta_pp": 0.04493899832018406,
+          "comfort_delta_pp": 0.024729840748305067
+        },
+        {
+          "hour": "occupied:11",
+          "same_step_count": true,
+          "loss_delta_pp": 0.03475713395825849,
+          "comfort_delta_pp": 0.019680609808300335
+        },
+        {
+          "hour": "occupied:12",
+          "same_step_count": true,
+          "loss_delta_pp": 0.009078485815841515,
+          "comfort_delta_pp": 0.008719758306698036
+        },
+        {
+          "hour": "occupied:13",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0012504009238936667,
+          "comfort_delta_pp": 0.0009685294911246471
+        },
+        {
+          "hour": "occupied:14",
+          "same_step_count": true,
+          "loss_delta_pp": 0.00014314715450971914,
+          "comfort_delta_pp": -0.0006871595945711701
+        },
+        {
+          "hour": "occupied:15",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0010892828275886827,
+          "comfort_delta_pp": -0.0006177263431748133
+        },
+        {
+          "hour": "occupied:16",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0021645358938619874,
+          "comfort_delta_pp": 0.00038129535470127446
+        },
+        {
+          "hour": "occupied:17",
+          "same_step_count": true,
+          "loss_delta_pp": 4.949369432624642e-05,
+          "comfort_delta_pp": 0.0017334517102815207
+        },
+        {
+          "hour": "occupied:18",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0007395826387702168,
+          "comfort_delta_pp": 0.0017435617853457088
+        },
+        {
+          "hour": "occupied:19",
+          "same_step_count": true,
+          "loss_delta_pp": 0.001452054964760885,
+          "comfort_delta_pp": 0.0
+        }
+      ],
+      "largest_loss_increases": [
+        {
+          "hour": "occupied:06",
+          "same_step_count": true,
+          "loss_delta_pp": 0.07798686056202765,
+          "comfort_delta_pp": 0.05988784974024119
+        },
+        {
+          "hour": "occupied:07",
+          "same_step_count": true,
+          "loss_delta_pp": 0.05758794224879838,
+          "comfort_delta_pp": 0.07426522510535147
+        },
+        {
+          "hour": "occupied:08",
+          "same_step_count": true,
+          "loss_delta_pp": 0.045341498665438865,
+          "comfort_delta_pp": 0.035060561948059864
+        },
+        {
+          "hour": "occupied:10",
+          "same_step_count": true,
+          "loss_delta_pp": 0.04493899832018406,
+          "comfort_delta_pp": 0.024729840748305067
+        },
+        {
+          "hour": "occupied:11",
+          "same_step_count": true,
+          "loss_delta_pp": 0.03475713395825849,
+          "comfort_delta_pp": 0.019680609808300335
+        }
+      ]
+    },
+    {
+      "case": {
+        "building": "building_2026120550",
+        "weather": "denver_7",
+        "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+      },
+      "joint_stats": {
+        "active_calls": 460,
+        "hard_catalog_chosen": 0,
+        "original_phase_calls": 42740
+      },
+      "vs_r2_pct": -0.0004822635825907362,
+      "hourly": [
+        {
+          "hour": "empty:00",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:01",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:02",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:03",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:04",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:05",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0020375257298066566,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:06",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0004583926997492568,
+          "comfort_delta_pp": -7.691782318497565e-06
+        },
+        {
+          "hour": "empty:07",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:08",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:09",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:10",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:11",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:12",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:13",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:14",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:15",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:16",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:17",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:18",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:19",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:20",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:21",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:22",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "empty:23",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "occupied:06",
+          "same_step_count": true,
+          "loss_delta_pp": -9.533408977827784e-05,
+          "comfort_delta_pp": -0.000236780240426008
+        },
+        {
+          "hour": "occupied:07",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0002159456481160257,
+          "comfort_delta_pp": 0.006329676674704043
+        },
+        {
+          "hour": "occupied:08",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0013212681558433994,
+          "comfort_delta_pp": 0.004391428015107486
+        },
+        {
+          "hour": "occupied:09",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0023841309135375186,
+          "comfort_delta_pp": 0.002404748986814211
+        },
+        {
+          "hour": "occupied:10",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0019177347890521387,
+          "comfort_delta_pp": 0.0018581496195845225
+        },
+        {
+          "hour": "occupied:11",
+          "same_step_count": true,
+          "loss_delta_pp": 0.00025804577713170923,
+          "comfort_delta_pp": 0.00018461797275822132
+        },
+        {
+          "hour": "occupied:12",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0006230934452703467,
+          "comfort_delta_pp": 0.0006880682188386897
+        },
+        {
+          "hour": "occupied:13",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0005953598044875884,
+          "comfort_delta_pp": 0.0005688342416322876
+        },
+        {
+          "hour": "occupied:14",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0018602443661605546,
+          "comfort_delta_pp": -3.0205995785414338e-05
+        },
+        {
+          "hour": "occupied:15",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0018182071598988568,
+          "comfort_delta_pp": 5.616122451941268e-06
+        },
+        {
+          "hour": "occupied:16",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0004245944415875591,
+          "comfort_delta_pp": 9.955932266719697e-06
+        },
+        {
+          "hour": "occupied:17",
+          "same_step_count": true,
+          "loss_delta_pp": -0.0004395512676026694,
+          "comfort_delta_pp": 4.986081238120887e-06
+        },
+        {
+          "hour": "occupied:18",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0006301368610446189,
+          "comfort_delta_pp": -5.124341111538548e-05
+        },
+        {
+          "hour": "occupied:19",
+          "same_step_count": true,
+          "loss_delta_pp": -7.9308887836119e-07,
+          "comfort_delta_pp": 0.0
+        }
+      ],
+      "largest_loss_increases": [
+        {
+          "hour": "empty:05",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0020375257298066566,
+          "comfort_delta_pp": 0.0
+        },
+        {
+          "hour": "occupied:10",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0019177347890521387,
+          "comfort_delta_pp": 0.0018581496195845225
+        },
+        {
+          "hour": "occupied:14",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0018602443661605546,
+          "comfort_delta_pp": -3.0205995785414338e-05
+        },
+        {
+          "hour": "occupied:18",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0006301368610446189,
+          "comfort_delta_pp": -5.124341111538548e-05
+        },
+        {
+          "hour": "occupied:13",
+          "same_step_count": true,
+          "loss_delta_pp": 0.0005953598044875884,
+          "comfort_delta_pp": 0.0005688342416322876
+        }
+      ]
+    }
+  ],
+  "active_calls": 20120,
+  "hard_catalog_chosen": 1,
+  "provenance": {
+    "experiments/round2/joint_dispatch_20261213/screen/candidate/building_2026120936__phoenix_6/summary.json": "4362bbcc763eacadccd6f34ff21a1233ba79266948eecbdb8a59d1e24f74b76f",
+    "experiments/round2/zone_price_20261213/screen/m1_r2/building_2026120936__phoenix_6/summary.json": "a8b37e83abf61c02aeda581ba0033c85681d87d2081f8dd62057cde7aec9ebc1",
+    "experiments/round2/joint_dispatch_20261213/screen/candidate/building_2026120936__singapore_3/summary.json": "7ef59a4b6cded6fb72958d7aa104fd9412eeb3b7f79e8b2fec266afa59e36d53",
+    "experiments/round2/zone_price_20261213/screen/m1_r2/building_2026120936__singapore_3/summary.json": "09a16f7c9c5ad01f93c02ed0da3fc3629dd67ca929eb096621a59567908da29e",
+    "experiments/round2/joint_dispatch_20261213/screen/candidate/building_2026120932__phoenix_6/summary.json": "ea8a5026bae699e7f951e903f657ab797b4d792632ed249a4b4e0c058185f770",
+    "experiments/round2/zone_price_20261213/screen/m1_r2/building_2026120932__phoenix_6/summary.json": "30457cbde7e4bdae704fb524aea811ccfc74ecf53d9907e09192f90809e04c3c",
+    "experiments/round2/joint_dispatch_20261213/screen/candidate/building_2026120550__denver_7/summary.json": "66bbd065c3a60ec6a81ec7e08c20575f7f3c4f3fe460ac20c24ae71900f5b34e",
+    "experiments/round2/zone_price_20261213/screen/m1_r2/building_2026120550__denver_7/summary.json": "3336efe5f46c107a85b900b73244ff2770d4173311f6722c982eba410c86d509"
+  },
+  "protocol_sha256": "b5717780a80c25bdf5fc764328d7188cca3e38fb938d8c900226159dd68d2506",
+  "source_sha256": "86fe60dc0b430eb3f5ce7d4ec3ffec2e2bea31c5a4f47bbc98ef64d11e4bbd00",
+  "caveat": "Hour-bin differences describe trajectories, not isolated causal effects. Exposed cases only."
+}

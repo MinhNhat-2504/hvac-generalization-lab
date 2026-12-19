@@ -1,0 +1,89 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "transfer27",
+    "task": {
+      "building": "building_2026120550",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/elreyleon_transfer_20261208/elreyleon/jobs/bench__building_2026120550__denver_7__nb.csv",
+    "trace_sha256": "4d9b43b56f19073632e9058e15e12a4d66182b14a798fe2047f1462dd4365bc5"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 77085,
+    "released_steps": 2427,
+    "false_release_steps": 241,
+    "false_release_people_steps": 241.0,
+    "false_release_comfort_k": 393.1463928222656,
+    "max_false_gap_k": 3.2628173828125
+  },
+  "false_release_rate": 0.09929954676555418,
+  "events": [
+    {
+      "zone": "VAV_30",
+      "start_step": 1530,
+      "hour": 13,
+      "steps": 65,
+      "max_gap_k": 3.2628173828125,
+      "people": 1.0,
+      "area_m2": 607.0,
+      "ahu_size": 10,
+      "capacity": 1,
+      "departures": 1,
+      "n_zones": 48
+    },
+    {
+      "zone": "VAV_48",
+      "start_step": 5568,
+      "hour": 14,
+      "steps": 59,
+      "max_gap_k": 1.57708740234375,
+      "people": 1.0,
+      "area_m2": 602.0,
+      "ahu_size": 10,
+      "capacity": 1,
+      "departures": 1,
+      "n_zones": 48
+    },
+    {
+      "zone": "VAV_32",
+      "start_step": 7004,
+      "hour": 13,
+      "steps": 54,
+      "max_gap_k": 2.7266845703125,
+      "people": 1.0,
+      "area_m2": 435.2,
+      "ahu_size": 10,
+      "capacity": 1,
+      "departures": 1,
+      "n_zones": 48
+    },
+    {
+      "zone": "VAV_30",
+      "start_step": 7004,
+      "hour": 13,
+      "steps": 63,
+      "max_gap_k": 2.12799072265625,
+      "people": 1.0,
+      "area_m2": 607.0,
+      "ahu_size": 10,
+      "capacity": 1,
+      "departures": 1,
+      "n_zones": 48
+    }
+  ],
+  "n_zones": 48,
+  "occupancy_stats": {
+    "departures_seen": 755,
+    "departures_credited": 56,
+    "released_zone_steps": 2427,
+    "ahu_on_steps": 16499,
+    "ahu_off_steps": 26701,
+    "shortfall_k": 94.43499399041872
+  }
+}

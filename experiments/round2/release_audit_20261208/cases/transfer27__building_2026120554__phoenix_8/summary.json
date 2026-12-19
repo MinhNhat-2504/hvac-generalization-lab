@@ -1,0 +1,50 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "transfer27",
+    "task": {
+      "building": "building_2026120554",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/elreyleon_transfer_20261208/elreyleon/jobs/bench__building_2026120554__phoenix_8__nb.csv",
+    "trace_sha256": "973b51ec89dcaaa0fa53f3ac0685f65d2a6267e148e62ea2432e4c5fbfe41303"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 61987,
+    "released_steps": 559,
+    "false_release_steps": 2,
+    "false_release_people_steps": 2.0,
+    "false_release_comfort_k": 0.424591064453125,
+    "max_false_gap_k": 0.272186279296875
+  },
+  "false_release_rate": 0.0035778175313059034,
+  "events": [
+    {
+      "zone": "VAV_16",
+      "start_step": 2705,
+      "hour": 15,
+      "steps": 2,
+      "max_gap_k": 0.272186279296875,
+      "people": 1.0,
+      "area_m2": 928.12,
+      "ahu_size": 10,
+      "capacity": 2,
+      "departures": 2,
+      "n_zones": 29
+    }
+  ],
+  "n_zones": 29,
+  "occupancy_stats": {
+    "departures_seen": 917,
+    "departures_credited": 93,
+    "released_zone_steps": 559,
+    "ahu_on_steps": 15216,
+    "ahu_off_steps": 27984,
+    "shortfall_k": 268.9739875723864
+  }
+}

@@ -1,0 +1,2213 @@
+{
+  "status": "complete",
+  "rule": "Among arms with worst case vs hot_loop_full <= +3%, lowest pooled loss; else lowest worst case. Dev only; the selected arm must be confirmed on a fresh cohort under a separate locked protocol.",
+  "parity": {
+    "got": 0.002547079172683303,
+    "frozen": 0.002547079172683303,
+    "abs_diff": 0.0,
+    "passed": true
+  },
+  "selected": "g_m1_r2",
+  "elreyleon_pooled_vs_hot_loop_pct": -5.3421215821992,
+  "arms": {
+    "g_m1": {
+      "completed": 39,
+      "total": 39,
+      "pooled_vs_hot_loop_pct": -6.059314362819713,
+      "pooled_vs_elreyleon_pct": -0.7576683447889643,
+      "worst": {
+        "cohort": "transfer27",
+        "building": "building_2026120550",
+        "weather": "denver_7",
+        "loss": 0.0035625789466041413,
+        "comfort": 0.000538337398264803,
+        "hot_loop": 0.0031179533976809478,
+        "elreyleon": 0.0035643930177567677,
+        "change_vs_hot_loop_pct": 14.260173011370036,
+        "change_vs_elreyleon_pct": -0.050894251660504874,
+        "guard_stats": {
+          "price_up_steps": 71,
+          "max_price_scale": 1.8856491423232367,
+          "pending": 0,
+          "confirmed": 0,
+          "vetoed": 0
+        }
+      },
+      "cases_worse_than_3pct": 2,
+      "by_cohort": {
+        "transfer27": -5.545826317603297,
+        "p5": -6.598609132781852
+      },
+      "cases": [
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120400",
+          "weather": "denver_7",
+          "loss": 0.002509912686088948,
+          "comfort": 7.14503737399309e-05,
+          "hot_loop": 0.002579419611355307,
+          "elreyleon": 0.002547079172683303,
+          "change_vs_hot_loop_pct": -2.6946730559219922,
+          "change_vs_elreyleon_pct": -1.4591806565321996,
+          "guard_stats": {
+            "price_up_steps": 188,
+            "max_price_scale": 3.6777340200485873,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120400",
+          "weather": "fairbanks_2",
+          "loss": 0.01131452738545704,
+          "comfort": 0.0003145868432357597,
+          "hot_loop": 0.011554501160775612,
+          "elreyleon": 0.011383674421327854,
+          "change_vs_hot_loop_pct": -2.07688563945293,
+          "change_vs_elreyleon_pct": -0.607422817199188,
+          "guard_stats": {
+            "price_up_steps": 709,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120400",
+          "weather": "phoenix_8",
+          "loss": 0.002437748643884919,
+          "comfort": 6.941820496466349e-05,
+          "hot_loop": 0.002502406630529313,
+          "elreyleon": 0.0025013480027316366,
+          "change_vs_hot_loop_pct": -2.5838321340571957,
+          "change_vs_elreyleon_pct": -2.5426033793483738,
+          "guard_stats": {
+            "price_up_steps": 209,
+            "max_price_scale": 2.6426904846821384,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120401",
+          "weather": "denver_7",
+          "loss": 0.0010698819947747408,
+          "comfort": 3.382426775221499e-05,
+          "hot_loop": 0.001152390110766006,
+          "elreyleon": 0.0010698819947747408,
+          "change_vs_hot_loop_pct": -7.159738288314643,
+          "change_vs_elreyleon_pct": 0.0,
+          "guard_stats": {
+            "price_up_steps": 12,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120401",
+          "weather": "fairbanks_2",
+          "loss": 0.010199667747564768,
+          "comfort": 8.670316591804711e-05,
+          "hot_loop": 0.010394834185991318,
+          "elreyleon": 0.010191676386464182,
+          "change_vs_hot_loop_pct": -1.8775329643022864,
+          "change_vs_elreyleon_pct": 0.07841066373730499,
+          "guard_stats": {
+            "price_up_steps": 163,
+            "max_price_scale": 2.6532977051444226,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120401",
+          "weather": "phoenix_8",
+          "loss": 0.0009568076265804006,
+          "comfort": 4.026061665980255e-05,
+          "hot_loop": 0.0010325988196351924,
+          "elreyleon": 0.0009568076265804006,
+          "change_vs_hot_loop_pct": -7.339848895195155,
+          "change_vs_elreyleon_pct": 0.0,
+          "guard_stats": {
+            "price_up_steps": 6,
+            "max_price_scale": 1.05,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120404",
+          "weather": "denver_7",
+          "loss": 0.005679307609140686,
+          "comfort": 0.00010693510932004589,
+          "hot_loop": 0.005614426158246244,
+          "elreyleon": 0.0056727627611577545,
+          "change_vs_hot_loop_pct": 1.1556203441939639,
+          "change_vs_elreyleon_pct": 0.1153732010043651,
+          "guard_stats": {
+            "price_up_steps": 269,
+            "max_price_scale": 4.450975239643304,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120404",
+          "weather": "fairbanks_2",
+          "loss": 0.023759503442821343,
+          "comfort": 0.0032756166125306398,
+          "hot_loop": 0.025821523643913612,
+          "elreyleon": 0.023690305292549535,
+          "change_vs_hot_loop_pct": -7.985664322245789,
+          "change_vs_elreyleon_pct": 0.29209480172283087,
+          "guard_stats": {
+            "price_up_steps": 1592,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120404",
+          "weather": "phoenix_8",
+          "loss": 0.005208451512036647,
+          "comfort": 9.557835539000189e-05,
+          "hot_loop": 0.005267079995624718,
+          "elreyleon": 0.005254496554872987,
+          "change_vs_hot_loop_pct": -1.1131116982611489,
+          "change_vs_elreyleon_pct": -0.8762978975338398,
+          "guard_stats": {
+            "price_up_steps": 311,
+            "max_price_scale": 3.6361901425947747,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120453",
+          "weather": "denver_7",
+          "loss": 0.0008876379881181046,
+          "comfort": 3.854433303102359e-05,
+          "hot_loop": 0.0009494072853259341,
+          "elreyleon": 0.0008876379881181046,
+          "change_vs_hot_loop_pct": -6.506090501151352,
+          "change_vs_elreyleon_pct": 0.0,
+          "guard_stats": {
+            "price_up_steps": 23,
+            "max_price_scale": 1.1576250000000001,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120453",
+          "weather": "fairbanks_2",
+          "loss": 0.0064539990530769736,
+          "comfort": 9.020220825670142e-05,
+          "hot_loop": 0.006569111880793554,
+          "elreyleon": 0.006453803059077422,
+          "change_vs_hot_loop_pct": -1.7523347113807208,
+          "change_vs_elreyleon_pct": 0.0030368760521204408,
+          "guard_stats": {
+            "price_up_steps": 95,
+            "max_price_scale": 1.4071004226562505,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120453",
+          "weather": "phoenix_8",
+          "loss": 0.000803931037132686,
+          "comfort": 4.4609619951659927e-05,
+          "hot_loop": 0.0008594467927503467,
+          "elreyleon": 0.000803931037132686,
+          "change_vs_hot_loop_pct": -6.459475570326212,
+          "change_vs_elreyleon_pct": 0.0,
+          "guard_stats": {
+            "price_up_steps": 12,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120456",
+          "weather": "denver_7",
+          "loss": 0.0022754015615088588,
+          "comfort": 4.954304958421848e-05,
+          "hot_loop": 0.002309031874838015,
+          "elreyleon": 0.0022758823959131186,
+          "change_vs_hot_loop_pct": -1.4564681282936198,
+          "change_vs_elreyleon_pct": -0.021127383608365857,
+          "guard_stats": {
+            "price_up_steps": 66,
+            "max_price_scale": 1.2155062500000002,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120456",
+          "weather": "fairbanks_2",
+          "loss": 0.01218059519572884,
+          "comfort": 0.0005643589623463564,
+          "hot_loop": 0.01271673198056457,
+          "elreyleon": 0.012243879869340743,
+          "change_vs_hot_loop_pct": -4.215995002923134,
+          "change_vs_elreyleon_pct": -0.5168678089563006,
+          "guard_stats": {
+            "price_up_steps": 545,
+            "max_price_scale": 6.385477289908988,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120456",
+          "weather": "phoenix_8",
+          "loss": 0.002464636872032968,
+          "comfort": 6.614212228089715e-05,
+          "hot_loop": 0.0025043610489370216,
+          "elreyleon": 0.0024645615677849684,
+          "change_vs_hot_loop_pct": -1.586200077697042,
+          "change_vs_elreyleon_pct": 0.0030554825241058126,
+          "guard_stats": {
+            "price_up_steps": 80,
+            "max_price_scale": 1.1576250000000001,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120457",
+          "weather": "denver_7",
+          "loss": 0.0013035003501187248,
+          "comfort": 2.336393411299656e-05,
+          "hot_loop": 0.0013799492723634372,
+          "elreyleon": 0.0013034441375051782,
+          "change_vs_hot_loop_pct": -5.539980619271501,
+          "change_vs_elreyleon_pct": 0.004312621609869893,
+          "guard_stats": {
+            "price_up_steps": 32,
+            "max_price_scale": 1.1576250000000001,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120457",
+          "weather": "fairbanks_2",
+          "loss": 0.008135221546540252,
+          "comfort": 0.00011837202104513513,
+          "hot_loop": 0.008328294459320037,
+          "elreyleon": 0.008134787411667385,
+          "change_vs_hot_loop_pct": -2.318276733884217,
+          "change_vs_elreyleon_pct": 0.00533676973837327,
+          "guard_stats": {
+            "price_up_steps": 130,
+            "max_price_scale": 2.406619233691086,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120457",
+          "weather": "phoenix_8",
+          "loss": 0.001129001220926882,
+          "comfort": 3.6469108541518614e-05,
+          "hot_loop": 0.0012206882563389257,
+          "elreyleon": 0.001129001220926882,
+          "change_vs_hot_loop_pct": -7.511093429130744,
+          "change_vs_elreyleon_pct": 0.0,
+          "guard_stats": {
+            "price_up_steps": 24,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120550",
+          "weather": "denver_7",
+          "loss": 0.0035625789466041413,
+          "comfort": 0.000538337398264803,
+          "hot_loop": 0.0031179533976809478,
+          "elreyleon": 0.0035643930177567677,
+          "change_vs_hot_loop_pct": 14.260173011370036,
+          "change_vs_elreyleon_pct": -0.050894251660504874,
+          "guard_stats": {
+            "price_up_steps": 71,
+            "max_price_scale": 1.8856491423232367,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120550",
+          "weather": "fairbanks_2",
+          "loss": 0.012423113305058037,
+          "comfort": 0.0005350387536369551,
+          "hot_loop": 0.01301324940490792,
+          "elreyleon": 0.012409639480097422,
+          "change_vs_hot_loop_pct": -4.534886572044905,
+          "change_vs_elreyleon_pct": 0.10857547459155459,
+          "guard_stats": {
+            "price_up_steps": 564,
+            "max_price_scale": 6.081406942770465,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120550",
+          "weather": "phoenix_8",
+          "loss": 0.002816690635159965,
+          "comfort": 5.803901166284332e-05,
+          "hot_loop": 0.002964907478632186,
+          "elreyleon": 0.0028205989476180015,
+          "change_vs_hot_loop_pct": -4.999037728509437,
+          "change_vs_elreyleon_pct": -0.1385632105314727,
+          "guard_stats": {
+            "price_up_steps": 85,
+            "max_price_scale": 1.477455443789063,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120554",
+          "weather": "denver_7",
+          "loss": 0.0027189416521754017,
+          "comfort": 0.00010359847322620191,
+          "hot_loop": 0.002622298612824057,
+          "elreyleon": 0.00266941721148252,
+          "change_vs_hot_loop_pct": 3.6854322722333244,
+          "change_vs_elreyleon_pct": 1.8552529173728072,
+          "guard_stats": {
+            "price_up_steps": 102,
+            "max_price_scale": 1.4789436648570906,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120554",
+          "weather": "fairbanks_2",
+          "loss": 0.0303523100299961,
+          "comfort": 0.008173621161912361,
+          "hot_loop": 0.03511889768471174,
+          "elreyleon": 0.031427519457765514,
+          "change_vs_hot_loop_pct": -13.572714318965296,
+          "change_vs_elreyleon_pct": -3.421235421441249,
+          "guard_stats": {
+            "price_up_steps": 2381,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120554",
+          "weather": "phoenix_8",
+          "loss": 0.002329024974448691,
+          "comfort": 7.306359901743888e-05,
+          "hot_loop": 0.0023175362956256627,
+          "elreyleon": 0.0023492329280263863,
+          "change_vs_hot_loop_pct": 0.4957281076767961,
+          "change_vs_elreyleon_pct": -0.8601936971261659,
+          "guard_stats": {
+            "price_up_steps": 170,
+            "max_price_scale": 1.5944298640576382,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120556",
+          "weather": "denver_7",
+          "loss": 0.002504737501169319,
+          "comfort": 0.00010992521094618791,
+          "hot_loop": 0.002453408106149861,
+          "elreyleon": 0.002504737501169319,
+          "change_vs_hot_loop_pct": 2.0921670100784606,
+          "change_vs_elreyleon_pct": 0.0,
+          "guard_stats": {
+            "price_up_steps": 33,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120556",
+          "weather": "fairbanks_2",
+          "loss": 0.01651783978473123,
+          "comfort": 0.0009867070386042054,
+          "hot_loop": 0.017769700101204457,
+          "elreyleon": 0.016509558422224145,
+          "change_vs_hot_loop_pct": -7.044915273434316,
+          "change_vs_elreyleon_pct": 0.05016101760746405,
+          "guard_stats": {
+            "price_up_steps": 637,
+            "max_price_scale": 5.003188542033793,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120556",
+          "weather": "phoenix_8",
+          "loss": 0.001846394414890382,
+          "comfort": 6.716390281456086e-05,
+          "hot_loop": 0.001914213271052008,
+          "elreyleon": 0.001846394414890382,
+          "change_vs_hot_loop_pct": -3.5429101441948663,
+          "change_vs_elreyleon_pct": 0.0,
+          "guard_stats": {
+            "price_up_steps": 23,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120805",
+          "weather": "fairbanks_2",
+          "loss": 0.014808349814857727,
+          "comfort": 0.0005253337783693298,
+          "hot_loop": 0.016215041072297463,
+          "elreyleon": 0.014806885870479148,
+          "change_vs_hot_loop_pct": -8.675224756864742,
+          "change_vs_elreyleon_pct": 0.009886916069890006,
+          "guard_stats": {
+            "price_up_steps": 422,
+            "max_price_scale": 3.225099943713704,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120805",
+          "weather": "atlanta_4",
+          "loss": 0.005652322209718258,
+          "comfort": 0.0001049710210739599,
+          "hot_loop": 0.00570143799049329,
+          "elreyleon": 0.005652322209718258,
+          "change_vs_hot_loop_pct": -0.8614630354119246,
+          "change_vs_elreyleon_pct": 0.0,
+          "guard_stats": {
+            "price_up_steps": 2,
+            "max_price_scale": 1.05,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120806",
+          "weather": "fairbanks_2",
+          "loss": 0.04206761747464885,
+          "comfort": 0.008084521772388295,
+          "hot_loop": 0.048995919431270823,
+          "elreyleon": 0.042346670729806295,
+          "change_vs_hot_loop_pct": -14.140569331167818,
+          "change_vs_elreyleon_pct": -0.6589733037998369,
+          "guard_stats": {
+            "price_up_steps": 4163,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120806",
+          "weather": "atlanta_4",
+          "loss": 0.017519088368809235,
+          "comfort": 0.0003653705272464767,
+          "hot_loop": 0.01732077135637961,
+          "elreyleon": 0.01821264337057908,
+          "change_vs_hot_loop_pct": 1.144966401029146,
+          "change_vs_elreyleon_pct": -3.8080963189023986,
+          "guard_stats": {
+            "price_up_steps": 723,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120808",
+          "weather": "fairbanks_2",
+          "loss": 0.016128582923822788,
+          "comfort": 0.001545858120038928,
+          "hot_loop": 0.017695973885636082,
+          "elreyleon": 0.01612235366258498,
+          "change_vs_hot_loop_pct": -8.857330893133575,
+          "change_vs_elreyleon_pct": 0.03863741838305845,
+          "guard_stats": {
+            "price_up_steps": 1753,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120808",
+          "weather": "atlanta_4",
+          "loss": 0.003838468280556147,
+          "comfort": 0.00011412522199854111,
+          "hot_loop": 0.003870131661180928,
+          "elreyleon": 0.003838468280556147,
+          "change_vs_hot_loop_pct": -0.8181473757696178,
+          "change_vs_elreyleon_pct": 0.0,
+          "guard_stats": {
+            "price_up_steps": 12,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120810",
+          "weather": "fairbanks_2",
+          "loss": 0.01528672220672286,
+          "comfort": 0.0017258033255976703,
+          "hot_loop": 0.015908653007345577,
+          "elreyleon": 0.015594825782297523,
+          "change_vs_hot_loop_pct": -3.909386925062419,
+          "change_vs_elreyleon_pct": -1.975678214529375,
+          "guard_stats": {
+            "price_up_steps": 1300,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120810",
+          "weather": "atlanta_4",
+          "loss": 0.013209751425968627,
+          "comfort": 0.00028011649774228306,
+          "hot_loop": 0.012975662200693626,
+          "elreyleon": 0.013287519550735809,
+          "change_vs_hot_loop_pct": 1.804063805410161,
+          "change_vs_elreyleon_pct": -0.5852719498943282,
+          "guard_stats": {
+            "price_up_steps": 300,
+            "max_price_scale": 5.003188542033793,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120811",
+          "weather": "fairbanks_2",
+          "loss": 0.013796227673165302,
+          "comfort": 0.0017677187060925641,
+          "hot_loop": 0.014779417338815569,
+          "elreyleon": 0.013797549415544466,
+          "change_vs_hot_loop_pct": -6.652425079492752,
+          "change_vs_elreyleon_pct": -0.00957954444921194,
+          "guard_stats": {
+            "price_up_steps": 746,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120811",
+          "weather": "atlanta_4",
+          "loss": 0.007288374674467472,
+          "comfort": 8.893836721599238e-05,
+          "hot_loop": 0.0073027089913549,
+          "elreyleon": 0.007288847069720922,
+          "change_vs_hot_loop_pct": -0.19628766399424347,
+          "change_vs_elreyleon_pct": -0.006481069625030589,
+          "guard_stats": {
+            "price_up_steps": 114,
+            "max_price_scale": 2.649757242829667,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120815",
+          "weather": "fairbanks_2",
+          "loss": 0.008827069808120524,
+          "comfort": 0.0003704556619165849,
+          "hot_loop": 0.009221127395485003,
+          "elreyleon": 0.008826199846606852,
+          "change_vs_hot_loop_pct": -4.273420922016813,
+          "change_vs_elreyleon_pct": 0.009856580734535214,
+          "guard_stats": {
+            "price_up_steps": 173,
+            "max_price_scale": 2.1828745883819374,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120815",
+          "weather": "atlanta_4",
+          "loss": 0.0052550979728353455,
+          "comfort": 9.145405060069316e-05,
+          "hot_loop": 0.005254307127253573,
+          "elreyleon": 0.0052550979728353455,
+          "change_vs_hot_loop_pct": 0.0150513771391525,
+          "change_vs_elreyleon_pct": 0.0,
+          "guard_stats": {
+            "price_up_steps": 5,
+            "max_price_scale": 1.05,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        }
+      ]
+    },
+    "g_m1_r1": {
+      "completed": 39,
+      "total": 39,
+      "pooled_vs_hot_loop_pct": -6.138340698683498,
+      "pooled_vs_elreyleon_pct": -0.8411546189213581,
+      "worst": {
+        "cohort": "transfer27",
+        "building": "building_2026120550",
+        "weather": "denver_7",
+        "loss": 0.003390463826577654,
+        "comfort": 0.0003656782221531111,
+        "hot_loop": 0.0031179533976809478,
+        "elreyleon": 0.0035643930177567677,
+        "change_vs_hot_loop_pct": 8.740041756217142,
+        "change_vs_elreyleon_pct": -4.879630004678203,
+        "guard_stats": {
+          "price_up_steps": 69,
+          "max_price_scale": 1.8856491423232367,
+          "pending": 0,
+          "confirmed": 0,
+          "vetoed": 0
+        }
+      },
+      "cases_worse_than_3pct": 2,
+      "by_cohort": {
+        "transfer27": -5.662923970884892,
+        "p5": -6.6376507746293445
+      },
+      "cases": [
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120400",
+          "weather": "denver_7",
+          "loss": 0.0025084558720347215,
+          "comfort": 7.066163284739801e-05,
+          "hot_loop": 0.002579419611355307,
+          "elreyleon": 0.002547079172683303,
+          "change_vs_hot_loop_pct": -2.7511514221332467,
+          "change_vs_elreyleon_pct": -1.516376132426711,
+          "guard_stats": {
+            "price_up_steps": 186,
+            "max_price_scale": 3.7334563223415764,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120400",
+          "weather": "fairbanks_2",
+          "loss": 0.011327395450660804,
+          "comfort": 0.0003122027133187643,
+          "hot_loop": 0.011554501160775612,
+          "elreyleon": 0.011383674421327854,
+          "change_vs_hot_loop_pct": -1.9655172209923633,
+          "change_vs_elreyleon_pct": -0.49438317176050406,
+          "guard_stats": {
+            "price_up_steps": 703,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120400",
+          "weather": "phoenix_8",
+          "loss": 0.0024378474578858906,
+          "comfort": 6.847522431761259e-05,
+          "hot_loop": 0.002502406630529313,
+          "elreyleon": 0.0025013480027316366,
+          "change_vs_hot_loop_pct": -2.579883375299674,
+          "change_vs_elreyleon_pct": -2.5386529493856558,
+          "guard_stats": {
+            "price_up_steps": 205,
+            "max_price_scale": 2.6426904846821384,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120401",
+          "weather": "denver_7",
+          "loss": 0.0010698843964268723,
+          "comfort": 3.382664214030019e-05,
+          "hot_loop": 0.001152390110766006,
+          "elreyleon": 0.0010698819947747408,
+          "change_vs_hot_loop_pct": -7.1595298821413245,
+          "change_vs_elreyleon_pct": 0.00022447822687343688,
+          "guard_stats": {
+            "price_up_steps": 12,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120401",
+          "weather": "fairbanks_2",
+          "loss": 0.010189198277718695,
+          "comfort": 8.216856314067652e-05,
+          "hot_loop": 0.010394834185991318,
+          "elreyleon": 0.010191676386464182,
+          "change_vs_hot_loop_pct": -1.978250971523432,
+          "change_vs_elreyleon_pct": -0.024315025826149306,
+          "guard_stats": {
+            "price_up_steps": 133,
+            "max_price_scale": 2.6532977051444226,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120401",
+          "weather": "phoenix_8",
+          "loss": 0.0009567903885938365,
+          "comfort": 4.023453560078748e-05,
+          "hot_loop": 0.0010325988196351924,
+          "elreyleon": 0.0009568076265804006,
+          "change_vs_hot_loop_pct": -7.34151827407069,
+          "change_vs_elreyleon_pct": -0.0018016146699939561,
+          "guard_stats": {
+            "price_up_steps": 6,
+            "max_price_scale": 1.05,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120404",
+          "weather": "denver_7",
+          "loss": 0.005679307609140686,
+          "comfort": 0.00010693510932004589,
+          "hot_loop": 0.005614426158246244,
+          "elreyleon": 0.0056727627611577545,
+          "change_vs_hot_loop_pct": 1.1556203441939639,
+          "change_vs_elreyleon_pct": 0.1153732010043651,
+          "guard_stats": {
+            "price_up_steps": 269,
+            "max_price_scale": 4.450975239643304,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120404",
+          "weather": "fairbanks_2",
+          "loss": 0.023759503442821343,
+          "comfort": 0.0032756166125306398,
+          "hot_loop": 0.025821523643913612,
+          "elreyleon": 0.023690305292549535,
+          "change_vs_hot_loop_pct": -7.985664322245789,
+          "change_vs_elreyleon_pct": 0.29209480172283087,
+          "guard_stats": {
+            "price_up_steps": 1592,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120404",
+          "weather": "phoenix_8",
+          "loss": 0.005207986608459481,
+          "comfort": 9.554247711676858e-05,
+          "hot_loop": 0.005267079995624718,
+          "elreyleon": 0.005254496554872987,
+          "change_vs_hot_loop_pct": -1.121938288659463,
+          "change_vs_elreyleon_pct": -0.8851456258044843,
+          "guard_stats": {
+            "price_up_steps": 311,
+            "max_price_scale": 3.6361901425947747,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120453",
+          "weather": "denver_7",
+          "loss": 0.0008876379881181046,
+          "comfort": 3.854433303102359e-05,
+          "hot_loop": 0.0009494072853259341,
+          "elreyleon": 0.0008876379881181046,
+          "change_vs_hot_loop_pct": -6.506090501151352,
+          "change_vs_elreyleon_pct": 0.0,
+          "guard_stats": {
+            "price_up_steps": 23,
+            "max_price_scale": 1.1576250000000001,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120453",
+          "weather": "fairbanks_2",
+          "loss": 0.006451420367344512,
+          "comfort": 8.924051843842158e-05,
+          "hot_loop": 0.006569111880793554,
+          "elreyleon": 0.006453803059077422,
+          "change_vs_hot_loop_pct": -1.7915894200727922,
+          "change_vs_elreyleon_pct": -0.03691918874962896,
+          "guard_stats": {
+            "price_up_steps": 97,
+            "max_price_scale": 1.4071004226562505,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120453",
+          "weather": "phoenix_8",
+          "loss": 0.000803899753526383,
+          "comfort": 4.462727746410231e-05,
+          "hot_loop": 0.0008594467927503467,
+          "elreyleon": 0.000803931037132686,
+          "change_vs_hot_loop_pct": -6.46311554042871,
+          "change_vs_elreyleon_pct": -0.0038913295865028452,
+          "guard_stats": {
+            "price_up_steps": 12,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120456",
+          "weather": "denver_7",
+          "loss": 0.00227567592445039,
+          "comfort": 4.934664355685964e-05,
+          "hot_loop": 0.002309031874838015,
+          "elreyleon": 0.0022758823959131186,
+          "change_vs_hot_loop_pct": -1.4445859648414383,
+          "change_vs_elreyleon_pct": -0.009072149909827854,
+          "guard_stats": {
+            "price_up_steps": 66,
+            "max_price_scale": 1.2155062500000002,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120456",
+          "weather": "fairbanks_2",
+          "loss": 0.012177055423651002,
+          "comfort": 0.0005638829403321438,
+          "hot_loop": 0.01271673198056457,
+          "elreyleon": 0.012243879869340743,
+          "change_vs_hot_loop_pct": -4.243830551264072,
+          "change_vs_elreyleon_pct": -0.5457783513302172,
+          "guard_stats": {
+            "price_up_steps": 546,
+            "max_price_scale": 6.385477289908988,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120456",
+          "weather": "phoenix_8",
+          "loss": 0.002456892167765019,
+          "comfort": 6.107029099266393e-05,
+          "hot_loop": 0.0025043610489370216,
+          "elreyleon": 0.0024645615677849684,
+          "change_vs_hot_loop_pct": -1.8954487889096927,
+          "change_vs_elreyleon_pct": -0.3111871953291212,
+          "guard_stats": {
+            "price_up_steps": 80,
+            "max_price_scale": 1.1576250000000001,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120457",
+          "weather": "denver_7",
+          "loss": 0.0013035645091323263,
+          "comfort": 2.3371257793104338e-05,
+          "hot_loop": 0.0013799492723634372,
+          "elreyleon": 0.0013034441375051782,
+          "change_vs_hot_loop_pct": -5.5353312444802345,
+          "change_vs_elreyleon_pct": 0.009234889603981777,
+          "guard_stats": {
+            "price_up_steps": 32,
+            "max_price_scale": 1.1576250000000001,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120457",
+          "weather": "fairbanks_2",
+          "loss": 0.008130786718245039,
+          "comfort": 0.00011781827821547105,
+          "hot_loop": 0.008328294459320037,
+          "elreyleon": 0.008134787411667385,
+          "change_vs_hot_loop_pct": -2.371526871915186,
+          "change_vs_elreyleon_pct": -0.049180061136056,
+          "guard_stats": {
+            "price_up_steps": 130,
+            "max_price_scale": 2.406619233691086,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120457",
+          "weather": "phoenix_8",
+          "loss": 0.0011287280043690779,
+          "comfort": 3.629637940574981e-05,
+          "hot_loop": 0.0012206882563389257,
+          "elreyleon": 0.001129001220926882,
+          "change_vs_hot_loop_pct": -7.533475602170037,
+          "change_vs_elreyleon_pct": -0.02419984608872383,
+          "guard_stats": {
+            "price_up_steps": 24,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120550",
+          "weather": "denver_7",
+          "loss": 0.003390463826577654,
+          "comfort": 0.0003656782221531111,
+          "hot_loop": 0.0031179533976809478,
+          "elreyleon": 0.0035643930177567677,
+          "change_vs_hot_loop_pct": 8.740041756217142,
+          "change_vs_elreyleon_pct": -4.879630004678203,
+          "guard_stats": {
+            "price_up_steps": 69,
+            "max_price_scale": 1.8856491423232367,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120550",
+          "weather": "fairbanks_2",
+          "loss": 0.01242356582777141,
+          "comfort": 0.0005349655298747915,
+          "hot_loop": 0.01301324940490792,
+          "elreyleon": 0.012409639480097422,
+          "change_vs_hot_loop_pct": -4.531409172209622,
+          "change_vs_elreyleon_pct": 0.11222201657286046,
+          "guard_stats": {
+            "price_up_steps": 564,
+            "max_price_scale": 6.081406942770465,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120550",
+          "weather": "phoenix_8",
+          "loss": 0.002814476624832794,
+          "comfort": 5.434653671140093e-05,
+          "hot_loop": 0.002964907478632186,
+          "elreyleon": 0.0028205989476180015,
+          "change_vs_hot_loop_pct": -5.0737115705476015,
+          "change_vs_elreyleon_pct": -0.2170575434121247,
+          "guard_stats": {
+            "price_up_steps": 77,
+            "max_price_scale": 1.4408865793484102,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120554",
+          "weather": "denver_7",
+          "loss": 0.0027189416521754017,
+          "comfort": 0.00010359847322620191,
+          "hot_loop": 0.002622298612824057,
+          "elreyleon": 0.00266941721148252,
+          "change_vs_hot_loop_pct": 3.6854322722333244,
+          "change_vs_elreyleon_pct": 1.8552529173728072,
+          "guard_stats": {
+            "price_up_steps": 102,
+            "max_price_scale": 1.4789436648570906,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120554",
+          "weather": "fairbanks_2",
+          "loss": 0.030331529653609465,
+          "comfort": 0.008151118490409235,
+          "hot_loop": 0.03511889768471174,
+          "elreyleon": 0.031427519457765514,
+          "change_vs_hot_loop_pct": -13.631885812823663,
+          "change_vs_elreyleon_pct": -3.487357014061887,
+          "guard_stats": {
+            "price_up_steps": 2380,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120554",
+          "weather": "phoenix_8",
+          "loss": 0.002323292424344564,
+          "comfort": 6.674522865535954e-05,
+          "hot_loop": 0.0023175362956256627,
+          "elreyleon": 0.0023492329280263863,
+          "change_vs_hot_loop_pct": 0.2483727538492575,
+          "change_vs_elreyleon_pct": -1.1042116502093746,
+          "guard_stats": {
+            "price_up_steps": 170,
+            "max_price_scale": 1.5944298640576382,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120556",
+          "weather": "denver_7",
+          "loss": 0.0025050676843346976,
+          "comfort": 0.00011003762302097249,
+          "hot_loop": 0.002453408106149861,
+          "elreyleon": 0.002504737501169319,
+          "change_vs_hot_loop_pct": 2.105625152837143,
+          "change_vs_elreyleon_pct": 0.013182346063178585,
+          "guard_stats": {
+            "price_up_steps": 34,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120556",
+          "weather": "fairbanks_2",
+          "loss": 0.016518906876311128,
+          "comfort": 0.0009866204319797004,
+          "hot_loop": 0.017769700101204457,
+          "elreyleon": 0.016509558422224145,
+          "change_vs_hot_loop_pct": -7.038910154755785,
+          "change_vs_elreyleon_pct": 0.056624495022217225,
+          "guard_stats": {
+            "price_up_steps": 637,
+            "max_price_scale": 5.003188542033793,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120556",
+          "weather": "phoenix_8",
+          "loss": 0.001847573468195715,
+          "comfort": 6.568221062749616e-05,
+          "hot_loop": 0.001914213271052008,
+          "elreyleon": 0.001846394414890382,
+          "change_vs_hot_loop_pct": -3.4813154763925214,
+          "change_vs_elreyleon_pct": 0.06385706628142529,
+          "guard_stats": {
+            "price_up_steps": 21,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120805",
+          "weather": "fairbanks_2",
+          "loss": 0.014750423799655353,
+          "comfort": 0.00046016931059115595,
+          "hot_loop": 0.016215041072297463,
+          "elreyleon": 0.014806885870479148,
+          "change_vs_hot_loop_pct": -9.032461071864507,
+          "change_vs_elreyleon_pct": -0.38132306359141,
+          "guard_stats": {
+            "price_up_steps": 416,
+            "max_price_scale": 3.225099943713704,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120805",
+          "weather": "atlanta_4",
+          "loss": 0.0056524586608984635,
+          "comfort": 0.00010398179903992295,
+          "hot_loop": 0.00570143799049329,
+          "elreyleon": 0.005652322209718258,
+          "change_vs_hot_loop_pct": -0.8590697588309437,
+          "change_vs_elreyleon_pct": 0.002414072926892885,
+          "guard_stats": {
+            "price_up_steps": 2,
+            "max_price_scale": 1.05,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120806",
+          "weather": "fairbanks_2",
+          "loss": 0.04206761747464885,
+          "comfort": 0.008084521772388295,
+          "hot_loop": 0.048995919431270823,
+          "elreyleon": 0.042346670729806295,
+          "change_vs_hot_loop_pct": -14.140569331167818,
+          "change_vs_elreyleon_pct": -0.6589733037998369,
+          "guard_stats": {
+            "price_up_steps": 4163,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120806",
+          "weather": "atlanta_4",
+          "loss": 0.017517974863693605,
+          "comfort": 0.0003657052032354497,
+          "hot_loop": 0.01732077135637961,
+          "elreyleon": 0.01821264337057908,
+          "change_vs_hot_loop_pct": 1.1385376739665887,
+          "change_vs_elreyleon_pct": -3.814210231600146,
+          "guard_stats": {
+            "price_up_steps": 724,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120808",
+          "weather": "fairbanks_2",
+          "loss": 0.016113470510704584,
+          "comfort": 0.0015192088003083623,
+          "hot_loop": 0.017695973885636082,
+          "elreyleon": 0.01612235366258498,
+          "change_vs_hot_loop_pct": -8.942731183707409,
+          "change_vs_elreyleon_pct": -0.05509835639575522,
+          "guard_stats": {
+            "price_up_steps": 1611,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120808",
+          "weather": "atlanta_4",
+          "loss": 0.00384078745918933,
+          "comfort": 0.00011343985418342489,
+          "hot_loop": 0.003870131661180928,
+          "elreyleon": 0.003838468280556147,
+          "change_vs_hot_loop_pct": -0.7582223180139569,
+          "change_vs_elreyleon_pct": 0.06041937730554281,
+          "guard_stats": {
+            "price_up_steps": 11,
+            "max_price_scale": 1.1025,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120810",
+          "weather": "fairbanks_2",
+          "loss": 0.015286584625236115,
+          "comfort": 0.0017257396713774068,
+          "hot_loop": 0.015908653007345577,
+          "elreyleon": 0.015594825782297523,
+          "change_vs_hot_loop_pct": -3.910251746783533,
+          "change_vs_elreyleon_pct": -1.9765604397537273,
+          "guard_stats": {
+            "price_up_steps": 1300,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120810",
+          "weather": "atlanta_4",
+          "loss": 0.013205176307863027,
+          "comfort": 0.00027593218968048253,
+          "hot_loop": 0.012975662200693626,
+          "elreyleon": 0.013287519550735809,
+          "change_vs_hot_loop_pct": 1.768804579061345,
+          "change_vs_elreyleon_pct": -0.6197036441479509,
+          "guard_stats": {
+            "price_up_steps": 296,
+            "max_price_scale": 5.003188542033793,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120811",
+          "weather": "fairbanks_2",
+          "loss": 0.013796084200322202,
+          "comfort": 0.0017668631500642378,
+          "hot_loop": 0.014779417338815569,
+          "elreyleon": 0.013797549415544466,
+          "change_vs_hot_loop_pct": -6.653395840652077,
+          "change_vs_elreyleon_pct": -0.010619387386379131,
+          "guard_stats": {
+            "price_up_steps": 746,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120811",
+          "weather": "atlanta_4",
+          "loss": 0.007297109532038822,
+          "comfort": 8.683869973303518e-05,
+          "hot_loop": 0.0073027089913549,
+          "elreyleon": 0.007288847069720922,
+          "change_vs_hot_loop_pct": -0.07667646790672222,
+          "change_vs_elreyleon_pct": 0.11335760290847041,
+          "guard_stats": {
+            "price_up_steps": 104,
+            "max_price_scale": 2.649757242829667,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120815",
+          "weather": "fairbanks_2",
+          "loss": 0.008825294599892088,
+          "comfort": 0.00036979175255606,
+          "hot_loop": 0.009221127395485003,
+          "elreyleon": 0.008826199846606852,
+          "change_vs_hot_loop_pct": -4.292672453335033,
+          "change_vs_elreyleon_pct": -0.010256358687732448,
+          "guard_stats": {
+            "price_up_steps": 173,
+            "max_price_scale": 2.1828745883819374,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120815",
+          "weather": "atlanta_4",
+          "loss": 0.0052562737768289585,
+          "comfort": 8.916378825148631e-05,
+          "hot_loop": 0.005254307127253573,
+          "elreyleon": 0.0052550979728353455,
+          "change_vs_hot_loop_pct": 0.037429284732604096,
+          "change_vs_elreyleon_pct": 0.02237453991706939,
+          "guard_stats": {
+            "price_up_steps": 3,
+            "max_price_scale": 1.05,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        }
+      ]
+    },
+    "g_m1_r2": {
+      "completed": 39,
+      "total": 39,
+      "pooled_vs_hot_loop_pct": -6.131323532826705,
+      "pooled_vs_elreyleon_pct": -0.8337414315838787,
+      "worst": {
+        "cohort": "p5",
+        "building": "building_2026120810",
+        "weather": "atlanta_4",
+        "loss": 0.013229201399878708,
+        "comfort": 0.0002695518668610786,
+        "hot_loop": 0.012975662200693626,
+        "elreyleon": 0.013287519550735809,
+        "change_vs_hot_loop_pct": 1.9539596150362826,
+        "change_vs_elreyleon_pct": -0.43889418664201374,
+        "guard_stats": {
+          "price_up_steps": 290,
+          "max_price_scale": 5.003188542033793,
+          "pending": 171,
+          "confirmed": 14,
+          "vetoed": 143
+        }
+      },
+      "cases_worse_than_3pct": 0,
+      "by_cohort": {
+        "transfer27": -5.817149266256571,
+        "p5": -6.4612874733631305
+      },
+      "cases": [
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120400",
+          "weather": "denver_7",
+          "loss": 0.002529827075150698,
+          "comfort": 7.230138252338897e-05,
+          "hot_loop": 0.002579419611355307,
+          "elreyleon": 0.002547079172683303,
+          "change_vs_hot_loop_pct": -1.9226238331401913,
+          "change_vs_elreyleon_pct": -0.6773286719010896,
+          "guard_stats": {
+            "price_up_steps": 192,
+            "max_price_scale": 3.7147890407298685,
+            "pending": 281,
+            "confirmed": 175,
+            "vetoed": 99
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120400",
+          "weather": "fairbanks_2",
+          "loss": 0.011340622611436613,
+          "comfort": 0.0003098165861735288,
+          "hot_loop": 0.011554501160775612,
+          "elreyleon": 0.011383674421327854,
+          "change_vs_hot_loop_pct": -1.851040961119621,
+          "change_vs_elreyleon_pct": -0.3781890477347227,
+          "guard_stats": {
+            "price_up_steps": 759,
+            "max_price_scale": 8.0,
+            "pending": 215,
+            "confirmed": 171,
+            "vetoed": 36
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120400",
+          "weather": "phoenix_8",
+          "loss": 0.002455374187649934,
+          "comfort": 7.085662205690386e-05,
+          "hot_loop": 0.002502406630529313,
+          "elreyleon": 0.0025013480027316366,
+          "change_vs_hot_loop_pct": -1.879488421489306,
+          "change_vs_elreyleon_pct": -1.8379615723800202,
+          "guard_stats": {
+            "price_up_steps": 201,
+            "max_price_scale": 2.884503435924921,
+            "pending": 244,
+            "confirmed": 159,
+            "vetoed": 79
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120401",
+          "weather": "denver_7",
+          "loss": 0.0010893989489550939,
+          "comfort": 3.205917155865678e-05,
+          "hot_loop": 0.001152390110766006,
+          "elreyleon": 0.0010698819947747408,
+          "change_vs_hot_loop_pct": -5.466131757156544,
+          "change_vs_elreyleon_pct": 1.8242155934647952,
+          "guard_stats": {
+            "price_up_steps": 11,
+            "max_price_scale": 1.1025,
+            "pending": 423,
+            "confirmed": 197,
+            "vetoed": 202
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120401",
+          "weather": "fairbanks_2",
+          "loss": 0.01023930061523991,
+          "comfort": 8.493480182210947e-05,
+          "hot_loop": 0.010394834185991318,
+          "elreyleon": 0.010191676386464182,
+          "change_vs_hot_loop_pct": -1.4962583141635455,
+          "change_vs_elreyleon_pct": 0.46728552761916564,
+          "guard_stats": {
+            "price_up_steps": 151,
+            "max_price_scale": 2.5269501953756404,
+            "pending": 291,
+            "confirmed": 168,
+            "vetoed": 107
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120401",
+          "weather": "phoenix_8",
+          "loss": 0.0009752611082079612,
+          "comfort": 3.660947872180737e-05,
+          "hot_loop": 0.0010325988196351924,
+          "elreyleon": 0.0009568076265804006,
+          "change_vs_hot_loop_pct": -5.552757792952745,
+          "change_vs_elreyleon_pct": 1.9286511849317955,
+          "guard_stats": {
+            "price_up_steps": 4,
+            "max_price_scale": 1.05,
+            "pending": 450,
+            "confirmed": 172,
+            "vetoed": 253
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120404",
+          "weather": "denver_7",
+          "loss": 0.005679307609140686,
+          "comfort": 0.00010693510932004589,
+          "hot_loop": 0.005614426158246244,
+          "elreyleon": 0.0056727627611577545,
+          "change_vs_hot_loop_pct": 1.1556203441939639,
+          "change_vs_elreyleon_pct": 0.1153732010043651,
+          "guard_stats": {
+            "price_up_steps": 269,
+            "max_price_scale": 4.450975239643304,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120404",
+          "weather": "fairbanks_2",
+          "loss": 0.023759503442821343,
+          "comfort": 0.0032756166125306398,
+          "hot_loop": 0.025821523643913612,
+          "elreyleon": 0.023690305292549535,
+          "change_vs_hot_loop_pct": -7.985664322245789,
+          "change_vs_elreyleon_pct": 0.29209480172283087,
+          "guard_stats": {
+            "price_up_steps": 1592,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120404",
+          "weather": "phoenix_8",
+          "loss": 0.005210299760053174,
+          "comfort": 9.459603554849109e-05,
+          "hot_loop": 0.005267079995624718,
+          "elreyleon": 0.005254496554872987,
+          "change_vs_hot_loop_pct": -1.0780211354054048,
+          "change_vs_elreyleon_pct": -0.8411232999824714,
+          "guard_stats": {
+            "price_up_steps": 314,
+            "max_price_scale": 3.6361901425947747,
+            "pending": 5,
+            "confirmed": 2,
+            "vetoed": 3
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120453",
+          "weather": "denver_7",
+          "loss": 0.0008944524217225888,
+          "comfort": 3.6682492344057436e-05,
+          "hot_loop": 0.0009494072853259341,
+          "elreyleon": 0.0008876379881181046,
+          "change_vs_hot_loop_pct": -5.788333885017439,
+          "change_vs_elreyleon_pct": 0.7677041424208886,
+          "guard_stats": {
+            "price_up_steps": 17,
+            "max_price_scale": 1.1576250000000001,
+            "pending": 372,
+            "confirmed": 188,
+            "vetoed": 164
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120453",
+          "weather": "fairbanks_2",
+          "loss": 0.006478175875249943,
+          "comfort": 8.945097763184027e-05,
+          "hot_loop": 0.006569111880793554,
+          "elreyleon": 0.006453803059077422,
+          "change_vs_hot_loop_pct": -1.384296799838125,
+          "change_vs_elreyleon_pct": 0.377650448106559,
+          "guard_stats": {
+            "price_up_steps": 98,
+            "max_price_scale": 1.4071004226562505,
+            "pending": 332,
+            "confirmed": 197,
+            "vetoed": 111
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120453",
+          "weather": "phoenix_8",
+          "loss": 0.0008161167862592446,
+          "comfort": 4.1863640272457715e-05,
+          "hot_loop": 0.0008594467927503467,
+          "elreyleon": 0.000803931037132686,
+          "change_vs_hot_loop_pct": -5.041615939067057,
+          "change_vs_elreyleon_pct": 1.5157704533986571,
+          "guard_stats": {
+            "price_up_steps": 9,
+            "max_price_scale": 1.05,
+            "pending": 383,
+            "confirmed": 165,
+            "vetoed": 198
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120456",
+          "weather": "denver_7",
+          "loss": 0.0022730664373987702,
+          "comfort": 4.946855517007692e-05,
+          "hot_loop": 0.002309031874838015,
+          "elreyleon": 0.0022758823959131186,
+          "change_vs_hot_loop_pct": -1.55759813587536,
+          "change_vs_elreyleon_pct": -0.12373040537617674,
+          "guard_stats": {
+            "price_up_steps": 68,
+            "max_price_scale": 1.2155062500000002,
+            "pending": 62,
+            "confirmed": 33,
+            "vetoed": 26
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120456",
+          "weather": "fairbanks_2",
+          "loss": 0.012188045677702854,
+          "comfort": 0.0005639205751581586,
+          "hot_loop": 0.01271673198056457,
+          "elreyleon": 0.012243879869340743,
+          "change_vs_hot_loop_pct": -4.157406979007872,
+          "change_vs_elreyleon_pct": -0.4560171468008356,
+          "guard_stats": {
+            "price_up_steps": 541,
+            "max_price_scale": 6.385477289908988,
+            "pending": 56,
+            "confirmed": 44,
+            "vetoed": 8
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120456",
+          "weather": "phoenix_8",
+          "loss": 0.002471984999671985,
+          "comfort": 6.0205630609550646e-05,
+          "hot_loop": 0.0025043610489370216,
+          "elreyleon": 0.0024645615677849684,
+          "change_vs_hot_loop_pct": -1.292786807987556,
+          "change_vs_elreyleon_pct": 0.301206996978709,
+          "guard_stats": {
+            "price_up_steps": 77,
+            "max_price_scale": 1.1576250000000001,
+            "pending": 88,
+            "confirmed": 42,
+            "vetoed": 43
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120457",
+          "weather": "denver_7",
+          "loss": 0.0013128609586950098,
+          "comfort": 2.2142616493241208e-05,
+          "hot_loop": 0.0013799492723634372,
+          "elreyleon": 0.0013034441375051782,
+          "change_vs_hot_loop_pct": -4.861650715140087,
+          "change_vs_elreyleon_pct": 0.7224568294776024,
+          "guard_stats": {
+            "price_up_steps": 34,
+            "max_price_scale": 1.1576250000000001,
+            "pending": 102,
+            "confirmed": 64,
+            "vetoed": 36
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120457",
+          "weather": "fairbanks_2",
+          "loss": 0.008141125620427922,
+          "comfort": 0.00011795812834897234,
+          "hot_loop": 0.008328294459320037,
+          "elreyleon": 0.008134787411667385,
+          "change_vs_hot_loop_pct": -2.247384981479106,
+          "change_vs_elreyleon_pct": 0.07791486660666536,
+          "guard_stats": {
+            "price_up_steps": 128,
+            "max_price_scale": 2.406619233691086,
+            "pending": 91,
+            "confirmed": 72,
+            "vetoed": 11
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120457",
+          "weather": "phoenix_8",
+          "loss": 0.0011468261195916427,
+          "comfort": 3.056166673027086e-05,
+          "hot_loop": 0.0012206882563389257,
+          "elreyleon": 0.001129001220926882,
+          "change_vs_hot_loop_pct": -6.0508599442751665,
+          "change_vs_elreyleon_pct": 1.578820140701609,
+          "guard_stats": {
+            "price_up_steps": 22,
+            "max_price_scale": 1.1576250000000001,
+            "pending": 282,
+            "confirmed": 150,
+            "vetoed": 123
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120550",
+          "weather": "denver_7",
+          "loss": 0.003083551244790994,
+          "comfort": 4.297273723641702e-05,
+          "hot_loop": 0.0031179533976809478,
+          "elreyleon": 0.0035643930177567677,
+          "change_vs_hot_loop_pct": -1.1033568659346016,
+          "change_vs_elreyleon_pct": -13.490144621268197,
+          "guard_stats": {
+            "price_up_steps": 69,
+            "max_price_scale": 1.8856491423232367,
+            "pending": 55,
+            "confirmed": 31,
+            "vetoed": 22
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120550",
+          "weather": "fairbanks_2",
+          "loss": 0.012427192692647564,
+          "comfort": 0.0005354094647714121,
+          "hot_loop": 0.01301324940490792,
+          "elreyleon": 0.012409639480097422,
+          "change_vs_hot_loop_pct": -4.503538616875558,
+          "change_vs_elreyleon_pct": 0.1414482070836387,
+          "guard_stats": {
+            "price_up_steps": 567,
+            "max_price_scale": 6.081406942770465,
+            "pending": 27,
+            "confirmed": 22,
+            "vetoed": 2
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120550",
+          "weather": "phoenix_8",
+          "loss": 0.0028955649073437867,
+          "comfort": 5.33159837644427e-05,
+          "hot_loop": 0.002964907478632186,
+          "elreyleon": 0.0028205989476180015,
+          "change_vs_hot_loop_pct": -2.3387769024209026,
+          "change_vs_elreyleon_pct": 2.657802868043113,
+          "guard_stats": {
+            "price_up_steps": 81,
+            "max_price_scale": 1.4408865793484102,
+            "pending": 286,
+            "confirmed": 104,
+            "vetoed": 178
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120554",
+          "weather": "denver_7",
+          "loss": 0.002655357572826831,
+          "comfort": 3.989821352866209e-05,
+          "hot_loop": 0.002622298612824057,
+          "elreyleon": 0.00266941721148252,
+          "change_vs_hot_loop_pct": 1.2606863246276578,
+          "change_vs_elreyleon_pct": -0.5266931896300009,
+          "guard_stats": {
+            "price_up_steps": 103,
+            "max_price_scale": 1.477455443789063,
+            "pending": 1,
+            "confirmed": 1,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120554",
+          "weather": "fairbanks_2",
+          "loss": 0.030153014802836515,
+          "comfort": 0.007954455486637322,
+          "hot_loop": 0.03511889768471174,
+          "elreyleon": 0.031427519457765514,
+          "change_vs_hot_loop_pct": -14.140201456371503,
+          "change_vs_elreyleon_pct": -4.055377824653861,
+          "guard_stats": {
+            "price_up_steps": 2366,
+            "max_price_scale": 8.0,
+            "pending": 7,
+            "confirmed": 7,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120554",
+          "weather": "phoenix_8",
+          "loss": 0.0023263130064623072,
+          "comfort": 6.673105691437386e-05,
+          "hot_loop": 0.0023175362956256627,
+          "elreyleon": 0.0023492329280263863,
+          "change_vs_hot_loop_pct": 0.37870866804592396,
+          "change_vs_elreyleon_pct": -0.9756342715379174,
+          "guard_stats": {
+            "price_up_steps": 170,
+            "max_price_scale": 1.5944298640576382,
+            "pending": 8,
+            "confirmed": 8,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120556",
+          "weather": "denver_7",
+          "loss": 0.002432010768006244,
+          "comfort": 2.9762517320556612e-05,
+          "hot_loop": 0.002453408106149861,
+          "elreyleon": 0.002504737501169319,
+          "change_vs_hot_loop_pct": -0.8721475277586599,
+          "change_vs_elreyleon_pct": -2.903567065575652,
+          "guard_stats": {
+            "price_up_steps": 32,
+            "max_price_scale": 1.1025,
+            "pending": 78,
+            "confirmed": 58,
+            "vetoed": 18
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120556",
+          "weather": "fairbanks_2",
+          "loss": 0.016521505449480015,
+          "comfort": 0.0009861932447274876,
+          "hot_loop": 0.017769700101204457,
+          "elreyleon": 0.016509558422224145,
+          "change_vs_hot_loop_pct": -7.0242865361573426,
+          "change_vs_elreyleon_pct": 0.07236430527290949,
+          "guard_stats": {
+            "price_up_steps": 637,
+            "max_price_scale": 5.003188542033793,
+            "pending": 31,
+            "confirmed": 26,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "transfer27",
+          "building": "building_2026120556",
+          "weather": "phoenix_8",
+          "loss": 0.0018459385602915923,
+          "comfort": 3.3797309774977935e-05,
+          "hot_loop": 0.001914213271052008,
+          "elreyleon": 0.001846394414890382,
+          "change_vs_hot_loop_pct": -3.566724345343897,
+          "change_vs_elreyleon_pct": -0.024688906937397892,
+          "guard_stats": {
+            "price_up_steps": 21,
+            "max_price_scale": 1.1025,
+            "pending": 217,
+            "confirmed": 133,
+            "vetoed": 79
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120805",
+          "weather": "fairbanks_2",
+          "loss": 0.014714709620226652,
+          "comfort": 0.00041887337752192924,
+          "hot_loop": 0.016215041072297463,
+          "elreyleon": 0.014806885870479148,
+          "change_vs_hot_loop_pct": -9.25271447282392,
+          "change_vs_elreyleon_pct": -0.6225228657719906,
+          "guard_stats": {
+            "price_up_steps": 429,
+            "max_price_scale": 3.225099943713704,
+            "pending": 195,
+            "confirmed": 156,
+            "vetoed": 27
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120805",
+          "weather": "atlanta_4",
+          "loss": 0.005700014186950536,
+          "comfort": 9.64870263167614e-05,
+          "hot_loop": 0.00570143799049329,
+          "elreyleon": 0.005652322209718258,
+          "change_vs_hot_loop_pct": -0.02497270943098151,
+          "change_vs_elreyleon_pct": 0.8437589978554261,
+          "guard_stats": {
+            "price_up_steps": 2,
+            "max_price_scale": 1.05,
+            "pending": 603,
+            "confirmed": 138,
+            "vetoed": 433
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120806",
+          "weather": "fairbanks_2",
+          "loss": 0.04206761747464885,
+          "comfort": 0.008084521772388295,
+          "hot_loop": 0.048995919431270823,
+          "elreyleon": 0.042346670729806295,
+          "change_vs_hot_loop_pct": -14.140569331167818,
+          "change_vs_elreyleon_pct": -0.6589733037998369,
+          "guard_stats": {
+            "price_up_steps": 4163,
+            "max_price_scale": 8.0,
+            "pending": 0,
+            "confirmed": 0,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120806",
+          "weather": "atlanta_4",
+          "loss": 0.017541238318140563,
+          "comfort": 0.0003678737731868928,
+          "hot_loop": 0.01732077135637961,
+          "elreyleon": 0.01821264337057908,
+          "change_vs_hot_loop_pct": 1.2728472492638199,
+          "change_vs_elreyleon_pct": -3.6864777878597876,
+          "guard_stats": {
+            "price_up_steps": 721,
+            "max_price_scale": 8.0,
+            "pending": 48,
+            "confirmed": 8,
+            "vetoed": 37
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120808",
+          "weather": "fairbanks_2",
+          "loss": 0.016176228486036354,
+          "comfort": 0.00150843592121207,
+          "hot_loop": 0.017695973885636082,
+          "elreyleon": 0.01612235366258498,
+          "change_vs_hot_loop_pct": -8.588085682208835,
+          "change_vs_elreyleon_pct": 0.33416227294655876,
+          "guard_stats": {
+            "price_up_steps": 1669,
+            "max_price_scale": 8.0,
+            "pending": 303,
+            "confirmed": 212,
+            "vetoed": 82
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120808",
+          "weather": "atlanta_4",
+          "loss": 0.003891161839667516,
+          "comfort": 0.00011027331907845943,
+          "hot_loop": 0.003870131661180928,
+          "elreyleon": 0.003838468280556147,
+          "change_vs_hot_loop_pct": 0.5433969778736447,
+          "change_vs_elreyleon_pct": 1.3727756818595838,
+          "guard_stats": {
+            "price_up_steps": 13,
+            "max_price_scale": 1.1025,
+            "pending": 410,
+            "confirmed": 198,
+            "vetoed": 210
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120810",
+          "weather": "fairbanks_2",
+          "loss": 0.015317643879098938,
+          "comfort": 0.0017485416788135838,
+          "hot_loop": 0.015908653007345577,
+          "elreyleon": 0.015594825782297523,
+          "change_vs_hot_loop_pct": -3.7150167771825116,
+          "change_vs_elreyleon_pct": -1.7773965997954777,
+          "guard_stats": {
+            "price_up_steps": 1295,
+            "max_price_scale": 8.0,
+            "pending": 6,
+            "confirmed": 5,
+            "vetoed": 0
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120810",
+          "weather": "atlanta_4",
+          "loss": 0.013229201399878708,
+          "comfort": 0.0002695518668610786,
+          "hot_loop": 0.012975662200693626,
+          "elreyleon": 0.013287519550735809,
+          "change_vs_hot_loop_pct": 1.9539596150362826,
+          "change_vs_elreyleon_pct": -0.43889418664201374,
+          "guard_stats": {
+            "price_up_steps": 290,
+            "max_price_scale": 5.003188542033793,
+            "pending": 171,
+            "confirmed": 14,
+            "vetoed": 143
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120811",
+          "weather": "fairbanks_2",
+          "loss": 0.013800088184050478,
+          "comfort": 0.0017637121798085745,
+          "hot_loop": 0.014779417338815569,
+          "elreyleon": 0.013797549415544466,
+          "change_vs_hot_loop_pct": -6.626304219673484,
+          "change_vs_elreyleon_pct": 0.018400140702889978,
+          "guard_stats": {
+            "price_up_steps": 748,
+            "max_price_scale": 8.0,
+            "pending": 33,
+            "confirmed": 26,
+            "vetoed": 5
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120811",
+          "weather": "atlanta_4",
+          "loss": 0.0073540201097804505,
+          "comfort": 8.228952963222401e-05,
+          "hot_loop": 0.0073027089913549,
+          "elreyleon": 0.007288847069720922,
+          "change_vs_hot_loop_pct": 0.7026312904744536,
+          "change_vs_elreyleon_pct": 0.894147447958793,
+          "guard_stats": {
+            "price_up_steps": 107,
+            "max_price_scale": 2.7443817504945756,
+            "pending": 216,
+            "confirmed": 30,
+            "vetoed": 174
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120815",
+          "weather": "fairbanks_2",
+          "loss": 0.00883343992694563,
+          "comfort": 0.00037225421779974843,
+          "hot_loop": 0.009221127395485003,
+          "elreyleon": 0.008826199846606852,
+          "change_vs_hot_loop_pct": -4.204339143272207,
+          "change_vs_elreyleon_pct": 0.08202941769510641,
+          "guard_stats": {
+            "price_up_steps": 173,
+            "max_price_scale": 2.1828745883819374,
+            "pending": 106,
+            "confirmed": 91,
+            "vetoed": 9
+          }
+        },
+        {
+          "cohort": "p5",
+          "building": "building_2026120815",
+          "weather": "atlanta_4",
+          "loss": 0.005292953465435346,
+          "comfort": 8.236397063683939e-05,
+          "hot_loop": 0.005254307127253573,
+          "elreyleon": 0.0052550979728353455,
+          "change_vs_hot_loop_pct": 0.73551730505661,
+          "change_vs_elreyleon_pct": 0.7203575041927479,
+          "guard_stats": {
+            "price_up_steps": 4,
+            "max_price_scale": 1.05,
+            "pending": 324,
+            "confirmed": 65,
+            "vetoed": 246
+          }
+        }
+      ]
+    }
+  }
+}

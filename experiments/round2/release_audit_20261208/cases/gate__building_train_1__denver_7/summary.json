@@ -1,0 +1,50 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "gate",
+    "task": {
+      "building": "building_train_1",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/training_scenarios",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/public_rescan_20261208/elreyleon/jobs/bench__building_train_1__denver_7__nb.csv",
+    "trace_sha256": "a1f73877a063007942e4eefeb22c1edd2af30a68427462e0cc1ea2b40c33e42e"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 83047,
+    "released_steps": 9045,
+    "false_release_steps": 2,
+    "false_release_people_steps": 2.0,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0
+  },
+  "false_release_rate": 0.0002211166390270868,
+  "events": [
+    {
+      "zone": "VAV_27",
+      "start_step": 7586,
+      "hour": 14,
+      "steps": 2,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "area_m2": 59.64,
+      "ahu_size": 9,
+      "capacity": 2,
+      "departures": 2,
+      "n_zones": 39
+    }
+  ],
+  "n_zones": 39,
+  "occupancy_stats": {
+    "departures_seen": 1227,
+    "departures_credited": 803,
+    "released_zone_steps": 9045,
+    "ahu_on_steps": 12937,
+    "ahu_off_steps": 21623,
+    "shortfall_k": 2.426442069900247
+  }
+}

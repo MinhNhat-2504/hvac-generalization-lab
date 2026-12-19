@@ -1,0 +1,498 @@
+{
+  "protocol_sha256": "10c8261864cf600f13b1151009005e61674db5bbdf94cd86fb6d5cbcfc3fe453",
+  "source_sha256": "97b37b8d42152f1eab7c8c9a6f5a6437790732e4eb5edd7f6e0c4b9c59d07fd5",
+  "raw_values": {
+    "ColdGuardVsReference": -7.4209997840692825,
+    "ColdOriginalVsReference": -6.703837691612535,
+    "ColdGuardVsOriginal": -0.7686940970692779,
+    "ColdGuardWorst": -4.903489918949933,
+    "ColdOriginalWorst": -5.1419212805450805,
+    "ColdBestVsOriginal": -3.0015271234402507,
+    "ColdCostMin": 0.08805399665532399,
+    "ColdCostMax": 0.2703663350219987,
+    "ColdWithoutBest": 0.20123650323367048,
+    "PilotMoneLoss": -2.52974002606724,
+    "PilotMoneComfort": -6.70857010449018,
+    "PilotMoneEnergy": 4.178830116357805,
+    "PilotRtwoLoss": 0.17079239032744553,
+    "PilotRtwoComfort": -0.11189853657745183,
+    "PilotRtwoEnergy": 0.28269092410980146,
+    "PilotCombinedLoss": -2.456984878166202,
+    "PilotCombinedComfort": -6.833865315481917,
+    "PilotCombinedEnergy": 4.376880488487499,
+    "PilotRtwoIncrement": 0.07464343269474316,
+    "PilotInteraction": -0.09803724242641036
+  },
+  "cold_cases": [
+    {
+      "case": {
+        "building": "building_2026121203",
+        "weather": "fairbanks_3",
+        "scenarios": "smart_buildings/holdout_cold_20261212"
+      },
+      "means": {
+        "elreyleon": {
+          "loss": 0.016617774519957107,
+          "comfort": 0.0027514585880906444,
+          "energy_carbon": 0.01386631592901482
+        },
+        "m1_r2": {
+          "loss": 0.016632407134577098,
+          "comfort": 0.002639783581648131,
+          "energy_carbon": 0.01399262357731176
+        },
+        "hot_loop_full": {
+          "loss": 0.018087731622685826,
+          "comfort": 0.004260527901661678,
+          "energy_carbon": 0.013827203710370313
+        }
+      }
+    },
+    {
+      "case": {
+        "building": "building_2026121204",
+        "weather": "fairbanks_3",
+        "scenarios": "smart_buildings/holdout_cold_20261212"
+      },
+      "means": {
+        "elreyleon": {
+          "loss": 0.02860390697382366,
+          "comfort": 0.00868043224708537,
+          "energy_carbon": 0.019923474717272963
+        },
+        "m1_r2": {
+          "loss": 0.027745352947640724,
+          "comfort": 0.006406115944778999,
+          "energy_carbon": 0.02133923699975289
+        },
+        "hot_loop_full": {
+          "loss": 0.030439128359556956,
+          "comfort": 0.010018714968855138,
+          "energy_carbon": 0.020420413438066647
+        }
+      }
+    },
+    {
+      "case": {
+        "building": "building_2026121209",
+        "weather": "fairbanks_3",
+        "scenarios": "smart_buildings/holdout_cold_20261212"
+      },
+      "means": {
+        "elreyleon": {
+          "loss": 0.019100950069224392,
+          "comfort": 0.0019185875929077308,
+          "energy_carbon": 0.017182362473612486
+        },
+        "m1_r2": {
+          "loss": 0.019152592607880936,
+          "comfort": 0.0018775109510448917,
+          "energy_carbon": 0.017275081647334548
+        },
+        "hot_loop_full": {
+          "loss": 0.02068817707784934,
+          "comfort": 0.0032763609872991078,
+          "energy_carbon": 0.01741181608271704
+        }
+      }
+    },
+    {
+      "case": {
+        "building": "building_2026121210",
+        "weather": "fairbanks_3",
+        "scenarios": "smart_buildings/holdout_cold_20261212"
+      },
+      "means": {
+        "elreyleon": {
+          "loss": 0.006528091649307832,
+          "comfort": 0.000287655678300034,
+          "energy_carbon": 0.0062404359643960395
+        },
+        "m1_r2": {
+          "loss": 0.006544500391732036,
+          "comfort": 0.0002860347606291498,
+          "energy_carbon": 0.006258465636916056
+        },
+        "hot_loop_full": {
+          "loss": 0.006881956431581144,
+          "comfort": 0.0004977642867773466,
+          "energy_carbon": 0.006384192153871362
+        }
+      }
+    },
+    {
+      "case": {
+        "building": "building_2026121212",
+        "weather": "fairbanks_3",
+        "scenarios": "smart_buildings/holdout_cold_20261212"
+      },
+      "means": {
+        "elreyleon": {
+          "loss": 0.01245966709834057,
+          "comfort": 0.0006649617477541542,
+          "energy_carbon": 0.011794705336014384
+        },
+        "m1_r2": {
+          "loss": 0.01248348771405205,
+          "comfort": 0.0006626628688068812,
+          "energy_carbon": 0.011820824822096877
+        },
+        "hot_loop_full": {
+          "loss": 0.013162022064000634,
+          "comfort": 0.0011637823979943475,
+          "energy_carbon": 0.011998239670191571
+        }
+      }
+    },
+    {
+      "case": {
+        "building": "building_2026121216",
+        "weather": "fairbanks_3",
+        "scenarios": "smart_buildings/holdout_cold_20261212"
+      },
+      "means": {
+        "elreyleon": {
+          "loss": 0.011141267166606954,
+          "comfort": 0.0004534863453515877,
+          "energy_carbon": 0.010687780825597576
+        },
+        "m1_r2": {
+          "loss": 0.011167272365765882,
+          "comfort": 0.0004483254996644268,
+          "energy_carbon": 0.01071894686159542
+        },
+        "hot_loop_full": {
+          "loss": 0.011979508238106165,
+          "comfort": 0.0009639099501329505,
+          "energy_carbon": 0.011015598300008188
+        }
+      }
+    }
+  ],
+  "attribution": {
+    "completed_cases": 6,
+    "total_cases": 6,
+    "complete": true,
+    "scope": "Purposefully selected exposed diagnostic cases, not independent confirmation.",
+    "cases": [
+      {
+        "case": {
+          "building": "building_2026120933",
+          "weather": "phoenix_6",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "means": {
+          "elreyleon": {
+            "loss": 0.0215743722658312,
+            "comfort": 0.00124198594761861,
+            "energy_carbon": 0.020332386311573785
+          },
+          "m1_r2": {
+            "loss": 0.02134455890078968,
+            "comfort": 0.0005730737738266063,
+            "energy_carbon": 0.020771485111235416
+          },
+          "m1": {
+            "loss": 0.021365389147788988,
+            "comfort": 0.0005872495354035316,
+            "energy_carbon": 0.02077813961104984
+          },
+          "r2": {
+            "loss": 0.02157952138892193,
+            "comfort": 0.0012397500252288994,
+            "energy_carbon": 0.02033977134103129
+          }
+        }
+      },
+      {
+        "case": {
+          "building": "building_2026120936",
+          "weather": "phoenix_6",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "means": {
+          "elreyleon": {
+            "loss": 0.029271480315850473,
+            "comfort": 0.004056274542563357,
+            "energy_carbon": 0.02521520576174101
+          },
+          "m1_r2": {
+            "loss": 0.028031511020888137,
+            "comfort": 0.0006494359363466715,
+            "energy_carbon": 0.027382075079922765
+          },
+          "m1": {
+            "loss": 0.02809408986241461,
+            "comfort": 0.0007419784931420117,
+            "energy_carbon": 0.02735211137576041
+          },
+          "r2": {
+            "loss": 0.02928607313726709,
+            "comfort": 0.003993736401720318,
+            "energy_carbon": 0.025292336715022144
+          }
+        }
+      },
+      {
+        "case": {
+          "building": "building_2026120936",
+          "weather": "singapore_3",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "means": {
+          "elreyleon": {
+            "loss": 0.02084080686021005,
+            "comfort": 0.002218552018959633,
+            "energy_carbon": 0.018622254819263155
+          },
+          "m1_r2": {
+            "loss": 0.01984863244445576,
+            "comfort": 0.0002485529487179298,
+            "energy_carbon": 0.01960007950731148
+          },
+          "m1": {
+            "loss": 0.019856095071882653,
+            "comfort": 0.0002546698073175086,
+            "energy_carbon": 0.01960142526023966
+          },
+          "r2": {
+            "loss": 0.02078590754143682,
+            "comfort": 0.002127450216758131,
+            "energy_carbon": 0.01865845732842206
+          }
+        }
+      },
+      {
+        "case": {
+          "building": "building_2026120937",
+          "weather": "phoenix_6",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "means": {
+          "elreyleon": {
+            "loss": 0.027768861702278786,
+            "comfort": 0.002478622740546644,
+            "energy_carbon": 0.02529023894533033
+          },
+          "m1_r2": {
+            "loss": 0.027175463192593695,
+            "comfort": 0.0006249821463398382,
+            "energy_carbon": 0.02655048104310866
+          },
+          "m1": {
+            "loss": 0.027165916451293744,
+            "comfort": 0.0006277590547600387,
+            "energy_carbon": 0.02653815738302251
+          },
+          "r2": {
+            "loss": 0.02778644648283759,
+            "comfort": 0.002492469297743984,
+            "energy_carbon": 0.025293977160661497
+          }
+        }
+      },
+      {
+        "case": {
+          "building": "building_2026120932",
+          "weather": "phoenix_6",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "means": {
+          "elreyleon": {
+            "loss": 0.011120008441478976,
+            "comfort": 0.00024092108034800414,
+            "energy_carbon": 0.010879087362221594
+          },
+          "m1_r2": {
+            "loss": 0.011276475983244518,
+            "comfort": 0.0002142647062206352,
+            "energy_carbon": 0.011062211287241165
+          },
+          "m1": {
+            "loss": 0.011155445048296181,
+            "comfort": 0.0002318971430694261,
+            "energy_carbon": 0.01092354790649374
+          },
+          "r2": {
+            "loss": 0.011291168916071036,
+            "comfort": 0.000265267697481409,
+            "energy_carbon": 0.011025901218075162
+          }
+        }
+      },
+      {
+        "case": {
+          "building": "building_2026120935",
+          "weather": "singapore_3",
+          "scenarios": "smart_buildings/holdout_elreyleon_p7_20261209"
+        },
+        "means": {
+          "elreyleon": {
+            "loss": 0.005586367435115833,
+            "comfort": 0.00011422397392149106,
+            "energy_carbon": 0.005472143457877303
+          },
+          "m1_r2": {
+            "loss": 0.005631175234802339,
+            "comfort": 0.00010192320219815493,
+            "energy_carbon": 0.005529252034946511
+          },
+          "m1": {
+            "loss": 0.005586367435115833,
+            "comfort": 0.00011422397392149106,
+            "energy_carbon": 0.005472143457877303
+          },
+          "r2": {
+            "loss": 0.005631175234802339,
+            "comfort": 0.00010192320219815493,
+            "energy_carbon": 0.005529252034946511
+          }
+        }
+      }
+    ],
+    "pooled": {
+      "comparisons": {
+        "m1_alone": {
+          "candidate": "m1",
+          "reference": "elreyleon",
+          "loss_change_pct": -2.52974002606724,
+          "component_delta_pp_of_original_loss": {
+            "loss": -2.529740026067241,
+            "comfort": -6.70857010449018,
+            "energy_carbon": 4.178830116357805
+          }
+        },
+        "r2_alone": {
+          "candidate": "r2",
+          "reference": "elreyleon",
+          "loss_change_pct": 0.17079239032744553,
+          "component_delta_pp_of_original_loss": {
+            "loss": 0.17079239032745183,
+            "comfort": -0.11189853657745183,
+            "energy_carbon": 0.28269092410980146
+          }
+        },
+        "combined": {
+          "candidate": "m1_r2",
+          "reference": "elreyleon",
+          "loss_change_pct": -2.456984878166202,
+          "component_delta_pp_of_original_loss": {
+            "loss": -2.4569848781661996,
+            "comfort": -6.833865315481917,
+            "energy_carbon": 4.376880488487499
+          }
+        },
+        "r2_added_to_m1": {
+          "candidate": "m1_r2",
+          "reference": "m1",
+          "loss_change_pct": 0.07464343269474316,
+          "component_delta_pp_of_original_loss": {
+            "loss": 0.07275514790104147,
+            "comfort": -0.12529521099173646,
+            "energy_carbon": 0.19805037212969473
+          }
+        },
+        "m1_added_to_r2": {
+          "candidate": "m1_r2",
+          "reference": "r2",
+          "loss_change_pct": -2.6232968770519505,
+          "component_delta_pp_of_original_loss": {
+            "loss": -2.627777268493652,
+            "comfort": -6.721966778904465,
+            "energy_carbon": 4.0941895643776975
+          }
+        }
+      },
+      "interaction_pp_of_original_loss": {
+        "loss": -0.09803724242641036,
+        "comfort": -0.013396674414284267,
+        "energy_carbon": -0.08464055198010671
+      },
+      "interpretation": "Negative deltas improve loss. Interaction is combined minus M1 minus R2 plus original; it is not R2's standalone contribution."
+    },
+    "new_episodes_complete": 12,
+    "new_episodes_total": 12
+  },
+  "provenance": {
+    "protocol.json": "10c8261864cf600f13b1151009005e61674db5bbdf94cd86fb6d5cbcfc3fe453",
+    "experiments/round2/elreyleon_r3_20261209/p7/elreyleon/building_2026120933__phoenix_6.json": "7263a94dcec8aa455cc6297e60a9e734d13605bc1eff9833843ac771b0ae6b40",
+    "experiments/round2/elreyleon_r3_20261209/p7/g_m1_r2/building_2026120933__phoenix_6.json": "97c0e324700a847ad85ab43fd6df180704caf8b8b877f63a1b91005a39040c19",
+    "experiments/round2/two_track_20261212/attribution/m1/building_2026120933__phoenix_6/summary.json": "9c3d006ef4aa2c8e0f52f3c15505018667cc4aabae6e6329305169955bfbe40c",
+    "experiments/round2/two_track_20261212/attribution/r2/building_2026120933__phoenix_6/summary.json": "451cb8fe1d7457e4f874f547976fd71c2e6aad4697d1d9193ca14aa6f72c5a6a",
+    "experiments/round2/elreyleon_r3_20261209/p7/elreyleon/building_2026120936__phoenix_6.json": "82ebb4d99d42a1cd3da88199fb20e899875b48852cd5b1f047b5a9cc660e28ab",
+    "experiments/round2/elreyleon_r3_20261209/p7/g_m1_r2/building_2026120936__phoenix_6.json": "a405cb86586568613e9e84f23aac2c9f55eb9dc0b72fbe80552542b5507e50b3",
+    "experiments/round2/two_track_20261212/attribution/m1/building_2026120936__phoenix_6/summary.json": "6b21ff8f822099c7157bec84a9e0f406c6c24a0a9972539a9c473f01f6b1f08b",
+    "experiments/round2/two_track_20261212/attribution/r2/building_2026120936__phoenix_6/summary.json": "43d459ac97631886095b9c48e4c215b943e3c59929af319bff2138aa8ec795d5",
+    "experiments/round2/elreyleon_r3_20261209/p7/elreyleon/building_2026120936__singapore_3.json": "31f0271b966d962738f0d9b66d0f1feb26f090dc500315d811c44d3bb2bb3a54",
+    "experiments/round2/elreyleon_r3_20261209/p7/g_m1_r2/building_2026120936__singapore_3.json": "e610678420b390e34100784a1531c1a5b1797add14edf632223427801c89a58a",
+    "experiments/round2/two_track_20261212/attribution/m1/building_2026120936__singapore_3/summary.json": "0aaf42b071ede95d5320e464763b716cfe145135a60fe39395f29b9e23e96d3b",
+    "experiments/round2/two_track_20261212/attribution/r2/building_2026120936__singapore_3/summary.json": "c28b7b0206f1fbc1b63bc28e193cb9376fba3d990c9ac8e27c83fda4e32c945d",
+    "experiments/round2/elreyleon_r3_20261209/p7/elreyleon/building_2026120937__phoenix_6.json": "5b45c99d631e361c5d3e6f6b932130703e32dd65156ce0f1a82d0778067c9381",
+    "experiments/round2/elreyleon_r3_20261209/p7/g_m1_r2/building_2026120937__phoenix_6.json": "d275d5a1b34bb4e30583adcac795cb97b78f97a9b04063aa75a75cb90988e558",
+    "experiments/round2/two_track_20261212/attribution/m1/building_2026120937__phoenix_6/summary.json": "97b864a24fd82d7f6704dbc8fab5400cbdca944c81f38e5dfb1d68bfdcd5f6bf",
+    "experiments/round2/two_track_20261212/attribution/r2/building_2026120937__phoenix_6/summary.json": "f8b3e038ee06fd5bceaf3325b88ddc0944e59fd602ae25eb580b1d33773c44b4",
+    "experiments/round2/elreyleon_r3_20261209/p7/elreyleon/building_2026120932__phoenix_6.json": "94a5375e7097ee5c0bae0d66091a394a587f5203277c51c643f072b56d9644c9",
+    "experiments/round2/elreyleon_r3_20261209/p7/g_m1_r2/building_2026120932__phoenix_6.json": "b62b74ffad3dbabc4518d061ea3484cd41bcfa0f00eb910d10fbfee9346dc8d1",
+    "experiments/round2/two_track_20261212/attribution/m1/building_2026120932__phoenix_6/summary.json": "f8b1920e5aa954a6e1667e95e38603a31f3e681994db04235786c5b744d759ef",
+    "experiments/round2/two_track_20261212/attribution/r2/building_2026120932__phoenix_6/summary.json": "df436433b3a6959b360a9750abf1f2531cccf6e273c24843200379243e6dc4be",
+    "experiments/round2/elreyleon_r3_20261209/p7/elreyleon/building_2026120935__singapore_3.json": "50f22e152923a04b7f958ada9bc515726bbef2b77fe2d97e618d8bf2caf329a4",
+    "experiments/round2/elreyleon_r3_20261209/p7/g_m1_r2/building_2026120935__singapore_3.json": "1e528c98ac9baf71c575ca40171bab9f29a2fd7eb0efe1b1be814e63568d1ae8",
+    "experiments/round2/two_track_20261212/attribution/m1/building_2026120935__singapore_3/summary.json": "77e093954957cbb9d57218da4fa687a6396a55797242d8af80584860a44f05c1",
+    "experiments/round2/two_track_20261212/attribution/r2/building_2026120935__singapore_3/summary.json": "37bdfc6fba766de5c0d51f275352af43f83577bbd0a93fe7a547dd533da14ac1",
+    "experiments/round2/two_track_20261212/benchmark/nmindui/building_2026120901__atlanta_5/summary.json": "0a3444cc0b4ec697aba3fd2d6542c38e750173ad6ffb7b12b059ab4f11610fc2",
+    "experiments/round2/elreyleon_p6_20261208/g_m1_r2/building_2026120901__atlanta_5.json": "f2cb6150d25c6d762eebc33803a94650f48a46b35bfaa0a16027ac99b2863007",
+    "experiments/round2/elreyleon_p6_20261208/elreyleon/building_2026120901__atlanta_5.json": "8fefe232f795850c403d61beefe30d20ae526de56d4b3ce7b80dbb243817284a",
+    "experiments/round2/two_track_20261212/benchmark/nmindui/building_2026120902__atlanta_5/summary.json": "b712462877aab7f71a71144345bd5499503f1b0ec300b3425cbe1518bfe00fa0",
+    "experiments/round2/elreyleon_p6_20261208/g_m1_r2/building_2026120902__atlanta_5.json": "5463d1baa0e055d4d5edc426923c5cf8eb87e14c4f9d77b75adfd59e13de0b78",
+    "experiments/round2/elreyleon_p6_20261208/elreyleon/building_2026120902__atlanta_5.json": "5d2dae83a086a6e5ccb8669487426d387d5a9e9cde067b9b4ef610c63f1cabe6",
+    "experiments/round2/two_track_20261212/benchmark/nmindui/building_2026120901__denver_2/summary.json": "a250a8b33601147d2a950ab564923517406191b5b6961e0b5e6f71249660311d",
+    "experiments/round2/elreyleon_p6_20261208/g_m1_r2/building_2026120901__denver_2.json": "075fd9da5498b64c6e74543f3755c81730b1fffb9e39a3bfcf45d2f54350fa35",
+    "experiments/round2/elreyleon_p6_20261208/elreyleon/building_2026120901__denver_2.json": "e65a26860c6913f81ede19d49f4eeb09993918892fffc54078df19d5bf58128d",
+    "experiments/round2/two_track_20261212/benchmark/nmindui/building_2026120902__denver_2/summary.json": "bf1a6a8cb2ea4f5ffe72dc1eb36bf29aba2518ee7bb55e82cffd336b7353bc6c",
+    "experiments/round2/elreyleon_p6_20261208/g_m1_r2/building_2026120902__denver_2.json": "4c0e62de78f03796bf119666b312a10f1aeae7d0705f4ded67c1e16417529f9b",
+    "experiments/round2/elreyleon_p6_20261208/elreyleon/building_2026120902__denver_2.json": "674d6a5bd2aaacedb490bb3bd06fd29bc766b0f14992623959efc9cdfc22b183",
+    "experiments/round2/two_track_20261212/benchmark/nmindui/building_2026120932__phoenix_6/summary.json": "a75a7ed8f5839f4e3a73e58d1c627cdb676cde2a783d67be58d281ebe8da20f2",
+    "experiments/round2/two_track_20261212/benchmark/nmindui/building_2026120935__phoenix_6/summary.json": "34b6418e0c66927c79c0d477d4cf28a3438954480a727c098d6884eb697dc683",
+    "experiments/round2/elreyleon_r3_20261209/p7/g_m1_r2/building_2026120935__phoenix_6.json": "616e4636e860c7b520ac20cf9d2243ac21422b6cc8333e5d302308e315ffc330",
+    "experiments/round2/elreyleon_r3_20261209/p7/elreyleon/building_2026120935__phoenix_6.json": "e1d571b8a7a1971b5fcf0683d76e8081a9eabfc54b64a8a7ae2007539fa0d1a3",
+    "experiments/round2/two_track_20261212/benchmark/nmindui/building_2026120932__singapore_3/summary.json": "7f35c6e0bc22303bd887bd837b211280cecc6c60dc47fffc7a09adc3fae83352",
+    "experiments/round2/elreyleon_r3_20261209/p7/g_m1_r2/building_2026120932__singapore_3.json": "50d199743140c68ffcca158c14c3a3ea23a1c88b66c5d622dabe9925b0fe3ccd",
+    "experiments/round2/elreyleon_r3_20261209/p7/elreyleon/building_2026120932__singapore_3.json": "aa9c9b8ca24faadb748d60708ede95f9791e7055f4ebfd6d5cc566d5c30009f6",
+    "experiments/round2/two_track_20261212/benchmark/nmindui/building_2026120935__singapore_3/summary.json": "e6398563e52f5094ed3063b24d2cd97c61836b5c4b6db370195d243fcd4727bf",
+    "experiments/round2/two_track_20261212/benchmark/nmindui/building_train_1__fairbanks_1/summary.json": "81ef27c0d867b7ff4991513c5f46d25c2be54ad4893130a1e75b76894a3cc3c5",
+    "experiments/round2/two_track_20261212/benchmark/m1_r2/building_train_1__fairbanks_1/summary.json": "73277f83d114fb1efce021deb9f67e68d69bb8580085534e108185a5e810be60",
+    "experiments/round2/public_rescan_20261208/elreyleon/jobs/bench__building_train_1__fairbanks_1__nb.json": "4ca8bb969a3a57e3616cb4c4c3e064503d0b55292cb3fcdba2308d6e7ae4a23a",
+    "experiments/round2/two_track_20261212/benchmark/nmindui/building_train_8__fairbanks_8/summary.json": "25d31f0a50a663db4e907fccfe9553c9590588e139d8455cf8a37f9ebf9fe9d2",
+    "experiments/round2/two_track_20261212/benchmark/m1_r2/building_train_8__fairbanks_8/summary.json": "24e4ecd80c9bea160d7565a77b6e76550af35ef223d3ba30f500716c4236a43d",
+    "experiments/round2/public_rescan_20261208/elreyleon/jobs/bench__building_train_8__fairbanks_8__nb.json": "510a93cd42343a84bba47de69872588a425675ab7f511c9f114a786fb6f6926f",
+    "experiments/round2/two_track_20261212/benchmark/avikdas567/building_2026120901__atlanta_5/summary.json": "c2cea04330cdb8d0890a26b9fb186befbe4a22658fa1a3f5c7af47f2cdaaa523",
+    "experiments/round2/two_track_20261212/benchmark/avikdas567/building_2026120902__atlanta_5/summary.json": "d084dcca4d62761e6575208618e8153e51bc986b679e8efe759d4d2c9feb94ed",
+    "experiments/round2/two_track_20261212/benchmark/avikdas567/building_2026120901__denver_2/summary.json": "6ecaa96b991d4027379cacda295241211f497aca6462a093a2f22b452ce52ba0",
+    "experiments/round2/two_track_20261212/benchmark/avikdas567/building_2026120902__denver_2/summary.json": "9f6977744d0bc2fd188917519ff2861e0fac8c0ba1b5920178d4034dcd5e99f4",
+    "experiments/round2/two_track_20261212/benchmark/avikdas567/building_2026120932__phoenix_6/summary.json": "914f1a86c19d984ff71039b0958a0c095be0bc188e90d35f1980e7f1ebbff405",
+    "experiments/round2/two_track_20261212/benchmark/avikdas567/building_2026120935__phoenix_6/summary.json": "2325e552ab1e549228b39bc647cbb1319ce9ff0bb2064f2030d302b5ade26eba",
+    "experiments/round2/two_track_20261212/benchmark/avikdas567/building_2026120932__singapore_3/summary.json": "f7ff50443cdeaf431e0a9c181c251370f96c705fdc76546dbf13508b4ae2f8ee",
+    "experiments/round2/two_track_20261212/benchmark/avikdas567/building_2026120935__singapore_3/summary.json": "73590dbfe38e3b05b7273634f8b0b514cc84e412f05ccb6cdc9c366eb96d954b",
+    "experiments/round2/two_track_20261212/benchmark/avikdas567/building_train_1__fairbanks_1/summary.json": "3456eb4e657d84f735d16bdb0d0653bfc602bc32a0f04d140e86e8e5dc9ba6c4",
+    "experiments/round2/two_track_20261212/benchmark/avikdas567/building_train_8__fairbanks_8/summary.json": "88f0f45f91e1286d516da2a9a9d33b695b6ba0ff69213f8a96b17167b1d548ed",
+    "experiments/round2/two_track_20261212/cold/elreyleon/building_2026121203__fairbanks_3/summary.json": "5a328e67267ca5d424dc201c37b9335981ae9dbe559ac622fdfdd4f748680071",
+    "experiments/round2/two_track_20261212/cold/m1_r2/building_2026121203__fairbanks_3/summary.json": "1347332279c625cdc6e30e457188026cfe1ca337a9e401341772a8894364a625",
+    "experiments/round2/two_track_20261212/cold/hot_loop_full/building_2026121203__fairbanks_3/summary.json": "2f1d86c954775179bf02d2caf8d1b7bba92b4fa8e7b050a158723e132f1b746d",
+    "experiments/round2/two_track_20261212/cold/elreyleon/building_2026121204__fairbanks_3/summary.json": "727c7e895f2501813c127a479dcb6dd1bbaaccd4d5e333e510f3b4c5e04cac46",
+    "experiments/round2/two_track_20261212/cold/m1_r2/building_2026121204__fairbanks_3/summary.json": "454b6d9cb5681053770ae75a56393127349c6f19b0ba2822617cfd9edb95034b",
+    "experiments/round2/two_track_20261212/cold/hot_loop_full/building_2026121204__fairbanks_3/summary.json": "aaeb476ed1c0bed7965e680a1b0480cc67021fd1e5df8a42e27c8a159cb8f6f3",
+    "experiments/round2/two_track_20261212/cold/elreyleon/building_2026121209__fairbanks_3/summary.json": "567b995541d8c21a3fbc516d33b3a6059407b84342b8c9a871e6d4ff690978f7",
+    "experiments/round2/two_track_20261212/cold/m1_r2/building_2026121209__fairbanks_3/summary.json": "7a179d8810eb8461f43bdf9f0fb7618384004c33499b401de09252e957c2bb06",
+    "experiments/round2/two_track_20261212/cold/hot_loop_full/building_2026121209__fairbanks_3/summary.json": "bd39405328338aca9bc24fbad323298b53dc3bffabe04faf27bc5023af75b29d",
+    "experiments/round2/two_track_20261212/cold/elreyleon/building_2026121210__fairbanks_3/summary.json": "410c6f119d0dbef638cfeaab66110979806547e3f4d09a659d8f45dc70ad56cc",
+    "experiments/round2/two_track_20261212/cold/m1_r2/building_2026121210__fairbanks_3/summary.json": "0c9f7e455f318beb85ecd0861fda1135ff6d235281f4094943033a2d8ebb76a3",
+    "experiments/round2/two_track_20261212/cold/hot_loop_full/building_2026121210__fairbanks_3/summary.json": "a79c2c5a8486f8a6a3a05753e5a0dd4bb9bcc3f764e4b39cd597efa7394b5ecb",
+    "experiments/round2/two_track_20261212/cold/elreyleon/building_2026121212__fairbanks_3/summary.json": "11e224f5ad50ea28dbf26867661c31ec4dbfe8d541a524511642e62fd8df14f6",
+    "experiments/round2/two_track_20261212/cold/m1_r2/building_2026121212__fairbanks_3/summary.json": "095632ecc8a8fad8770c207d14a7985e9d906cebf243a15bb5e5a7496eb841d4",
+    "experiments/round2/two_track_20261212/cold/hot_loop_full/building_2026121212__fairbanks_3/summary.json": "cd8b14800a177b9b3c1c975359113c161c4facbc67853a6d6553805dc3b40ac3",
+    "experiments/round2/two_track_20261212/cold/elreyleon/building_2026121216__fairbanks_3/summary.json": "94920e1e939793245d857c420efc998b8a46a1e39d4c066b749c0f876901c1f2",
+    "experiments/round2/two_track_20261212/cold/m1_r2/building_2026121216__fairbanks_3/summary.json": "56a6fa044d179153b83663ed9b5c53f1d92c2f905ba2a98fdf005ec9b617adcf",
+    "experiments/round2/two_track_20261212/cold/hot_loop_full/building_2026121216__fairbanks_3/summary.json": "aecf1b71b9c485b69734c6e0f4134f3bc47cc2d2fd77a86d545d6d8a66ff33e0"
+  },
+  "scope": "Attribution is an exposed diagnostic sample; cold checks new geometry at a known weather window."
+}

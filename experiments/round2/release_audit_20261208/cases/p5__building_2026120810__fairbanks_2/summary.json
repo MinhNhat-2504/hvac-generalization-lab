@@ -1,0 +1,63 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "p5",
+    "task": {
+      "building": "building_2026120810",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/elreyleon_p5_20261208/elreyleon/jobs/bench__building_2026120810__fairbanks_2__nb.csv",
+    "trace_sha256": "71aeb0bd289761cb848c664950498f4378de562a178ec54058d2f6626c13b6cb"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 92459,
+    "released_steps": 212,
+    "false_release_steps": 51,
+    "false_release_people_steps": 65.0,
+    "false_release_comfort_k": 95.38641357421875,
+    "max_false_gap_k": 2.17974853515625
+  },
+  "false_release_rate": 0.24056603773584906,
+  "events": [
+    {
+      "zone": "VAV_30",
+      "start_step": 5001,
+      "hour": 14,
+      "steps": 42,
+      "max_gap_k": 2.17974853515625,
+      "people": 2.0,
+      "area_m2": 840.5600000000001,
+      "ahu_size": 9,
+      "capacity": 2,
+      "departures": 2,
+      "n_zones": 42
+    },
+    {
+      "zone": "VAV_30",
+      "start_step": 5299,
+      "hour": 15,
+      "steps": 9,
+      "max_gap_k": 0.908050537109375,
+      "people": 2.0,
+      "area_m2": 840.5600000000001,
+      "ahu_size": 9,
+      "capacity": 2,
+      "departures": 2,
+      "n_zones": 42
+    }
+  ],
+  "n_zones": 42,
+  "occupancy_stats": {
+    "departures_seen": 1311,
+    "departures_credited": 38,
+    "released_zone_steps": 212,
+    "ahu_on_steps": 16840,
+    "ahu_off_steps": 26360,
+    "shortfall_k": 48174.729344056475
+  }
+}

@@ -1,0 +1,900 @@
+{
+  "models": {
+    "elreyleon": {
+      "kind": "notebook",
+      "path": "experiments/round2/public_rescan_20261208/notebooks/elreyleon/alifeofavibecoder.ipynb",
+      "sha256": "714eb6b4cb84b8cf79207a0c960cbe441506d946c4138c21d26ba6ea97610644",
+      "dependencies": {}
+    },
+    "vietnguyen1004": {
+      "kind": "notebook",
+      "path": "experiments/round2/public_rescan_20261208/notebooks/vietnguyen1004/smart-buildings-cpu-b-occupancy-explained.ipynb",
+      "sha256": "6cf8993124ded99a1fce0d914ce9b983ea631b0439ef44252a2278a4d932bb6b",
+      "dependencies": {
+        "member_0.npz": "3a7338defdb6407e5050cf0226a43fb70f44f4e058459ea9f0cb3dc1088ac577",
+        "member_1.npz": "7cb7aa9d41f4681054b59eb2043e4147a5ce359cd4d051b6b43f1b3ab3aefddc",
+        "policy.py": "185eccbe60fdfc3728b03ecf834de9a2e58943d241d25ce16a1012a043bb33f6",
+        "round2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "round2/runtime.py": "00dab1428d296ac65cb8b9bbb16092a3c49482fc81cd2644f2fe17ac257b28c3"
+      }
+    }
+  },
+  "cases": [
+    {
+      "building": "building_train_1",
+      "weather": "atlanta_2",
+      "scenarios": "smart_buildings/training_scenarios",
+      "cohort": "gate"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "atlanta_1",
+      "scenarios": "smart_buildings/training_scenarios",
+      "cohort": "gate"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/training_scenarios",
+      "cohort": "gate"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "denver_6",
+      "scenarios": "smart_buildings/training_scenarios",
+      "cohort": "gate"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "scenarios": "smart_buildings/training_scenarios",
+      "cohort": "gate"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "fairbanks_8",
+      "scenarios": "smart_buildings/training_scenarios",
+      "cohort": "gate"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "scenarios": "smart_buildings/training_scenarios",
+      "cohort": "gate"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "phoenix_4",
+      "scenarios": "smart_buildings/training_scenarios",
+      "cohort": "gate"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "singapore_8",
+      "scenarios": "smart_buildings/training_scenarios",
+      "cohort": "gate"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "singapore_7",
+      "scenarios": "smart_buildings/training_scenarios",
+      "cohort": "gate"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120400",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120400",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120400",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120401",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120401",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120401",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120404",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120404",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120404",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120453",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120453",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120453",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120456",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120456",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120456",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120457",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120457",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120457",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_structural_transfer_20261204"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120550",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120550",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120550",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120554",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120554",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120554",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120556",
+      "weather": "denver_7",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120556",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "cohort": "transfer27",
+      "building": "building_2026120556",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_headroom_transfer_20261205"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120805",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120805",
+      "weather": "atlanta_4",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120806",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120806",
+      "weather": "atlanta_4",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120808",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120808",
+      "weather": "atlanta_4",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120810",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120810",
+      "weather": "atlanta_4",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120811",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120811",
+      "weather": "atlanta_4",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120815",
+      "weather": "fairbanks_2",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "cohort": "p5",
+      "building": "building_2026120815",
+      "weather": "atlanta_4",
+      "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+    },
+    {
+      "building": "building_2026120901",
+      "weather": "atlanta_5",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120901",
+      "weather": "denver_2",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120901",
+      "weather": "minneapolis_7",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120902",
+      "weather": "atlanta_5",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120902",
+      "weather": "denver_2",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120902",
+      "weather": "minneapolis_7",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120903",
+      "weather": "atlanta_5",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120903",
+      "weather": "denver_2",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120903",
+      "weather": "minneapolis_7",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120907",
+      "weather": "atlanta_5",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120907",
+      "weather": "denver_2",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120907",
+      "weather": "minneapolis_7",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120909",
+      "weather": "atlanta_5",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120909",
+      "weather": "denver_2",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120909",
+      "weather": "minneapolis_7",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120911",
+      "weather": "atlanta_5",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120911",
+      "weather": "denver_2",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    },
+    {
+      "building": "building_2026120911",
+      "weather": "minneapolis_7",
+      "scenarios": "smart_buildings/holdout_elreyleon_p6_20261208",
+      "cohort": "p6"
+    }
+  ],
+  "tasks": [
+    [
+      "elrey_off",
+      0
+    ],
+    [
+      "elrey_off",
+      1
+    ],
+    [
+      "elrey_off",
+      2
+    ],
+    [
+      "elrey_off",
+      3
+    ],
+    [
+      "elrey_off",
+      4
+    ],
+    [
+      "elrey_off",
+      5
+    ],
+    [
+      "elrey_off",
+      6
+    ],
+    [
+      "elrey_off",
+      7
+    ],
+    [
+      "elrey_off",
+      8
+    ],
+    [
+      "elrey_off",
+      9
+    ],
+    [
+      "elrey_off",
+      10
+    ],
+    [
+      "elrey_off",
+      11
+    ],
+    [
+      "elrey_off",
+      12
+    ],
+    [
+      "elrey_off",
+      13
+    ],
+    [
+      "elrey_off",
+      14
+    ],
+    [
+      "elrey_off",
+      15
+    ],
+    [
+      "elrey_off",
+      16
+    ],
+    [
+      "elrey_off",
+      17
+    ],
+    [
+      "elrey_off",
+      18
+    ],
+    [
+      "elrey_off",
+      19
+    ],
+    [
+      "elrey_off",
+      20
+    ],
+    [
+      "elrey_off",
+      21
+    ],
+    [
+      "elrey_off",
+      22
+    ],
+    [
+      "elrey_off",
+      23
+    ],
+    [
+      "elrey_off",
+      24
+    ],
+    [
+      "elrey_off",
+      25
+    ],
+    [
+      "elrey_off",
+      26
+    ],
+    [
+      "elrey_off",
+      27
+    ],
+    [
+      "elrey_off",
+      28
+    ],
+    [
+      "elrey_off",
+      29
+    ],
+    [
+      "elrey_off",
+      30
+    ],
+    [
+      "elrey_off",
+      31
+    ],
+    [
+      "elrey_off",
+      32
+    ],
+    [
+      "elrey_off",
+      33
+    ],
+    [
+      "elrey_off",
+      34
+    ],
+    [
+      "elrey_off",
+      35
+    ],
+    [
+      "elrey_off",
+      36
+    ],
+    [
+      "elrey_off",
+      37
+    ],
+    [
+      "elrey_off",
+      38
+    ],
+    [
+      "elrey_off",
+      39
+    ],
+    [
+      "elrey_off",
+      40
+    ],
+    [
+      "elrey_off",
+      41
+    ],
+    [
+      "elrey_off",
+      42
+    ],
+    [
+      "elrey_off",
+      43
+    ],
+    [
+      "elrey_off",
+      44
+    ],
+    [
+      "elrey_off",
+      45
+    ],
+    [
+      "elrey_off",
+      46
+    ],
+    [
+      "elrey_off",
+      47
+    ],
+    [
+      "elrey_off",
+      48
+    ],
+    [
+      "elrey_off",
+      49
+    ],
+    [
+      "elrey_off",
+      50
+    ],
+    [
+      "elrey_off",
+      51
+    ],
+    [
+      "elrey_off",
+      52
+    ],
+    [
+      "elrey_off",
+      53
+    ],
+    [
+      "elrey_off",
+      54
+    ],
+    [
+      "elrey_off",
+      55
+    ],
+    [
+      "elrey_off",
+      56
+    ],
+    [
+      "elrey_off",
+      57
+    ],
+    [
+      "elrey_off",
+      58
+    ],
+    [
+      "elrey_off",
+      59
+    ],
+    [
+      "elrey_off",
+      60
+    ],
+    [
+      "elrey_off",
+      61
+    ],
+    [
+      "elrey_off",
+      62
+    ],
+    [
+      "elrey_off",
+      63
+    ],
+    [
+      "elrey_off",
+      64
+    ],
+    [
+      "elrey_off",
+      65
+    ],
+    [
+      "elrey_off",
+      66
+    ],
+    [
+      "vn",
+      0
+    ],
+    [
+      "vn",
+      1
+    ],
+    [
+      "vn",
+      2
+    ],
+    [
+      "vn",
+      3
+    ],
+    [
+      "vn",
+      4
+    ],
+    [
+      "vn",
+      5
+    ],
+    [
+      "vn",
+      6
+    ],
+    [
+      "vn",
+      7
+    ],
+    [
+      "vn",
+      8
+    ],
+    [
+      "vn",
+      9
+    ],
+    [
+      "vn",
+      10
+    ],
+    [
+      "vn",
+      11
+    ],
+    [
+      "vn",
+      12
+    ],
+    [
+      "vn",
+      13
+    ],
+    [
+      "vn",
+      14
+    ],
+    [
+      "vn",
+      15
+    ],
+    [
+      "vn",
+      16
+    ],
+    [
+      "vn",
+      17
+    ],
+    [
+      "vn",
+      18
+    ],
+    [
+      "vn",
+      19
+    ],
+    [
+      "vn",
+      20
+    ],
+    [
+      "vn",
+      21
+    ],
+    [
+      "vn",
+      22
+    ],
+    [
+      "vn",
+      23
+    ],
+    [
+      "vn",
+      24
+    ],
+    [
+      "vn",
+      25
+    ],
+    [
+      "vn",
+      26
+    ],
+    [
+      "vn",
+      27
+    ],
+    [
+      "vn",
+      28
+    ],
+    [
+      "vn",
+      29
+    ],
+    [
+      "vn",
+      30
+    ],
+    [
+      "vn",
+      31
+    ],
+    [
+      "vn",
+      32
+    ],
+    [
+      "vn",
+      33
+    ],
+    [
+      "vn",
+      34
+    ],
+    [
+      "vn",
+      35
+    ],
+    [
+      "vn",
+      36
+    ],
+    [
+      "vn",
+      37
+    ],
+    [
+      "vn",
+      38
+    ],
+    [
+      "vn",
+      39
+    ],
+    [
+      "vn",
+      40
+    ],
+    [
+      "vn",
+      41
+    ],
+    [
+      "vn",
+      42
+    ],
+    [
+      "vn",
+      43
+    ],
+    [
+      "vn",
+      44
+    ],
+    [
+      "vn",
+      45
+    ],
+    [
+      "vn",
+      46
+    ],
+    [
+      "vn",
+      47
+    ],
+    [
+      "vn",
+      48
+    ]
+  ],
+  "sources": {
+    "run_round2_release_ablation.py": "296ca2f9b735038f9ce6f3225fc135a5cbe6dc3e537e5cc326fdbfef0c666aff",
+    "run_round2_elreyleon_guards.py": "a2a4d0742d45497d60b9251ab9721b6efcb98660aacb387803ce195d6d0298f0",
+    "run_round2_elreyleon_p6.py": "398d7f0e5f1defb9518bbf61e0083fcdbc086dbb5da159987b5773528df1f15c",
+    "run_round2_public_rescan.py": "dd95e5ccc8169339b9a0adbd076b0a681b546ffa2fa61fd2675e0dd4485c00c1"
+  },
+  "p6_cohort_sha256": "e0b4405e4d9333695d6253f5eb15cfb83cba4ef5eb238d114e65ab37dddb4dd6",
+  "rule": "Measurement only. No arm is selected or tuned from these results."
+}

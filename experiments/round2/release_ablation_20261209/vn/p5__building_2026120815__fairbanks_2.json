@@ -1,0 +1,57 @@
+{
+  "status": "complete_verified",
+  "arm": "vn",
+  "case": {
+    "cohort": "p5",
+    "building": "building_2026120815",
+    "weather": "fairbanks_2",
+    "scenarios": "smart_buildings/holdout_k4_p5_20261207"
+  },
+  "means": {
+    "loss": 0.009230420635903212,
+    "comfort": 7.222888923968818e-05,
+    "energy_carbon": 0.009158191740518854
+  },
+  "parity_max_abs_diff": null,
+  "audit": {
+    "occupied_zone_steps": 86497,
+    "released_steps": 5986,
+    "false_release_steps": 56,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0,
+    "cool_released_steps": 1111
+  },
+  "events": [
+    {
+      "zone": "VAV_5",
+      "start_step": 1266,
+      "hour": 15.499999948524884,
+      "steps": 41,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9778471588715194
+    },
+    {
+      "zone": "VAV_6",
+      "start_step": 3282,
+      "hour": 15.499999948524884,
+      "steps": 11,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.9433293291251345
+    },
+    {
+      "zone": "VAV_34",
+      "start_step": 3595,
+      "hour": 17.583333324351074,
+      "steps": 4,
+      "max_gap_k": 0.0,
+      "people": 1.0,
+      "capacity": 2.0,
+      "p_vacant": 0.974196454067186
+    }
+  ],
+  "plan_sha256": "4d95da6503b6ac043c63ac4e4b06a435f6a9bb09e12718c631455f99131b2e57"
+}

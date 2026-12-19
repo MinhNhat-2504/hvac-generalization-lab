@@ -1,0 +1,36 @@
+{
+  "status": "complete_verified",
+  "case": {
+    "cohort": "transfer27",
+    "task": {
+      "building": "building_2026120400",
+      "weather": "phoenix_8",
+      "scenarios": "smart_buildings/holdout_deployment_gate_20261204",
+      "group": "bench",
+      "arm": "nb",
+      "steps": 8640
+    },
+    "trace": "experiments/round2/elreyleon_transfer_20261208/elreyleon/jobs/bench__building_2026120400__phoenix_8__nb.csv",
+    "trace_sha256": "5f35e67e4e2220a213971d10587318f66b507a033d0166f9b89ee4df0e32fedc"
+  },
+  "max_abs_reward_diff": 0.0,
+  "totals": {
+    "occupied_zone_steps": 82693,
+    "released_steps": 9063,
+    "false_release_steps": 0,
+    "false_release_people_steps": 0.0,
+    "false_release_comfort_k": 0.0,
+    "max_false_gap_k": 0.0
+  },
+  "false_release_rate": 0.0,
+  "events": [],
+  "n_zones": 52,
+  "occupancy_stats": {
+    "departures_seen": 826,
+    "departures_credited": 167,
+    "released_zone_steps": 9063,
+    "ahu_on_steps": 22923,
+    "ahu_off_steps": 37557,
+    "shortfall_k": 612.8384068420689
+  }
+}
