@@ -1,0 +1,40 @@
+{
+ "recorded_at": "2026-12-23T21:24:26.093340+07:00",
+ "runs_complete": 11,
+ "runs_total": 72,
+ "status": "Recorded after the plan of these runs was locked and while they were in progress. No result had been opened.",
+ "reason": "The pattern was found on 23 December 2026 in the stored Fresh-5 pairs of elreyleon, after the plan was locked. The same prediction is part of the plan for OptSplitV4 (optsplit_payback_20261223), locked before its first run.",
+ "found_on_fresh_5": "24 cases in warm weather: time constants of the payback of 1.9 to 6.1 hours against 1.7 to 6.4 hours for the interior mass of the buildings, rank correlation 0.96 (95% interval 0.86 to 0.99), median ratio 1.07 (0.96 to 1.15).",
+ "definition": "Energy and carbon cost that release adds from 06:00 to 13:00 on the working days that directly follow a day with a release, summed for each case and time of day; holidays, on which nobody comes, are not working days. Its mean hour gives the time constant of an exponential fade. The time constant of the interior mass (floor slab and furnishings) is its heat capacity over its coupling to the air of the room; it follows from the files of the simulator and is not known to the controller. Nothing is fitted for this comparison.",
+ "cases": [
+  "building_2027015100__singapore_5",
+  "building_2027015200__singapore_2",
+  "building_2027015300__phoenix_7",
+  "building_2027015102__singapore_5",
+  "building_2027015206__singapore_2",
+  "building_2027015301__phoenix_7",
+  "building_2027015103__singapore_5",
+  "building_2027015207__singapore_2",
+  "building_2027015302__phoenix_7"
+ ],
+ "arms": "fixed price, with and without release",
+ "prediction": "Over the nine cases with a mean outdoor temperature above 20 C (nine buildings), the rank correlation between the mean hour of the payback and the time constant of the interior mass is at least 0.8, and the median ratio of the two time constants lies between 2/3 and 3/2.",
+ "decision": "By the point values alone. A case without any payback in these hours is left out; if this happens in more than two of the nine, the prediction counts as failed. The outcome appears in the paper either way, together with the other predictions.",
+ "mass_hours": {
+  "building_2027015100__singapore_5": 2.36,
+  "building_2027015200__singapore_2": 2.512,
+  "building_2027015300__phoenix_7": 5.093,
+  "building_2027015102__singapore_5": 1.785,
+  "building_2027015206__singapore_2": 3.554,
+  "building_2027015301__phoenix_7": 3.492,
+  "building_2027015103__singapore_5": 4.664,
+  "building_2027015207__singapore_2": 4.823,
+  "building_2027015302__phoenix_7": 3.794
+ },
+ "analysis": {
+  "reports/scripts/analyze_optsplit_payback.py": "a01476555eeb7cbf9b1bf571acc3e3cf57e3d7f12500558a4103b6a42dd444ad",
+  "reports/scripts/analyze_release_payback.py": "733d277e8f6e453b030fe871946aec699217dec3cd4d2e081ceeb3777dd0af20",
+  "reports/scripts/analyze_release_carryover.py": "a0c6782b4a30f523e3069e12107b72df42b171109169cc87d9f7ed0dbb34f0af"
+ },
+ "function": "analyze_optsplit_payback.fade"
+}

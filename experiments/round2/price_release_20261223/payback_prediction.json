@@ -1,0 +1,48 @@
+{
+ "recorded": "2026-12-23T20:22:09+07:00",
+ "state_of_the_runs": {
+  "completed": 0,
+  "total": 72,
+  "active": [
+   "building_2027015100__singapore_5__fixed_on"
+  ]
+ },
+ "standing": "Written after plan.json was locked and before any of the 72 runs was complete. It is not part of the locked test and must be reported as such, whatever it shows.",
+ "plan_sha256": "6e0e7d4cfd209c7a2f21f9ef4edda98d13d67100f32f9c258e0d8b10d300d355",
+ "question": "How much of the energy and carbon cost that release saves is left once the following days are counted?",
+ "seen_on_fresh_5": {
+  "note": "Exploratory, 48 pairs of elreyleon with and without release, percent of the saving, 95% intervals from draws of whole buildings.",
+  "paid_back_in_energy_and_carbon": [
+   56.1,
+   49.5,
+   63.4
+  ],
+  "paid_in_comfort": [
+   28.2,
+   9.8,
+   49.4
+  ],
+  "left": [
+   15.7,
+   -2.9,
+   32.0
+  ]
+ },
+ "definitions": {
+  "source": "by_price.fixed.controls.hours in the output of reports/scripts/analyze_price_release.py, frozen by plan.json; fixed comfort price, all 18 cases pooled",
+  "saving": "minus after_energy_carbon: what release takes off energy and carbon cost from the first release of each day to the end of that working day",
+  "paid_back": "before_first_release_energy_carbon: what release adds to energy and carbon cost at all other times",
+  "paid_in_comfort": "before_first_release_comfort + after_comfort",
+  "left": "saving - paid_back - paid_in_comfort"
+ },
+ "predictions": [
+  "At least half of the saving is paid back in energy and carbon.",
+  "At most one third of the saving is left."
+ ],
+ "decision": "Pooled values of all 18 cases. Neither counts as tested if the saving is below 0.3% of the loss without release (1.421% on Fresh-5). 95% intervals from 10,000 draws of the nine buildings, seed 20261223.",
+ "also_reported_without_a_prediction": [
+  "the same split with the adaptive price",
+  "the three hot and the three cold months separately",
+  "each case"
+ ]
+}

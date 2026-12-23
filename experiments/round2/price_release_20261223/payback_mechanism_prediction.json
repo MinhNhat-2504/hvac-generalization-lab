@@ -1,0 +1,51 @@
+{
+ "recorded": "2026-12-23T20:25:14+07:00",
+ "state_of_the_runs": {
+  "completed": 0,
+  "total": 72,
+  "active": [
+   "building_2027015100__singapore_5__fixed_off",
+   "building_2027015100__singapore_5__fixed_on"
+  ]
+ },
+ "standing": "Written after plan.json was locked and before any of the 72 runs was complete. It is not part of the locked test and must be reported as such, whatever it shows. It adds to payback_prediction.json, which stays as it is.",
+ "plan_sha256": "6e0e7d4cfd209c7a2f21f9ef4edda98d13d67100f32f9c258e0d8b10d300d355",
+ "payback_prediction_sha256": "2a17d5f223aa867c99f032f0df056717e0e2115cada31326259a81ce1a5cb35c",
+ "analysis": {
+  "reports/scripts/analyze_release_payback.py": "733d277e8f6e453b030fe871946aec699217dec3cd4d2e081ceeb3777dd0af20"
+ },
+ "question": "Is the energy that is paid back stored heat? If so, a building that has a weekend to lose it should pay back less than one that has a single night. A changed learned model would not fade over a weekend.",
+ "seen_on_fresh_5": {
+  "note": "Exploratory, 48 pairs of elreyleon with and without release, 95% intervals from draws of whole buildings.",
+  "one_night_pct": [
+   65.7,
+   60.2,
+   72.0
+  ],
+  "longer_break_pct": [
+   28.3,
+   22.4,
+   36.3
+  ],
+  "longer_to_one_night": [
+   0.43,
+   0.36,
+   0.52
+  ],
+  "next_day_share_pct": [
+   101.0,
+   97.8,
+   105.1
+  ],
+  "direction": "One night above longer break in all eight weather windows."
+ },
+ "predictions": [
+  "The share of a day's saving that the next working day pays back is at most two thirds as large after a weekend or a holiday as after one night (longer_to_one_night <= 2/3).",
+  "At least 90% of what is paid back before the first release of a day falls on the first working day after a release (next_day_share_pct >= 90)."
+ ],
+ "decision": "new_buildings_fixed: pooled values of all 18 cases at the fixed comfort price. Neither counts as tested if the saving is below 0.3% of the loss without release. The definitions are those of the script.",
+ "also_reported_without_a_prediction": [
+  "the same values with the adaptive price",
+  "each weather window"
+ ]
+}
