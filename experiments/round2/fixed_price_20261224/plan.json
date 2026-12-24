@@ -1,0 +1,1866 @@
+{
+  "seed": 20261202,
+  "steps": 8640,
+  "simulator": "experiments/round2/baselines_20261202_v2",
+  "python": "/home/minh_nhat/.venvs/hvac-round2-20261202/bin/python",
+  "runner": "reports/scripts/run_fixed_price.py",
+  "model": "experiments/round2/public_rescan_20261208/notebooks/elreyleon/alifeofavibecoder.ipynb",
+  "files": {
+    "experiments/round2/baselines_20261202_v2/manifest.json": "c3bb6633df18a7b9443ae20c7ade1b0cfbe799ddabcb21a8f995fac8196c565f",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/atlanta_4.yaml": "34893ad9c5887e8ecdbf1c9d6260ad77b3037a1b350995a8e55dbe3c441e5ef5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/atlanta_5.yaml": "666a2f5d49d2bd7d32741d93c8b7b5e9133289c6b17a22b28fe27000f6894917",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/csv/denver.csv": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/csv/fairbanks.csv": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/csv/minneapolis.csv": "d9bcee725631054802e075dca472833f65980fa511814c00cf1c7d87412834e0",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/csv/singapore.csv": "8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/denver_2.yaml": "dc78e3d36967ca40c05567c3c083cf40a0b6589d6c74df972d37e894a0ae1a01",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/fairbanks_2.yaml": "055ab1298297c4089c6c042bbefe7a8e741d7c9be66138f10440036189e8b494",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/minneapolis_1.yaml": "f4e0c23d9aceeec574236f025510715acae03fa8d5f086cae31bca5138fbc9f1",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/minneapolis_7.yaml": "91bb111c536a28f1ceb115511097005eca5aa1fc92f39c5091ce8996c5f1527c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/phoenix_6.yaml": "2ee80b14811bfb4f57440f34b52cac7b38027eeea05e1d254f756b31f3ff9517",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/weather/singapore_3.yaml": "2d1ecadb22b6976be1bf02f06a6e25f50128f9a091839f499d867022287f5677",
+    "experiments/round2/lb_research_20261219/optsplit/smart-buildings-optsplitv4-public-exact-0-00916.ipynb": "b67a07166d0459c4dba99cd369ca79b2775ae742910dacf81ab595e057e8a9e2",
+    "experiments/round2/public_benchmark_20261206/notebooks/smart-buildings-hot-loop-full-nov14/smart-buildings-hot-loop-full-nov14.ipynb": "036faa08959a9579ae121ba80542a2e703930dd73f3434d3e7bdbf317206d094",
+    "experiments/round2/public_rescan_20261208/notebooks/elreyleon/alifeofavibecoder.ipynb": "714eb6b4cb84b8cf79207a0c960cbe441506d946c4138c21d26ba6ea97610644",
+    "experiments/round2/split_benchmark_20261219/decision_outcome.json": "461060d919e49ee0467901afc05b4470cba3dc6045a870b42f73b5c2d0382dfd",
+    "experiments/round2/split_benchmark_20261219/decision_rule.json": "1b51c03f776797f9d8bbda04f5956b9b852ec4a50b0c3d390aafa546b99c8a45",
+    "experiments/round2/split_benchmark_20261219/plan_v2.json": "f1cfaffc1c9fb2a38498299f5bc9f6bb4f0ef9fc1d1cfeded9879a8a6919f017",
+    "hvaclab/holdout.py": "fa138cce85784c46d01b99e733dfc0a8a9bd362e0f0ab72d4c9a4e7e9ad8a9d5",
+    "reports/scripts/elreyleon_guards.py": "4e3b9cc470c0067c9fc79d07819b6d54c1d4972137d0653d142e611f7f0a05f9",
+    "reports/scripts/lock_split_m1.py": "8563126b796a3f3cd46617cef3af7c79dc76b0374552fc1c952235da97c967be",
+    "reports/scripts/run_public_benchmark.py": "f8ada6d771ca7b2e974b50056001955b5fb94b4f69a07c354b4bf7be9ce0219d",
+    "reports/scripts/split_m1.py": "e51947eb80a1f6c776097e82ea114e8a602639fc8f3de83a217f0063f1cb1570",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014100/atlanta_4/config.gin": "06cc5b845460f2d0aa48866d170247c7123205064b854d4d6598f40c8b0c7576",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014100/atlanta_4/config.yaml": "2c1821a6456e852af5b7e57d6fb80909d7bb6e3435d3b7e9f83e784bbb97b5f2",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014100/atlanta_4/floor_plan.npy": "7e2c18e8b42dc32d9d3cc83dd748deab007519f4648748be467f5c41dbdeb988",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014100/atlanta_4/zone_map.npy": "d285a4557bfdb0f59cd22c2c2e634f62080b4f5b8bd9d630419db1bee994a441",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014100/fairbanks_2/config.gin": "3f12ec26af4b773b23edf0797286968cea8d7f33e7c1482b78d25e15a76e8f7e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014100/fairbanks_2/config.yaml": "d2b97f5860bbd597dbd84cc4ab258a92598532027c7a2e5ba143c112b8857bd8",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014100/fairbanks_2/floor_plan.npy": "7e2c18e8b42dc32d9d3cc83dd748deab007519f4648748be467f5c41dbdeb988",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014100/fairbanks_2/zone_map.npy": "d285a4557bfdb0f59cd22c2c2e634f62080b4f5b8bd9d630419db1bee994a441",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014101/atlanta_4/config.gin": "ca76d9b87b0d3934e03fff7593226b91d95f09432f67446c28eed697ff3bc96a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014101/atlanta_4/config.yaml": "df7fd40ca1b7d8d9c09fade414a02a5032a630100f34815c637447e4c94e77a0",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014101/atlanta_4/floor_plan.npy": "e61ebe1f642b1baa8ebfda34a9fb71998a303a67a2c722f89285a14ffb9f550b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014101/atlanta_4/zone_map.npy": "5774e1e1f528853994aedaa17e098cbf37043e2db52aa7565c66a5c15dc9913c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014101/fairbanks_2/config.gin": "f550745fe32b170aeeeeacfd27141dad83f97b48875e154dab2df9e1d0e7795a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014101/fairbanks_2/config.yaml": "f9f1d115170a54002a6681af13409245b14206a9ab833c54fe01799c5284c706",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014101/fairbanks_2/floor_plan.npy": "e61ebe1f642b1baa8ebfda34a9fb71998a303a67a2c722f89285a14ffb9f550b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014101/fairbanks_2/zone_map.npy": "5774e1e1f528853994aedaa17e098cbf37043e2db52aa7565c66a5c15dc9913c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014108/atlanta_4/config.gin": "22a8c17c38b061317703ce6c1025e83b7ba527c2014cdafa5b54da2a8bd33f3e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014108/atlanta_4/config.yaml": "8b8fcd05b62f83c852470645f489e69a2e27d734bc589bd6256e0cecd375828c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014108/atlanta_4/floor_plan.npy": "35863f25d1d94d7d0f31bbf638abe67470471582e2c5ae1af9626c9ed9b9648c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014108/atlanta_4/zone_map.npy": "180a122de6f47580b151461a5c275f9ee1b2ddfd933530a3847fd6625d08ce82",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014108/fairbanks_2/config.gin": "9748fe3c212c168e4ff6368ecc68c1267e618a06ea0eacb97615d3ae28dc3218",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014108/fairbanks_2/config.yaml": "6adddc85bed2b670948412f26045ed80d00920f7eb8646bc0dfc85ec53fa5373",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014108/fairbanks_2/floor_plan.npy": "35863f25d1d94d7d0f31bbf638abe67470471582e2c5ae1af9626c9ed9b9648c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014108/fairbanks_2/zone_map.npy": "180a122de6f47580b151461a5c275f9ee1b2ddfd933530a3847fd6625d08ce82",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014109/atlanta_4/config.gin": "2fd61614712a79560c2c1fe4d2f18e0d2dfc66a1a2eb6ac1e33e37d314fdb496",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014109/atlanta_4/config.yaml": "5a50e3944db8322113d60b1afda83152de22646738ca0f6aab41c01bfe0f6d79",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014109/atlanta_4/floor_plan.npy": "a0f4f9f099abcfd4435235b477b01333c9772d5b531f9099db451179e3399533",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014109/atlanta_4/zone_map.npy": "fb10124d50d5c3d3e8ef0351f6debeae8ba960457aaa55cd8f04f8ad1432e258",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014109/fairbanks_2/config.gin": "70f84a43d7a7462b9c1602f3b9e743ef7b6f576a8469e712ec03c661cc9a1f4b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014109/fairbanks_2/config.yaml": "a061d1f78dab9d9c4865802c090fca6d64bd5cad255609003764eb5640988da0",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014109/fairbanks_2/floor_plan.npy": "a0f4f9f099abcfd4435235b477b01333c9772d5b531f9099db451179e3399533",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014109/fairbanks_2/zone_map.npy": "fb10124d50d5c3d3e8ef0351f6debeae8ba960457aaa55cd8f04f8ad1432e258",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014113/atlanta_4/config.gin": "99483f9e6fdb41093357994efd1d2c74cdf1a2156185fa6e69bdfd23b50a8b6a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014113/atlanta_4/config.yaml": "4e81292edccae196c02087a55c128ad15daa3ca02b4cb843309b6eb3ac5a9c3e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014113/atlanta_4/floor_plan.npy": "e7752452444c959195f106309ab5e3774ec021040e910ad14984b8ef1b9cc479",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014113/atlanta_4/zone_map.npy": "2747cf8eed9581c8d492d6ad8f72ea4a651efeea04d464f6af67bf2474de0d60",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014113/fairbanks_2/config.gin": "ee88351b0b4f38cfdd5dc294e43f0cef414180197778b6840525b459f5e2efcd",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014113/fairbanks_2/config.yaml": "cc246f7e1bdbca4090c002bf86fc6a6d312ff46088e8b332b3592cb5bb069b35",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014113/fairbanks_2/floor_plan.npy": "e7752452444c959195f106309ab5e3774ec021040e910ad14984b8ef1b9cc479",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014113/fairbanks_2/zone_map.npy": "2747cf8eed9581c8d492d6ad8f72ea4a651efeea04d464f6af67bf2474de0d60",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014117/atlanta_4/config.gin": "ae9e6ba5f764643fe24c5b72dadedb0e47c966bf912f5b3792e31811078bace9",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014117/atlanta_4/config.yaml": "13c6657222983b5d3ca7ad89fbdd1628160d19a3f5df4cb15b04914d8d4d9660",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014117/atlanta_4/floor_plan.npy": "3e2b63c44a1dde0fc0ee18437f7de742a363575a1342907d96e30a5d1be0e2c5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014117/atlanta_4/zone_map.npy": "a638936934fead48cba573c1c988b40b968a2450375388a416da098efcf39324",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014117/fairbanks_2/config.gin": "0a3f093fce50d9d98033980d77cb3d35141998448df60001134af60d89fb5531",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014117/fairbanks_2/config.yaml": "8c2c3972e60a2a55620e4be6d54b21bc166caf16d4820831b15c20fc98bbd79a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014117/fairbanks_2/floor_plan.npy": "3e2b63c44a1dde0fc0ee18437f7de742a363575a1342907d96e30a5d1be0e2c5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh5/building_2027014117/fairbanks_2/zone_map.npy": "a638936934fead48cba573c1c988b40b968a2450375388a416da098efcf39324",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014100.yaml": "c5f987c6aaf481522508704a3dd5e39b1b2f9af2b2c66fd6be7ae2d058d0f79e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014101.yaml": "ee20cd825a63988b3db9555a8214481f993d6cf47b8c4c8cb554359f523a0949",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014108.yaml": "f037001b7629c3034d453e3aa44329cb24850d9fe0db6e59b4e1e80f1f031ad4",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014109.yaml": "908bc03f3576b8b1622b788ef207668111bd6622c4bdd861c8cf0345bda6741c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014113.yaml": "406735450b23270f43af2e567843760e09ec48f711b14b4f8748868e47f3b2a7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014117.yaml": "5ba159a8960bea4b44f8be31f23cf3b4817be4315bd8f546f4fc7ae5529e870d",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/atlanta_5/config.gin": "42b665de37335cabd0e9221f6888deebbd542c3071ad005d0f6bd0968a184262",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/atlanta_5/config.yaml": "4b1104706e5275130bec3e94dbe3e6c490b34e690b5ce38bde664e16241f8b4b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/atlanta_5/floor_plan.npy": "b74366e2bf6427636d896d9aef43c23aa628e85f87c66405bb5690d142fb4be7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/atlanta_5/zone_map.npy": "265be3f8b82de6c69b30dda04879ceb1dba393ffa1647a9a162b32c3d42864d5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/denver_2/config.gin": "b3a21e57f9c4fb5389c0bf7752b56ec86e8171f80e79b5d92887e4a37c591c7b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/denver_2/config.yaml": "557a9abbc909fe989471d097994dc3df1e25603f1643e4e41a79f513d88ff6ef",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/denver_2/floor_plan.npy": "b74366e2bf6427636d896d9aef43c23aa628e85f87c66405bb5690d142fb4be7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/denver_2/zone_map.npy": "265be3f8b82de6c69b30dda04879ceb1dba393ffa1647a9a162b32c3d42864d5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/minneapolis_7/config.gin": "d46a898c6bde12a4d055bf7621db405a8ddfb7ef954ecb5342860f2456e70241",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/minneapolis_7/config.yaml": "d0892b61db83f46b0bd747cb7b4b390fb55b770e96c0a876f5c253f5eed39aca",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/minneapolis_7/floor_plan.npy": "b74366e2bf6427636d896d9aef43c23aa628e85f87c66405bb5690d142fb4be7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014200/minneapolis_7/zone_map.npy": "265be3f8b82de6c69b30dda04879ceb1dba393ffa1647a9a162b32c3d42864d5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/atlanta_5/config.gin": "402976e536e00a33069c584df97b04a710ff6173226958943aab7684a338dbd7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/atlanta_5/config.yaml": "4eb9eba64efa8cdd24a7a6ba3464ff83f79987c4636d16874d749b1157e09886",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/atlanta_5/floor_plan.npy": "807ff30c35ba41df88ed26fe5688565aa92e7d8cf8a9cf1e9d4befb8852a5736",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/atlanta_5/zone_map.npy": "5fdb83fba9c6742d0d6d76fdac956c6b3a4eb483970f8bcce01db32863a122dd",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/denver_2/config.gin": "cc6b0d7c361bd505b7c377750f7b0f141efafd4fdab6a65e72501cb6e48b0415",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/denver_2/config.yaml": "7c9325acce611e1920ac86a9444cf4a6f7e37e319379609d9e294c68b7f65a8b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/denver_2/floor_plan.npy": "807ff30c35ba41df88ed26fe5688565aa92e7d8cf8a9cf1e9d4befb8852a5736",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/denver_2/zone_map.npy": "5fdb83fba9c6742d0d6d76fdac956c6b3a4eb483970f8bcce01db32863a122dd",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/minneapolis_7/config.gin": "a1759a5b20739f9c4fab21b9a9b50a9873061cf3e1ee818e605fe19aafa9c376",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/minneapolis_7/config.yaml": "f4e4c610fb6090dc85adfda9196b4512fcdd337ee00a2d6e3877e053397629bf",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/minneapolis_7/floor_plan.npy": "807ff30c35ba41df88ed26fe5688565aa92e7d8cf8a9cf1e9d4befb8852a5736",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014201/minneapolis_7/zone_map.npy": "5fdb83fba9c6742d0d6d76fdac956c6b3a4eb483970f8bcce01db32863a122dd",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/atlanta_5/config.gin": "736dd8696e29f96b6a043b2297acb7a6a452ccfa409480ae2c60dd12101a7cd3",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/atlanta_5/config.yaml": "b99a968aaa6f6e638a0190c205cae66041f6e6d49f8b568ec9a4e93aff81ccb8",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/atlanta_5/floor_plan.npy": "b4dc73896b6808d80ec132c3f4fbdc39c28e5da8d05f42f1ac2650a5497cbb59",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/atlanta_5/zone_map.npy": "362ef7fe2dbe4b074e72cf1efa57ab71ba2279da337238ae3caf33666c4c4c1a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/denver_2/config.gin": "556149ff5d5f38cb7fb48a09956ff29e31a7c3df8612683152c2e1378db6293e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/denver_2/config.yaml": "8e5ae174ee1d7de0b4ad64456d6ee1af2151c6108ae53c2d1f8dc802bbca766f",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/denver_2/floor_plan.npy": "b4dc73896b6808d80ec132c3f4fbdc39c28e5da8d05f42f1ac2650a5497cbb59",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/denver_2/zone_map.npy": "362ef7fe2dbe4b074e72cf1efa57ab71ba2279da337238ae3caf33666c4c4c1a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/minneapolis_7/config.gin": "3d03a6b55664942474b77df83a0dd311b52530c518da3b2fe6df394053579e47",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/minneapolis_7/config.yaml": "ea703596521c137b97df6daf7e8fe89edc2193b663c7962e363cd5640537d1f0",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/minneapolis_7/floor_plan.npy": "b4dc73896b6808d80ec132c3f4fbdc39c28e5da8d05f42f1ac2650a5497cbb59",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014202/minneapolis_7/zone_map.npy": "362ef7fe2dbe4b074e72cf1efa57ab71ba2279da337238ae3caf33666c4c4c1a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/atlanta_5/config.gin": "87ef6e9097579685a4b2131ce73409ef4255eae843284bf0517fd8848f0beb20",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/atlanta_5/config.yaml": "4df0945bf660c570d121655d31662930507027d33359302d8bc294574cf3ace9",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/atlanta_5/floor_plan.npy": "c2867856089930c5fc016860e39ac74bf74d408d0eef0f67fe1db8a9c7b270ab",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/atlanta_5/zone_map.npy": "daa2e2e2179b9702591d8afaa4ab9ff9702c15380d0aa29dbcd211e21e988691",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/denver_2/config.gin": "a5952816a41be8ba9d1b9d7b22b3a0ac8334aefd7a3e9be709768fbea45115ed",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/denver_2/config.yaml": "7fff7e61244f393fa3af04c69b50f455594d3f00dbf60c22f3ee72eeb9492e3c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/denver_2/floor_plan.npy": "c2867856089930c5fc016860e39ac74bf74d408d0eef0f67fe1db8a9c7b270ab",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/denver_2/zone_map.npy": "daa2e2e2179b9702591d8afaa4ab9ff9702c15380d0aa29dbcd211e21e988691",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/minneapolis_7/config.gin": "37b51a758a3e3d31e76ec2b6902d407ca3d27f0da935b5dfe01edb4adc2d898a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/minneapolis_7/config.yaml": "734b88b2d45898a394c1c97a385761d25b140a04e7de558063e4910f5f180fc0",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/minneapolis_7/floor_plan.npy": "c2867856089930c5fc016860e39ac74bf74d408d0eef0f67fe1db8a9c7b270ab",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014203/minneapolis_7/zone_map.npy": "daa2e2e2179b9702591d8afaa4ab9ff9702c15380d0aa29dbcd211e21e988691",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/atlanta_5/config.gin": "82dedd8051942caeed71d47a902f5935bb3d928c6d426d6189b91cc411c48731",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/atlanta_5/config.yaml": "43e33600b84e0941bf3fda48afa75f900cc4f38ebffb71b7e45d359df2d5ead5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/atlanta_5/floor_plan.npy": "dc0c9c480af9bebd46ebbabc8f2913531bc3c1198e639c42c8b759f8380b24b9",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/atlanta_5/zone_map.npy": "33860f65378f452ad8e318c872d52cb61727dad1e2f100d7d13c8be20d90b422",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/denver_2/config.gin": "fd19b5a69369857d2abcfbb3b3314a52e69544b415962dd1335d4df3fd05c308",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/denver_2/config.yaml": "3814d807620f0e2c985cfc7ab54b58b7566882b276fe76b7744957b4393bddd3",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/denver_2/floor_plan.npy": "dc0c9c480af9bebd46ebbabc8f2913531bc3c1198e639c42c8b759f8380b24b9",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/denver_2/zone_map.npy": "33860f65378f452ad8e318c872d52cb61727dad1e2f100d7d13c8be20d90b422",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/minneapolis_7/config.gin": "4d1d2080eab546c8f62f23fea9916097b7f0186cbca64b836b79538a82a5fbb2",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/minneapolis_7/config.yaml": "33feaff286e69bc0c51cf8c5fa968a585709f80af30093efe83490ae7a2b9d94",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/minneapolis_7/floor_plan.npy": "dc0c9c480af9bebd46ebbabc8f2913531bc3c1198e639c42c8b759f8380b24b9",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014208/minneapolis_7/zone_map.npy": "33860f65378f452ad8e318c872d52cb61727dad1e2f100d7d13c8be20d90b422",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/atlanta_5/config.gin": "9aaa60855bbb700a31a7266aea3ac2711d5244e94653490a383c7d47c6843cdc",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/atlanta_5/config.yaml": "fa33a47d752cd38b026b1da565eeb48672907adad6a7874cbb8e837e7105ae2c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/atlanta_5/floor_plan.npy": "0bcf5bbe9ef523a08f0298c3f2bcb596d1a7f4e060610c0005e45d21a2eb2262",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/atlanta_5/zone_map.npy": "ef82487483f2543faa3f7668a19913ff5ea546a0b12da1b0d8585d1e0f860123",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/denver_2/config.gin": "649ec68ef923cede3ada3a7848ee2025c4e98e04391d61465e3c5346d0c3ef7e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/denver_2/config.yaml": "e2739301dfa8199ca318938b6a36d404b93411631f4bd655ad8fb6b088bc493f",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/denver_2/floor_plan.npy": "0bcf5bbe9ef523a08f0298c3f2bcb596d1a7f4e060610c0005e45d21a2eb2262",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/denver_2/zone_map.npy": "ef82487483f2543faa3f7668a19913ff5ea546a0b12da1b0d8585d1e0f860123",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/minneapolis_7/config.gin": "86df44e537f6d78afe9aaec0dc30be57538b446d20d5dc0520e2c392bd1909c1",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/minneapolis_7/config.yaml": "14c974915cb06e98c89e303a5c0b14184b9417f792baa01a4e25a941658b21db",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/minneapolis_7/floor_plan.npy": "0bcf5bbe9ef523a08f0298c3f2bcb596d1a7f4e060610c0005e45d21a2eb2262",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh6/building_2027014211/minneapolis_7/zone_map.npy": "ef82487483f2543faa3f7668a19913ff5ea546a0b12da1b0d8585d1e0f860123",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014200.yaml": "f13ce0bb005ff782eb7ad093acab1503b4a74f67c351fac3111ae311545532ed",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014201.yaml": "d6aef89817850abce64ef12fa6cf33368897685509db6c3602fc5374875e503f",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014202.yaml": "477f210df277046089d18d54136bcaea493fe38c93aa451c158adc7a13f92343",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014203.yaml": "98477b96a3ef59b82cf738edbf91cd2fcb75ec1354508e7fe29f3d3f990f8e71",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014208.yaml": "94560045c399da2c97fee31d573b7e5393b6471d59e750c4f03ffe41e5d48b33",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014211.yaml": "d721847f40e933c15584f5c4cf1fac79131b95dc99a7d8e4664f680892925b66",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/minneapolis_1/config.gin": "c90cde747936d6a62357f86c524f16a31547505b6e875cf5c139775c4b8bc271",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/minneapolis_1/config.yaml": "5151cb6947f94592a7a997a4660aa69b5451a79665fc2692758dcc5b29adea91",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/minneapolis_1/floor_plan.npy": "dfd631f03d3afc2c14ab9b3020695559e617716c499ddd26dc0afa051f5b2a60",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/minneapolis_1/zone_map.npy": "91b2e46879e832838e1416757086d24ad14b97239780b18c88e8f4b6e434ff87",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/phoenix_6/config.gin": "a40df0fb13a5a682a3372e279403f48e80511d75cfc379b13945514985e12309",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/phoenix_6/config.yaml": "0d4781db3d62f94c15a58943ed5fdcf1fdbea79f6b5c6a6bdfd3de31e70a2b6b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/phoenix_6/floor_plan.npy": "dfd631f03d3afc2c14ab9b3020695559e617716c499ddd26dc0afa051f5b2a60",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/phoenix_6/zone_map.npy": "91b2e46879e832838e1416757086d24ad14b97239780b18c88e8f4b6e434ff87",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/singapore_3/config.gin": "f2e6969de0823d3ab00dd13eafbd3783ac2058e05d0250987a4e1ca9d590032c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/singapore_3/config.yaml": "68fd663aa6bb05ceb1b0045daa96e78748fb8e1518956135f3054ab7b3f6e967",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/singapore_3/floor_plan.npy": "dfd631f03d3afc2c14ab9b3020695559e617716c499ddd26dc0afa051f5b2a60",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014300/singapore_3/zone_map.npy": "91b2e46879e832838e1416757086d24ad14b97239780b18c88e8f4b6e434ff87",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/minneapolis_1/config.gin": "628e9675d2f1bdc22575991db513373cb3e0cc8199a354cda8bf892101c5166c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/minneapolis_1/config.yaml": "5d5bf72e4b4e571f994e82d32deef86c4fae07c4f870a9ff8ca4ff19ba82a4a7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/minneapolis_1/floor_plan.npy": "364b9858239c1156259952e5ff0c4071ab4773fd20a30185e9129d9acde7d064",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/minneapolis_1/zone_map.npy": "1b158024cea7a2f80efbea51d5a7aacf8e89823ea9aa60cb7eeff39c870bd79d",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/phoenix_6/config.gin": "21d143c5ed9d72d4a4a9cb1752ab5bd77c423d685d2ff237c88377bf64107fbc",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/phoenix_6/config.yaml": "e2c840e14c27bbd1f03123eb9d76ef0611b4c5c4533bfc0bc621c30e3d642f06",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/phoenix_6/floor_plan.npy": "364b9858239c1156259952e5ff0c4071ab4773fd20a30185e9129d9acde7d064",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/phoenix_6/zone_map.npy": "1b158024cea7a2f80efbea51d5a7aacf8e89823ea9aa60cb7eeff39c870bd79d",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/singapore_3/config.gin": "d0dba1b049528170c7727fa9eddcace3d113973817574e95bc7507fb90a50c02",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/singapore_3/config.yaml": "f3fc0d7d85564bfd1ae5e3327a98d4d3d0b4b4138405102d43364e046471fc0c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/singapore_3/floor_plan.npy": "364b9858239c1156259952e5ff0c4071ab4773fd20a30185e9129d9acde7d064",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014305/singapore_3/zone_map.npy": "1b158024cea7a2f80efbea51d5a7aacf8e89823ea9aa60cb7eeff39c870bd79d",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/minneapolis_1/config.gin": "1bdd4db401c919dc08c27f57232382791f4660efbe328d005fe22a7a60d7155f",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/minneapolis_1/config.yaml": "5ecd0de4d2a68c41bfd0dd04664e2937abd99ee90c2e72fcf3a173f682e78020",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/minneapolis_1/floor_plan.npy": "e3de919191a9762b6942988e8aa13ed895912d8f8af85d2febb80a841b4494ce",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/minneapolis_1/zone_map.npy": "b174a649604d8dbfd94cc13fb550e07304647af8479f760df4b03f37f4b7c9e7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/phoenix_6/config.gin": "52d21d81f6a34df8684fd9623a36c1e0d8b0340080659ce14daebd2ec8a86783",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/phoenix_6/config.yaml": "1f783649fc1d8c0524feea6c5f36d352601005dd56f90ca26a3af522a7f0c871",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/phoenix_6/floor_plan.npy": "e3de919191a9762b6942988e8aa13ed895912d8f8af85d2febb80a841b4494ce",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/phoenix_6/zone_map.npy": "b174a649604d8dbfd94cc13fb550e07304647af8479f760df4b03f37f4b7c9e7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/singapore_3/config.gin": "cf8e19e1362818ae89a596e3ed530e13b1e4a19a85c252f66196bbf131f17616",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/singapore_3/config.yaml": "ea3ab4c36e0b66f7475f99d1c465f1ba86ee7ab0c62e4beb8f38dae1b4662990",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/singapore_3/floor_plan.npy": "e3de919191a9762b6942988e8aa13ed895912d8f8af85d2febb80a841b4494ce",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014308/singapore_3/zone_map.npy": "b174a649604d8dbfd94cc13fb550e07304647af8479f760df4b03f37f4b7c9e7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/minneapolis_1/config.gin": "2dbcee0fedb2ba8b2b09f802961f3b78d30880ab013e65a172fdc821e4e084ef",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/minneapolis_1/config.yaml": "545b114f145585202c4d12c4459664e19fe0e83749f6a428f7e8246d1bdaae77",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/minneapolis_1/floor_plan.npy": "2456f923a2eed33f5256f389a3c7666d62f6f7e8b449ccffdf5359bd2b7b1d4e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/minneapolis_1/zone_map.npy": "c413b8a6edd22a5907553df945d010dcad70c1084cf8b3f0d81c4eef7dfc2afe",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/phoenix_6/config.gin": "35385f6865fbeafed3877f72a2eb5edb7ac4f4de61c1ec01adc8d1fe2e94a3a1",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/phoenix_6/config.yaml": "cc328171fd05959f10516edd00e9b3c338803312ec59fe2d240901a27b1d8fc4",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/phoenix_6/floor_plan.npy": "2456f923a2eed33f5256f389a3c7666d62f6f7e8b449ccffdf5359bd2b7b1d4e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/phoenix_6/zone_map.npy": "c413b8a6edd22a5907553df945d010dcad70c1084cf8b3f0d81c4eef7dfc2afe",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/singapore_3/config.gin": "b201729f356e2ef9f1c234236534b5ab1d111d2760e210e8ebc25d27ff2ec883",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/singapore_3/config.yaml": "7abeb699585c26ff24c58c05e60d53a3236145c655f60dbfc09fdeb6f367d2a1",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/singapore_3/floor_plan.npy": "2456f923a2eed33f5256f389a3c7666d62f6f7e8b449ccffdf5359bd2b7b1d4e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014310/singapore_3/zone_map.npy": "c413b8a6edd22a5907553df945d010dcad70c1084cf8b3f0d81c4eef7dfc2afe",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/minneapolis_1/config.gin": "f5360446ac3fab586f92440370072f430d1fbd0b7d85c1dbec673e17d5dde78d",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/minneapolis_1/config.yaml": "51a7c0e4e3c5523635f664a1fc4cd30231c91c76302ddef8f697d63e11885cd3",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/minneapolis_1/floor_plan.npy": "776c099c2d0993936cb84c891cf40c6d270a8b617bc0789464b6a314abd67700",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/minneapolis_1/zone_map.npy": "07cc4edba87e27c6a81f875c38bcd21b59b3ae189b9a26052a2b6c619122fe62",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/phoenix_6/config.gin": "cff7f3490aa2a0962627bd92608929a9c5d788f4e343d45f4a5069646cfc3bfd",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/phoenix_6/config.yaml": "4db1d4bacd437be248c033ff77ac9957c6c7479977924146ea48c06bf386425c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/phoenix_6/floor_plan.npy": "776c099c2d0993936cb84c891cf40c6d270a8b617bc0789464b6a314abd67700",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/phoenix_6/zone_map.npy": "07cc4edba87e27c6a81f875c38bcd21b59b3ae189b9a26052a2b6c619122fe62",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/singapore_3/config.gin": "38661dfd98a6ea7715c20caf07192ba3587c1d3fe27b7352b4ee1da370b86069",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/singapore_3/config.yaml": "4871f1102d743d42e1cb40a6940eea4a59ab47415f5e7e41cbd1cdee2cb60ca9",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/singapore_3/floor_plan.npy": "776c099c2d0993936cb84c891cf40c6d270a8b617bc0789464b6a314abd67700",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014311/singapore_3/zone_map.npy": "07cc4edba87e27c6a81f875c38bcd21b59b3ae189b9a26052a2b6c619122fe62",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/minneapolis_1/config.gin": "030ab5c623c4ed849f169e2f9dbabcb89de802bf492deab979694505d5295c1d",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/minneapolis_1/config.yaml": "39212dbc986bff73dfdd254867aa1505a2fc82ee7f9973297d014381e41698f8",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/minneapolis_1/floor_plan.npy": "eda571a3fe356bdd8564a9f157b6eb0d088daafd13f46b9dacf1081f3d2e9fb2",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/minneapolis_1/zone_map.npy": "14c730c5ebece1713b04eb231d289cf83d53b487a03c02ba5bc9176d43cec3b5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/phoenix_6/config.gin": "2754c329e79333abf6791c6819f18110f0f751b90056ca7d9576aa2dd7f96fe2",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/phoenix_6/config.yaml": "08a6645af918df9df0b4680a3fb8c178b6a48282121876b32e856be99e8f124f",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/phoenix_6/floor_plan.npy": "eda571a3fe356bdd8564a9f157b6eb0d088daafd13f46b9dacf1081f3d2e9fb2",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/phoenix_6/zone_map.npy": "14c730c5ebece1713b04eb231d289cf83d53b487a03c02ba5bc9176d43cec3b5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/singapore_3/config.gin": "55ce788b8a1f39a22630150dfbb72e80bbd289765ee874bcc17f09e263b25543",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/singapore_3/config.yaml": "c0f52062c3b59226860ff2038c5786f7c97d9ed930a901e703d6d9e0042cf462",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/singapore_3/floor_plan.npy": "eda571a3fe356bdd8564a9f157b6eb0d088daafd13f46b9dacf1081f3d2e9fb2",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_split_m1_20261220_fresh7/building_2027014312/singapore_3/zone_map.npy": "14c730c5ebece1713b04eb231d289cf83d53b487a03c02ba5bc9176d43cec3b5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014300.yaml": "4e5c23602af1e6fbcf4959686081fcaf2011eaeb5df22e9dd82ec21d5f635bbd",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014305.yaml": "bfefabc1970595683d3e0dad4c2d62729be7f676a3e94baf27873ba30646072c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014308.yaml": "b79aa5dca335e20248c01cd2bcdd7a72b9ed499fbcfcc7147c7bd67b7ec14ef0",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014310.yaml": "ec27bdd7ed3cd3087b29e486efaab05f388a8ed872d8165ce840fe2d965ac0db",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014311.yaml": "53ec44e89dd56c84a3c1fa85168056f8a577e5ecb8495b2cc8b6e8fb3e12ac57",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2027014312.yaml": "a5496c4554fe9e8e400315a588779bc302c1824e22b1aa1a843a8bbeb6d6796a",
+    "reports/scripts/run_fresh_release_audit.py": "a7ec76832cac3e60942a14af2a017f12d3651f4aa806f64c1b9918e90e32dbc6",
+    "reports/scripts/measurement_20261222.py": "1be8fc3a890ed3e584bcf3622401c4eee57781edd358b45626d50a7d25b4a8ee",
+    "reports/scripts/run_split_m1.py": "8202e1bbc77c848bf86f1cdd45a15816c850b846b81cc0b323779a27a67f3a56",
+    "experiments/round2/split_m1_20261220/cohort.json": "1f37d46bae3dcbb29c9a1a230f148c56262371b757f86b09ba5d6281fb3adadc",
+    "experiments/round2/split_m1_20261220/protocol.json": "80bb97a9831cd80116e1a38de40fc9ecfb90c4f9dbd950751f648c2b855e4305",
+    "reports/scripts/energy_campaign_worker.py": "de54439ab3bd7be83c65801e3738d520aef80154156c00a94259376ac24ba823",
+    "reports/scripts/run_round2_public_rescan.py": "dd95e5ccc8169339b9a0adbd076b0a681b546ffa2fa61fd2675e0dd4485c00c1",
+    "reports/scripts/round2_energy_policy.py": "e836466fad3bae072671264f05811bb10726b42540d81abf9e32f8b7651d9399",
+    "reports/scripts/run_split_release_ablation.py": "690cbc0b2dec0f2b2b294e87e5aecbfdf5d2a22a41479cf307e007966bce3f3b",
+    "experiments/round2/elreyleon_transfer_20261208/elreyleon/jobs/bench__building_2026120550__denver_7__nb.json": "7a7e5f77990c7674ff8383c7414e17068dd60edd1633feddc9112c2a3bc7879a",
+    "experiments/round2/release_audit_20261208/cases/transfer27__building_2026120550__denver_7/summary.json": "f59b1ba2c26d02d8389fa94071e8ba05e170785e7f4281b43a77c54d44a31674",
+    "experiments/round2/release_ablation_20261209/elrey_off/transfer27__building_2026120550__denver_7.json": "8ecd021d76d721f2322e71f69928f7d734263518b37f443ae63a15d575f6798a",
+    "experiments/round2/split_release_audit_20261220/case_28.json": "2f21942454eb00e8953c611cc3f76f9921e5935e0e63665e8363592cac9f7a5a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_headroom_transfer_20261205/building_2026120550/denver_7/config.gin": "81e18a00a2b3b05958e1871b9242d384204680586bd9506bdbee351a0d34faf4",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_headroom_transfer_20261205/building_2026120550/denver_7/config.yaml": "7713c4dc124b7881255860713fcc05759f073fb8125235556551b5468bd86725",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_headroom_transfer_20261205/building_2026120550/denver_7/floor_plan.npy": "f1faeea5e2256475b6da43b3a6b366b9f7dc9408c23c89c893ba9682e6c68390",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/holdout_headroom_transfer_20261205/building_2026120550/denver_7/zone_map.npy": "f62ea9f067709b3d92d31ac7d7cc619b6aae52e766d86674df3033884e9e0ee7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/buildings/building_2026120550.yaml": "ff67a4a31c15746533adca6f3eb247e01aff64a604b2ebe8ba5caec070ffc845",
+    "experiments/round2/split_m1_20261220/runs/building_2027014100__atlanta_4__optsplit.json": "7fbf29a825488bc44cc808534bfafe162ab7e40dee96df64b87a7f0b6043f21e",
+    "experiments/round2/split_m1_20261220/runs/building_2027014100__atlanta_4__split_m1.json": "48261517d32120d4288c4b90ce707f159bede81338ccbfd5ac4539e7004dcb1d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014100__atlanta_4__m1r2.json": "042751ad44d4cbee326e0c1173582c1a6e8a288b4ce10a7ce9a6661281b8b2a0",
+    "experiments/round2/split_m1_20261220/runs/building_2027014100__atlanta_4__hot_loop.json": "8c8de1affe387a90c5e4d3e8046cd04d8869e3c2a8fc9c4e0e6ce0e4d2b9e9ef",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014100__atlanta_4__optsplit_norelease.json": "9b5668ee0975eded22d5002e85cc8320515cf6a43eb068adae210f277b56d350",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__atlanta_5__optsplit.json": "4fc85c14d48aeea1e8a0732428a4a183533094e3b09e8a95d5305fbc75d01bab",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__atlanta_5__split_m1.json": "f37fa3e47ae183f85f67ef1cddb0407d53d8359f056d9f8ea7d61b23b8c78c4d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__atlanta_5__m1r2.json": "aab643af5fcc1371ade45666ad4c735884f83a1e98907a94e3bdb567f7be4601",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__atlanta_5__hot_loop.json": "15e7aa7a901a66ac3ffd57a5b2c82800eaa57b939c500ef3129144b3cde515f1",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014200__atlanta_5__optsplit_norelease.json": "9963b0846f2e74a4e8ce5b2d78001253b84b9b2feeb66db511e980b39f1b3436",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__minneapolis_1__optsplit.json": "9150d5d0116a7081226a1d853a53092d13ad66221c360f31990c5ad0242d10bf",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__minneapolis_1__split_m1.json": "783613ca89935cd658d29e4b6327f406235563c7f5fb6213c0067d2eb47f2106",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__minneapolis_1__m1r2.json": "8b59e7cb94844ccf7c8c384c3be403af3ac4941161589eb3d130f0810494554b",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__minneapolis_1__hot_loop.json": "11676caf51a503ceb56560c70c6fb9773dd8c1268a315e611d2cc5a602047251",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014300__minneapolis_1__optsplit_norelease.json": "08670c3488fcd6c2e1a62caf28ccd8810d60765bd4a28801cf74ca7d6ef1014a",
+    "experiments/round2/split_m1_20261220/runs/building_2027014100__fairbanks_2__optsplit.json": "4e1e8fc2ed5b91ee83b9c1276301664d5fc5d6af9c14eb7364295e3118f4e766",
+    "experiments/round2/split_m1_20261220/runs/building_2027014100__fairbanks_2__split_m1.json": "03060f873c65d52a6b1cb31708eb035218d32cea1d9b63290598dfc6b0279ef1",
+    "experiments/round2/split_m1_20261220/runs/building_2027014100__fairbanks_2__m1r2.json": "061b847122be60315d6c25328a48e9d2f8fe0b2d79b33259c57e9e46b527dd4c",
+    "experiments/round2/split_m1_20261220/runs/building_2027014100__fairbanks_2__hot_loop.json": "2d961c2582f61fe2f5aa473f549a02fb32aa473397307801f614897ed7288335",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014100__fairbanks_2__optsplit_norelease.json": "28ae7d074fbebefb522e3019ce58fbe57006210e8d59f41c544931eb28c7f173",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__denver_2__optsplit.json": "6b541f9f8413ec72fb58e96b5f5578f3a027f4abaabef7d48eae520c3e838359",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__denver_2__split_m1.json": "5ac4551273e8bbb2f1ba1cbe607e5a99712402040ad9ce153b3ff746a80e2af9",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__denver_2__m1r2.json": "84614c965fdf904facd8a94b047f56f1a955d8df4f9a861071ab3f742b03e9a0",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__denver_2__hot_loop.json": "b968120580bb77f0adddbc9dd1194a432674535af9f11f5764f2d526c76eb141",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014200__denver_2__optsplit_norelease.json": "b3b918d58cf20bc71b3fd06cce75b0b30a73c7c3e4c6f3ac5297e70c2947af09",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__phoenix_6__optsplit.json": "19dccbb51abd5c8eb467e8099d636c701577c9879467bc9395e03d423e2354d1",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__phoenix_6__split_m1.json": "0ae6a173c435a1ccbccb9388eef9b26710884b9d52595ae862759c7ee123b079",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__phoenix_6__m1r2.json": "98aa016b5f3bbe4227ee62feaf0a6d5f4c51268974a4fcc21743e8c86349311b",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__phoenix_6__hot_loop.json": "7314f9bd6555fcf03432853e7659920c7cebf8c9ab001bb16a10614e004847a4",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014300__phoenix_6__optsplit_norelease.json": "d3ceeb417caf5797caba79a109d8dd218e54daa78e4f5079400af294e1a10e67",
+    "experiments/round2/split_m1_20261220/runs/building_2027014101__atlanta_4__optsplit.json": "0d62178d72da2a47d912267bf4d2aa73a6b6f18afbd7a761dfd74594c96f2dc7",
+    "experiments/round2/split_m1_20261220/runs/building_2027014101__atlanta_4__split_m1.json": "45c6fed9f97fcf32c8e82fcc0509a6e3f903b63de085af8011497155960fb101",
+    "experiments/round2/split_m1_20261220/runs/building_2027014101__atlanta_4__m1r2.json": "a23d6e0eb216c0bc5dcf5351b66b7cd23ff9abe60f264eb5ea962d8b77a3dac2",
+    "experiments/round2/split_m1_20261220/runs/building_2027014101__atlanta_4__hot_loop.json": "a9838db695cf96142a8155dbcb735acf45401102d32b95917ca2983f483c29e1",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014101__atlanta_4__optsplit_norelease.json": "c474a8f81ff52b3fa23d01495afa23ac55e40d90b0150c64e0b86b21fe69cecd",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__minneapolis_7__optsplit.json": "b1422a87e6c7c35c09f0677b4ef69010bf041731d3f95ad32bd4469ced4d83fa",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__minneapolis_7__split_m1.json": "7861916163d0e372a682e4467c7c3f9ca3e9c3615e4b22f59d214b1728084a76",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__minneapolis_7__m1r2.json": "290efcd3b5be5505c8a50e196171d00f25856779aa18fecfcd03862e1b5c8b5e",
+    "experiments/round2/split_m1_20261220/runs/building_2027014200__minneapolis_7__hot_loop.json": "3e984f81c78dd582ef95276054165c8740fb556fcf0e91f7733985677c30c3d1",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014200__minneapolis_7__optsplit_norelease.json": "8a6fb52c88884904829ffd4f10ef6d1c33d3d87fb5acd9341428bcbdeb8adac8",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__singapore_3__optsplit.json": "1006cfa037e9dea903abb8026cc2aa4e4a3c469479b1991be9460c3771784435",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__singapore_3__split_m1.json": "1f881cce18730cdd385787c7e1f25398cb7baa43c74f10d64a99d2e056084828",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__singapore_3__m1r2.json": "4d04b136b6b70599e4b864ea05e64a8978a956ac17af40d32ee196c51a5cc1d6",
+    "experiments/round2/split_m1_20261220/runs/building_2027014300__singapore_3__hot_loop.json": "84c2b6417906ef952b69777f69958be244dd8cdeda4ff4cfc8cacce7781658b0",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014300__singapore_3__optsplit_norelease.json": "98e54dbf1f0fc30bc0e8fad93c2b4f7a0ae7056416a79703b9c47d3d56b7aa0d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014101__fairbanks_2__optsplit.json": "95581e2cf0fbe0e1aeea86bb785b580868eb60fedac01b267a1cf3f534f790d8",
+    "experiments/round2/split_m1_20261220/runs/building_2027014101__fairbanks_2__split_m1.json": "38f316a7387400808296e549ad4b5084292ef897e6362462c23946910fd0f601",
+    "experiments/round2/split_m1_20261220/runs/building_2027014101__fairbanks_2__m1r2.json": "b998e4a4f17f361b0c0c0e1e991a9b733d91503846b817f1d2d3c4d4d0785b9c",
+    "experiments/round2/split_m1_20261220/runs/building_2027014101__fairbanks_2__hot_loop.json": "4e37a9ffe4a621019517e0eccc85115e9da48643855525abdb13fd0574062f8b",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014101__fairbanks_2__optsplit_norelease.json": "997aad9e57cbc68cb5fad7059f34784104760599dbd55de2f5806dd1e0c630a9",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__atlanta_5__optsplit.json": "4c50b542e7b2fc797e5f591d4e6423665c9ce1bd66aa863bbbabf89418033a43",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__atlanta_5__split_m1.json": "7e5cd3dd7759019b339f9a0dc636db8e44e9759dc349561222a04d33e61dc61a",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__atlanta_5__m1r2.json": "d25f276c545fcdf2810762b3c6f892bafb1c2750f42fa6f6c524b8f17ba2233a",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__atlanta_5__hot_loop.json": "72d32ce34d1adc38fd69a3551b4029bb0d3c77fe3578b41a0a133531af724886",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014201__atlanta_5__optsplit_norelease.json": "44387062ca33b0e880d65117f426f03d38d3ba8c8add051a1a4d137a9a564449",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__minneapolis_1__optsplit.json": "707b1f2219de9f1bc1215b3c1a037e34e0c0a98ec156cbaaa5190a930630c3e5",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__minneapolis_1__split_m1.json": "0ad295a10e6697834ff6c9386f26d032873c68a541409a9226a68a9e0baf1b8f",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__minneapolis_1__m1r2.json": "d02de8c671b49e1d3bf2f382ca8e89804ec586a93e6fc8fec34a09d713f8da45",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__minneapolis_1__hot_loop.json": "ec073238271a9a23c93525e4db0a8165200f3f7169ba0644d3297fc84bbbcfd0",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014305__minneapolis_1__optsplit_norelease.json": "9a5b7e067f8874f6af1eadb429c47d491f3da436ff520ef443582f05498c8eb2",
+    "experiments/round2/split_m1_20261220/runs/building_2027014108__atlanta_4__optsplit.json": "68966a91bfdccb7c43f6b5f61d7ba1665270c7983a3a02761045637bfe7bbd47",
+    "experiments/round2/split_m1_20261220/runs/building_2027014108__atlanta_4__split_m1.json": "09b37e0485287cfa52140321311e937745d79826fa580cebd8de84f4ecba3593",
+    "experiments/round2/split_m1_20261220/runs/building_2027014108__atlanta_4__m1r2.json": "7362f939837d8544266fe5d0ab8e3b3a8fc46301dceddc89f06e44f8b3631764",
+    "experiments/round2/split_m1_20261220/runs/building_2027014108__atlanta_4__hot_loop.json": "6307540eb6c47f0c7681e44a9ebdfb278f094de6d00c0704ba827ffa6bcbab8a",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014108__atlanta_4__optsplit_norelease.json": "885f89e75bcbc6f48edae9de78ac4bcef35f7718bcad305d7f7429ae15f4cac6",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__denver_2__optsplit.json": "01209ce7fef8fb404bfe8ed0a2163978fba5a58ee5a61fd716375f68bc84f969",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__denver_2__split_m1.json": "c8e013200fa2e0ecb501391c3897c96b5b48cc4af0e870281f272158cae82a15",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__denver_2__m1r2.json": "7d2b5df5ab64155a2eddab09dc51a081c90055c9e236624640ee10b10ff403ba",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__denver_2__hot_loop.json": "96f63200a138f0d624d78f94ee2d80739ef89b1768f66b37779212980b57c859",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014201__denver_2__optsplit_norelease.json": "f87f834b67d95f628f1ebff6e2940d492129f5001854ef9bfacc31064930bbd3",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__phoenix_6__optsplit.json": "3bb2a22cd268e2d6d369c5d6cddaf722740c71f62833b3c6849bb8a25e64635e",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__phoenix_6__split_m1.json": "ca2eb7a4c21d7a8d809fa4a86653f2d35ce77c5d75135dcb755130ff4e7db388",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__phoenix_6__m1r2.json": "8d1a4cee689916217b406f67a13e5774ef48921899a6dca81e6a4808de959cc6",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__phoenix_6__hot_loop.json": "95682a16d73bcac5fb9e386ca4fc38bf51c2deba0c12b6131b0ad0c6fce908ab",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014305__phoenix_6__optsplit_norelease.json": "1f6ea99b68fe1dd2f7397d9649e006f688f88c3d4ea9afea1e3ec5e99d7a8bdc",
+    "experiments/round2/split_m1_20261220/runs/building_2027014108__fairbanks_2__optsplit.json": "e42bf88996c30395896c1ce003e1214cde62508e4b8349633bf5a1534357912e",
+    "experiments/round2/split_m1_20261220/runs/building_2027014108__fairbanks_2__split_m1.json": "eea31849e6fbb3f68d195f2ad219555952c8d9cab293a7c037d6ba9bb3349c70",
+    "experiments/round2/split_m1_20261220/runs/building_2027014108__fairbanks_2__m1r2.json": "a1e3985501c88034ed1880b3f206efec148813f5ac47b89dfc77babf4fc141dd",
+    "experiments/round2/split_m1_20261220/runs/building_2027014108__fairbanks_2__hot_loop.json": "68951e396c400b82bff6e7e05f71b9532e7a4d8a19849d359077001e4f850298",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014108__fairbanks_2__optsplit_norelease.json": "ca9d1658698ca8dd50c290a8ce1fb28021fb99c788d8ce5858dfee8fd163c290",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__minneapolis_7__optsplit.json": "ea172f1f897a6334bc991eb0918b60cee7de4a5c89176d9b8f25fa854fc67465",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__minneapolis_7__split_m1.json": "9c6609ba65fccfc34f661ee0e2cf5336e185493ebcf23c142b821e3c398cd8e1",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__minneapolis_7__m1r2.json": "14c423f2becd076930e632132ab60a46a23dcff5432180404151898f28ec96fc",
+    "experiments/round2/split_m1_20261220/runs/building_2027014201__minneapolis_7__hot_loop.json": "a8e9a4cedb3a489fdf90569468f0921c1d7f9399620306f17749619481d5f650",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014201__minneapolis_7__optsplit_norelease.json": "4853d7326f623ec995a123fb9229252e26915e5fa68ca1abda2e79e4b9e38fa1",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__singapore_3__optsplit.json": "5b014c1cb54fca3472e22ce0c5a8477a120ad95b44b8ff006ee420f706003cea",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__singapore_3__split_m1.json": "1ee82dbe5305e037f47238516f3126ff1fdff5e36ecec6233eccbb4deeb6b6e6",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__singapore_3__m1r2.json": "efc9272d45853dce5b1aa2c02a9963829bf22ca5a6d95edf48891a5f3521b9e3",
+    "experiments/round2/split_m1_20261220/runs/building_2027014305__singapore_3__hot_loop.json": "f330d838248041bde4de4d2e66d81330d562ca93b25eb9a8a3d0e4a47039898c",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014305__singapore_3__optsplit_norelease.json": "616614e43871e715a286de6d68d4b71a9a89312c36ffd578d1f53b62ecc6df8b",
+    "experiments/round2/split_m1_20261220/runs/building_2027014109__atlanta_4__optsplit.json": "21b88327cc2d907b84e7ae0d250d4eea98b046e2851c8088ef0cbf688ce5a50e",
+    "experiments/round2/split_m1_20261220/runs/building_2027014109__atlanta_4__split_m1.json": "2046f763feb782a1f317bda49a2b675c8d7fa6eedda73bdb1085c280367e8a64",
+    "experiments/round2/split_m1_20261220/runs/building_2027014109__atlanta_4__m1r2.json": "11b86830b2d9db29b8ab70ee9b99ef3dd60053c78e9ea20d903308e6c6c187fd",
+    "experiments/round2/split_m1_20261220/runs/building_2027014109__atlanta_4__hot_loop.json": "658de1bb0db56253b5b18f55560d26e72461100103a37c58407fcd387e2de982",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014109__atlanta_4__optsplit_norelease.json": "f86f2b91ee1c2c2dc9e20e33474d9ad7bd72593792e791d24bfd56e93a9911bb",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__atlanta_5__optsplit.json": "0c9fc3ce13cfa3759f74ceba98f92cd0a767542d507b918fac0f1bc97be30851",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__atlanta_5__split_m1.json": "e6a80907d8a2e9ae2b8ea027f9f14e5ac7935a5f258391605b976fc0e2276a03",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__atlanta_5__m1r2.json": "5e5b90d1c73864aeb916ca35f989548ee9528d91d4c210c65fb5da625d12776d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__atlanta_5__hot_loop.json": "49b1065a93c94baa793a5ebfbfe982298c60f7860d77ec8826a19b59513b2854",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014202__atlanta_5__optsplit_norelease.json": "530225e2db8e7d300509bd374d16368068160ec1bbb033c4075a13a210f94c06",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__minneapolis_1__optsplit.json": "0dd47b213b44d1c842406221adb118afdb0583fd9bea8f5db80c1f3c00f10982",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__minneapolis_1__split_m1.json": "e08a977898c91741de9ee7c48431ff501ba3a90747a15bd0db620b6d7469e67d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__minneapolis_1__m1r2.json": "dd86fa221f16da31472d666fec98ffb6a6bf5e885a27181bc77161ef509c06f9",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__minneapolis_1__hot_loop.json": "da75f32ebfd24ebe371970fa8e677dcd3eb02e606a7df2258ce5b70fa28f9429",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014308__minneapolis_1__optsplit_norelease.json": "685bfda653a7b5cc6bfba1188ee35b5f1fd210d60aff687da92e10f3b4bab879",
+    "experiments/round2/split_m1_20261220/runs/building_2027014109__fairbanks_2__optsplit.json": "6fc3fcfbdc642464b3ac78c1fe15de4f8f69ac85c0be058491227f7c29aba775",
+    "experiments/round2/split_m1_20261220/runs/building_2027014109__fairbanks_2__split_m1.json": "0561ded6f0756d0c3c7456d96838d76feef755cb5e9094558aa8637000f691bb",
+    "experiments/round2/split_m1_20261220/runs/building_2027014109__fairbanks_2__m1r2.json": "289408673d2ded12adc725ccfb56e2d4361786fa807c1d856d81f703c97b0876",
+    "experiments/round2/split_m1_20261220/runs/building_2027014109__fairbanks_2__hot_loop.json": "6c78749ff57f30c83378ee5100d50ff70dd10a1d14f2b39fa8ca8ac0715f7c16",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014109__fairbanks_2__optsplit_norelease.json": "bdd546d382e46bcc28a26825a918f72b7e7a8e35ac3dba9b7252c13982bbb3e1",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__denver_2__optsplit.json": "371c53f64fac43df0054bf75e849648c369e51791f2e8974d9a491a08ec927fd",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__denver_2__split_m1.json": "0fe5b529e2dc3dbb6e800e0185ab900660da8059d06675b5be02d338c8087937",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__denver_2__m1r2.json": "02c0059fa15ea6fc04940184a3326ecf193bdb4cc768575e27019fbe9ded1f0d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__denver_2__hot_loop.json": "fbacd8c36a4ade94f7dfb3fd02565d624fbcbbc4db460518fb0175e5fa4be432",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014202__denver_2__optsplit_norelease.json": "a78593b19b2855d7b1fdf8bb8f2d2f637cf696401ffa7273d739c8a64b92c56f",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__phoenix_6__optsplit.json": "602f1fa86a21f2aecf9792616af09cb46e5c5f73be0942603b638b25aaa26520",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__phoenix_6__split_m1.json": "e712bfff3bcfaccd6783890755bdb356884c02d727e9f2e814d81b1879a9db89",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__phoenix_6__m1r2.json": "dddd6e33a2ef2c54e84068e9555580aaf572b626dcdc6d0a7a5ea70becf8c4a2",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__phoenix_6__hot_loop.json": "57d22881fd9353af9968c4abdf8c1d063aaf9cd724e3d2449f03fb3be6b203c9",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014308__phoenix_6__optsplit_norelease.json": "21e963f64c64da7927b3de66ed6c011b7eb09eab149d60e6d64c2053208d8666",
+    "experiments/round2/split_m1_20261220/runs/building_2027014113__atlanta_4__optsplit.json": "0cae49cd0637bb3ef21a2a7e7695004e7c12672dea275240389741508257cbd4",
+    "experiments/round2/split_m1_20261220/runs/building_2027014113__atlanta_4__split_m1.json": "707183688a34823ca378cc02381ff368288598e720eee146ce04df53c6b23946",
+    "experiments/round2/split_m1_20261220/runs/building_2027014113__atlanta_4__m1r2.json": "29eb40f823080ca5228f0b969236fa48973e876583a06afce3e824e81f89f933",
+    "experiments/round2/split_m1_20261220/runs/building_2027014113__atlanta_4__hot_loop.json": "e97af0ccca9c9283def9557f7a10ad1557d076d42f0e71c624027605774234ba",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014113__atlanta_4__optsplit_norelease.json": "4506e5f1ac860bcf5aeb0de759d76b71b8850eec881a23e3c1331f5b24033ed2",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__minneapolis_7__optsplit.json": "4954a660e56c17483016f182506e6b0e8710e9190f23c282d477f54a3acd5b46",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__minneapolis_7__split_m1.json": "0324f3e2f131bb3f8074ecd7410ac91577dbed97b1115519c0e531f3a9cfe89e",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__minneapolis_7__m1r2.json": "401b18ec5616b3e85c30b27702f17064b992e57dfe12d148c38bc1498b591c97",
+    "experiments/round2/split_m1_20261220/runs/building_2027014202__minneapolis_7__hot_loop.json": "431d8de2ea0bf43fe8d97d083050936938a7c6ff142662116d861763ab66e804",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014202__minneapolis_7__optsplit_norelease.json": "f95426ec03ea95fb148feb279adead1a966148c9980c9415c59fc6a91e86c906",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__singapore_3__optsplit.json": "356f0d00c8e75385399ee6f2de2f4ac0fa3429e61eb5f1b81d1422d93bc39b12",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__singapore_3__split_m1.json": "a010026a93d44cdad26851accfcf27204ab1058aea030fcc07b2948d4fd37104",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__singapore_3__m1r2.json": "53967610411b9457b39b28aed5393df17c4e3109b38fd9ff959eed1df5758aa0",
+    "experiments/round2/split_m1_20261220/runs/building_2027014308__singapore_3__hot_loop.json": "c6ef6a09e210dfd2b90b159609b7cddd4c3c2ad0c67b6238b14476771e8513f3",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014308__singapore_3__optsplit_norelease.json": "2a05c4f962d61d15a7f61d272677181942ac373bc28bd13f8e5f5605ccc7d435",
+    "experiments/round2/split_m1_20261220/runs/building_2027014113__fairbanks_2__optsplit.json": "7384e73bf4537ce9380d227cfb1cf1768b88146d450052dc4f08684b3a8ef04b",
+    "experiments/round2/split_m1_20261220/runs/building_2027014113__fairbanks_2__split_m1.json": "698ce435dc7ab66c3749829b65dfb54383809dd33356a0158c8259c6af853031",
+    "experiments/round2/split_m1_20261220/runs/building_2027014113__fairbanks_2__m1r2.json": "360620b28adbdee759209054909f562a6aa9acd378b423094512c767e213b32b",
+    "experiments/round2/split_m1_20261220/runs/building_2027014113__fairbanks_2__hot_loop.json": "af0122e24ca43389a49db791120edc385ae4edb8c2f838dec8f7a071c2536907",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014113__fairbanks_2__optsplit_norelease.json": "c8f08d3593979d292a09ff7e3f723f80ca01bd83a7bbc8d88615a7b5fe1fc8b9",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__atlanta_5__optsplit.json": "815dfb44d69abbe8680a3b9d5c9db0b8e929ce7e4472c42d0ddebe867322cc64",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__atlanta_5__split_m1.json": "9507c13b5331014ba43b661fab4c5db081b9f61bd73c9c8d14a22e08faeb307b",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__atlanta_5__m1r2.json": "128556870d10864fe3346de6b5201f49f6dc88b5c9f817a81b071fe6859ec14f",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__atlanta_5__hot_loop.json": "6a46f2e2ce2209cb1e4bfaee2cb551709656f1ef23d5d55e4e1b41459961a52a",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014203__atlanta_5__optsplit_norelease.json": "19fce2e6f5b472c1813358180bd17741ddb80ce37a3bd6f23e640109bc5aa1cd",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__minneapolis_1__optsplit.json": "b3b2e5b2d93ba78e54eab1d3ff5622f730762e4b7815063cef6489d7a119d25e",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__minneapolis_1__split_m1.json": "1a8587b83a64ffa930d62ad8c5679196eaecba0116ef6bb925487ea96b7bc394",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__minneapolis_1__m1r2.json": "0cbe23f8aa8b6c17a0d8433f4802cc1c35e0adbf69c852ca2e575bfdfcaf22df",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__minneapolis_1__hot_loop.json": "103a712144812426b26a86202108d789808218c5269e48f97c9d69730398dc11",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014310__minneapolis_1__optsplit_norelease.json": "b573b61f8aa10c96f7437d16c63ba0123cb6765dc4f4e727a1008ba0b25ae029",
+    "experiments/round2/split_m1_20261220/runs/building_2027014117__atlanta_4__optsplit.json": "920d36d3d2b9834644dab6c2019d376a99bd4c5e812982c370ca9b96b491296c",
+    "experiments/round2/split_m1_20261220/runs/building_2027014117__atlanta_4__split_m1.json": "a654b5f4eb4add54c2dff8e942e3e581d5ac79c03546ae5ac1ea2036973c54ab",
+    "experiments/round2/split_m1_20261220/runs/building_2027014117__atlanta_4__m1r2.json": "0982124400a997ab399d8e236e027621cfad7b48a5b85143fc789c42ef22bf18",
+    "experiments/round2/split_m1_20261220/runs/building_2027014117__atlanta_4__hot_loop.json": "87b22ae3e734a5b8d5a7184e3c50468e9e0693401f0801c9a6e905c82a36528e",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014117__atlanta_4__optsplit_norelease.json": "79c547f14bd1621fd9ca69c22815c1d9342842b5fdd9cf58cc8a5e8ca1a1cef6",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__denver_2__optsplit.json": "9fb554a5067a5004805d1763fda471dc5a0eeb56484ac2d701faefd9afd8975a",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__denver_2__split_m1.json": "bffd4986c35c28a7382dfc79f3432bff4e396c9d0f28a209cbb2ca8c916a2718",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__denver_2__m1r2.json": "47d0e870db50fef625d8dd15f6e565db6382b1ee4a502297521047e1e23aec6d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__denver_2__hot_loop.json": "9b96a639dd25ff7f1f5ee8f327008417a5ba09bb66e5f8c760244042a5a88938",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014203__denver_2__optsplit_norelease.json": "0995a762c3152aed5eb816c503db2c1b960877108ec17103c73556750fcfd979",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__phoenix_6__optsplit.json": "1fe56f4187016a263503f68ad02ea0057c7215540511d85e7d884bdc9191ef9a",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__phoenix_6__split_m1.json": "f195dc666b6e6010ae556d6a458923c371ad55fa74017748234550dd3c14f1e6",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__phoenix_6__m1r2.json": "6fcda3832077dec6b7dbddd7ce84963a0fa763f6b5e3a2f5682cf3cccc7a53ae",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__phoenix_6__hot_loop.json": "b23b67084754a3f8b36c5aa37e536979d752eed1b6be1adda0cc29d2d9f4cfeb",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014310__phoenix_6__optsplit_norelease.json": "5d46ec4dc53e31e38dbfe2f2c6c47922d3ae2420d301c7997992bdc95e26746e",
+    "experiments/round2/split_m1_20261220/runs/building_2027014117__fairbanks_2__optsplit.json": "ef4e54f0e7046340a2141139510409d740f9d6d16c0bb454a82ee182dcccc67d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014117__fairbanks_2__split_m1.json": "bbd89038ff517e0fb560ad5d0171d6e95064c08b7ad66047d33dc779c9d98661",
+    "experiments/round2/split_m1_20261220/runs/building_2027014117__fairbanks_2__m1r2.json": "c4c41ddcc1b3ad61889734d04d41177420b1167843f8058938f8f6cdb91a93a4",
+    "experiments/round2/split_m1_20261220/runs/building_2027014117__fairbanks_2__hot_loop.json": "cbbf4a2951a88067aeb95d075fedd9bb966bb3804001259b9edea7dc787c1bb2",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014117__fairbanks_2__optsplit_norelease.json": "997fbf86eeda0d9b026a0b0cc5884c3ddcaf0139d5deb5994926629cabfacdbb",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__minneapolis_7__optsplit.json": "01a975f9e5018c68fbda6d91645b26a9d0a997b4c16ad4894b5a1d9fe42a8a07",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__minneapolis_7__split_m1.json": "e6e54efefd634abb36e6ffb5a8e7fa9dbb0afb39793ffbe8828c555d67f70f12",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__minneapolis_7__m1r2.json": "f6390171362a4312b0210feff042126839c84a7844d4d85a3f6439a35797cc78",
+    "experiments/round2/split_m1_20261220/runs/building_2027014203__minneapolis_7__hot_loop.json": "cfac0c51394533f2ce5cd6a6a65ccb78ac7b4d061b01369b1fbaf1f77c487571",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014203__minneapolis_7__optsplit_norelease.json": "238d570a61ca66d733b8dee1302413a0104345f2f0b9bbd5d9f462b23a70cfa2",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__singapore_3__optsplit.json": "892f0f7b9d12d36301963c91871859bce9fad8560efe1b56a29d8c668ea4fa55",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__singapore_3__split_m1.json": "1033f5ff876d379824a3b5f2cc3df1d278a8a4499651533241b7b288978defcf",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__singapore_3__m1r2.json": "29574590fc9d75bbecac03fac1dc9b142a90a16305bbd23ae0229bb668cfd7cc",
+    "experiments/round2/split_m1_20261220/runs/building_2027014310__singapore_3__hot_loop.json": "badcc67d5b2932dbeed77fdd2c59e67d9034444c45f707352ae884773d0513df",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014310__singapore_3__optsplit_norelease.json": "6e0102d5a4174696bc305bfdf9b56c647fd7905dc12393fa215ef49ec078ad08",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__atlanta_5__optsplit.json": "d8ca0850b2dd2d1c8530e99027d7905872b294412a6bac2f9c47a89c1d7a04f0",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__atlanta_5__split_m1.json": "179456ebfe9bb03ed036c213b1ccb3ef3017382c320c69d68c1d989d1512a7a2",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__atlanta_5__m1r2.json": "7e6ffe9eb6646b65030ca4ca18074259b514c4cc090644f4735fe7f0c6e75353",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__atlanta_5__hot_loop.json": "a61301c3ccc319044889f80495ecdc72a4d70ce10de69cd5df06259c14146cf6",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014208__atlanta_5__optsplit_norelease.json": "1ba627c7e77aaaa225eaf203e231dca1927da89b502d3ffeb9ab66a8cf123b73",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__minneapolis_1__optsplit.json": "231fa0f42a97062136b4f19235283ca71e706d3a98f8c80360ba26521e75fa63",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__minneapolis_1__split_m1.json": "661124585a3e0f2a5c0d43e9f82b92177252f22ea0d6c86ee2e250aa061e898d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__minneapolis_1__m1r2.json": "3a1978ed12387a5e1f24d1d508d755a18af716575e56d9d46c0a81dad66523f5",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__minneapolis_1__hot_loop.json": "16895c53f4b755be256e8ca171efee8345c96c68ac3f2ec7b7f4b359bc47611f",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014311__minneapolis_1__optsplit_norelease.json": "3a831d63e872e633b1199242c05e316fc79453bca3fcf47b8c4de3a0ec552adc",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__denver_2__optsplit.json": "da94e89a3b7a201b0ab15bc84d70a7bc5c108381b19dcc03e1682e42d61b34b5",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__denver_2__split_m1.json": "b384c0a5d252f3782a12128c3b5da29966cc4af1b33d3b461cfb11d1e2443f6c",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__denver_2__m1r2.json": "9eb7bdca5d0dbce433b82e89649d3dc26ad8bbc7d69e8ea0290f5a5287c36421",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__denver_2__hot_loop.json": "4a17ef9efdb4c35342f745e90cb8a87be6e75004ca0cbaf46752f10dd251c496",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014208__denver_2__optsplit_norelease.json": "494bef08df9154cbb1ed7cd05c0ab5683b86bfeffc9cc8be4f4b13de1c3b6316",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__phoenix_6__optsplit.json": "c83370b75b3b979f385ec00f9096f38327a12fe90fa5968e0c75fe0b0597167b",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__phoenix_6__split_m1.json": "7b1fb18d407a9c4cde6e1c5863a48813278e5773b651100574a1d0cac4b2e3a5",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__phoenix_6__m1r2.json": "59d4dd4fa7eabce2d61ff834ea4ced9c5c2e7f183e6d67261e2597ded1faebe3",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__phoenix_6__hot_loop.json": "449df00028218804b0ccdc49560c6fa4c58f33a1df0720b56c79bb4b703a43f1",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014311__phoenix_6__optsplit_norelease.json": "431e68f6fbabb43b57ccb021f22023580c6261606d2d5f787a9dfbf27cf84b5a",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__minneapolis_7__optsplit.json": "09607cae1c69b5f7c574156945c0d67a749354235f8d684fc12d4c427a6c206d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__minneapolis_7__split_m1.json": "b79b2a49b0788a9b8c2c95c211c143cbe93d79de769cab972eb1d0e268dcd6aa",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__minneapolis_7__m1r2.json": "bb11af23ca1e018613e9104cef69025b352b78ba4282e48ce214f6f423abbfaa",
+    "experiments/round2/split_m1_20261220/runs/building_2027014208__minneapolis_7__hot_loop.json": "6031b5daff2dd013042ead13f133567f2cdda2a7dea45cb542dc775c490f14f5",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014208__minneapolis_7__optsplit_norelease.json": "4a4d81be56dcb9e09b68007402731b67775976093d48cb2b2dffa8ab1471a8f9",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__singapore_3__optsplit.json": "9731ab317eb6940cabbf6ebe31d28c9140288d41823caa2ac4d41aeffe3cbd44",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__singapore_3__split_m1.json": "1f05d368536d5bf3842975df3d6458f176d2e91d26e7650f463453fe71c5bf36",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__singapore_3__m1r2.json": "c040116b405b1d38ffb9eb91991a71a7012b71dddfbe1350e812dc2eadde2dcd",
+    "experiments/round2/split_m1_20261220/runs/building_2027014311__singapore_3__hot_loop.json": "e2b2bff2ec239ffb5aebfeef83e00d4bd9c426c0f63fcf2f1cfbd201d4aa7948",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014311__singapore_3__optsplit_norelease.json": "9a3cc2ca60f811f346f4d0e1ced4c2def2580628017a963525096fb9e667fbeb",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__atlanta_5__optsplit.json": "54e00bb10beb9a8c4aaabab6cf106d52a6f1b03b6a5d266074f3b25a820218ad",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__atlanta_5__split_m1.json": "50a0f0e9dbc70fd07f1ad344f1880ec04928047d277b24d1d85a0005236ca931",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__atlanta_5__m1r2.json": "d460385f7508d3605ebdd71cf149db6732cde3d41fbd396ffd12324d7f7e657f",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__atlanta_5__hot_loop.json": "8dd0f9da117af394027a1b3531b88d11f2122b3bb2ca8fd9338970e527c724db",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014211__atlanta_5__optsplit_norelease.json": "f1391fa091550db5826f9cddb99403fd05f344f34ad3ea92f1bb95341c33fcaa",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__minneapolis_1__optsplit.json": "a70925da9372a77e0d9cb04050ae611f1501f1e3b76340ab739cdf3fcb729fe1",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__minneapolis_1__split_m1.json": "42960a21a2160770d593f67de8dcfe68fa713db10c84dd3db662040042715283",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__minneapolis_1__m1r2.json": "47e65caaa64cbcf46d5b6c2d2113746a4b277495e9048df988c2b709f6f567fa",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__minneapolis_1__hot_loop.json": "61cf68adfbcf483b4f6014184a3f38c989b410089e4501ebf14c7a12f1442f0a",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014312__minneapolis_1__optsplit_norelease.json": "e1743a069f14b2c1b1468c46a6a4b31ec29315061173487319329d16fe029dab",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__denver_2__optsplit.json": "dd35d4456c9a844ef43e4c00a958de6bdf82f3c763d55c1fa4532e437ac471b2",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__denver_2__split_m1.json": "49b25aba05e407e9a065c91ec3b138db456a0960fa108a879f53c4afb85e3365",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__denver_2__m1r2.json": "cc379838ac62eb81641d3f85f2a75fc49ef3a5977b677849d542e604c2fc0afa",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__denver_2__hot_loop.json": "a8702d22c4ba545dce08d30045640e27f0456a22a1969fb08e46437a10b1730f",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014211__denver_2__optsplit_norelease.json": "f25b23c3138562e2e9bf53000f0f1e471ac5689f1f250390765100feba4cc44d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__phoenix_6__optsplit.json": "a78b1eb13cdb293366048b9faed58c9f77431864708add235bc2c5f5f7097da9",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__phoenix_6__split_m1.json": "445a751b1fa7ce9fb8d77e5e00ab343232afd1e22ffcb174fcdda021ca7417b4",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__phoenix_6__m1r2.json": "c513bfdd42bd5c40ccf36e58fe0529cacf183e14513cacfd4894c246cab57462",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__phoenix_6__hot_loop.json": "8af6dd791cf730ef5c80a3c02c896203b20937498f7843389b76587a52c384df",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014312__phoenix_6__optsplit_norelease.json": "3ec92bd7ebe6f146b2a0bd617bf7cd2387cd6e89930fe1756cb70d2f462498e6",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__minneapolis_7__optsplit.json": "0683e21d41db40f636ce18dadc45ea4b208361c3be597fc22fe737b77f9bb2b7",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__minneapolis_7__split_m1.json": "15612ea4b2494dcb95548f900fbeacb12d0ea65cbf91c9a4e84068bdc45d916c",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__minneapolis_7__m1r2.json": "440ef0a49d4692f8bc0bf4f12feeb93a10fa2d8850e6bc0d7e469610d2182e42",
+    "experiments/round2/split_m1_20261220/runs/building_2027014211__minneapolis_7__hot_loop.json": "d2509daf5a05842d6f229e29111b54a9221b6649d22e0793c43a71e97905e1eb",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014211__minneapolis_7__optsplit_norelease.json": "2eb3dae4239ad4e7fbff474522b01bb4c4a37ba004e0a7e662ea4daf1c30a5a1",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__singapore_3__optsplit.json": "c9918c60c4efd127e78cd85f001b4dc6b8eae4208c58eb1c245980f5f59db902",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__singapore_3__split_m1.json": "b79429f9549e7808f41ad531bf29bb510bfd48796f950d56f49a2313f2b78b23",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__singapore_3__m1r2.json": "0c4b252f50a4a4f40c9e8649f25e77ccab20aa26e3143a83874de61db14d4f1d",
+    "experiments/round2/split_m1_20261220/runs/building_2027014312__singapore_3__hot_loop.json": "a02f1642d335f4db86e5895e20d2e4842da9362d3eb5f7d54c234e566f896b2c",
+    "experiments/round2/split_release_ablation_20261222/runs/paired__building_2027014312__singapore_3__optsplit_norelease.json": "d2edf6095a6cbc10a999f3b6d46fe9b2a848b7643419bd1c51f4735a0aa9cfa7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/check_return_air.py": "4cc6d461c64a6d93a0c73b21ed232e35e9c3b6fa0ae3f595fc0b9c61a697fd7e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/evaluate.py": "a2f396b4531fee7e842a403344401f698e2e3cc6ec775d6c6d2194efd71a1c85",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/run_environment.py": "ca6b5542d98e4384e47b717af153014086405f2dd0f7e3a6738ab80bded6a940",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/run_floor_generator.py": "93bc1af16fb60e0dad2a7b2efc0502065ce6cca9bddab8852c2c3e638732f73f",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/run_floor_generator_test.py": "a2fae455b403d2de5aba99061bfc64347afd51482377e53a5bf66c6d0556fa36",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/run_scenario_generator.py": "a9c6ab512bbd7cbf977b51d220e2bb03cd00072d3f749da2c536ad7277aa12f1",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/baselines/all_off.py": "4d259207ec111c8d45190aec652ad4fe2bccfbadc28b68b8fab596a053a8bef1",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/baselines/bang_bang.py": "fbad5b016a87544c57dea56a8ab321b33d52abd5e14f36c45e4eec042a1571e1",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/baselines/fixed_setpoint.py": "ba728b21a0724b7abed5cd6236cdb8d1f214d6dc70ef9ee28767639fcb0028df",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/baselines/pid.py": "0b938394e2afef0186775afb5dd8215369732fbe4af1f9829b8bc05a6166eeff",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/baselines/pid_plus.py": "327ae4b72867c77899aaabbec0308934cb7b174a9033f44fe3466dfec9642ed9",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/baselines/transfer_policy.py": "1e602f754a6d852a3232c568f5751a033199b2969d1278007bf0ea5992410613",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/environment/environment.py": "ebda2845328bf8e94f62f516d32a83b00edb20a8d3d60e926471be01a6e82f25",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/environment/environment_test_utils.py": "89a62cd6f364a02ed7542504e42595bf4256a40f0e014daad90116b55cde48ef",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/environment/hybrid_action_environment.py": "6b3bd1ea424efa76b732e97c71a58f11897f867e21bdb8914438c9aed7288796",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/models/base_building.py": "c0eb190ea91ca88011c3b49bd1b84c3d524c9b65482bb382b5967c90888eb14c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/models/base_energy_cost.py": "9163245c43ccf9199508c02afb6fee265b6229d445571cc5fcdd08df22a60b1e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/models/base_normalizer.py": "6c8dc12d16f96f34ed922e04b174dbdf50ecbd64ff82856bb8a13983f149c743",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/models/base_occupancy.py": "530437979dc941e347fb1a56d8fac78eceb867f80f37b8813f099baa0cbceee7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/models/base_reward_function.py": "187a85ec9dedc77e56708482e9597589e441fff38d96bce94dbae306bdf1b2b6",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/models/base_world_model.py": "9244629bebe2f829be7f83fb670c57ebaab404e5a042b0ced625b02dd09180bb",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/proto/smart_control_building_pb2.py": "732fd6ef8d781855b7bca828dae09de989f1dad21328e5cc2cef7eebf28ce3ab",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/proto/smart_control_normalization_pb2.py": "cbf4b30f7f67278c6537d81d65505cb9ef3e36a138ae01e74d6e1804d2fcf4ef",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/proto/smart_control_reward_pb2.py": "331b17e723a3d4d1321162c33bd8ffc121c6ff476f0dffe09106447a53e7cfa0",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/reward/base_setpoint_energy_carbon_reward.py": "3e456a1c36de4525a1e19e4ef3dc3713c1f965a1fe33048d73c06379b47d81ff",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/reward/electricity_energy_cost.py": "63786d1701d059fed5751488fe7e251d91eeadc90a1042530e24dff5da80c23e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/reward/energy_scale.py": "ae60a83b4f778bff66f4dc76e7ab253ecec55cff0552283c441f3c384b67ea2e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/reward/natural_gas_energy_cost.py": "1d1efef0a9b9c5262a061f73bbb394023c8cb6572b8ec158d3f2246417e43f64",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/reward/setpoint_energy_carbon_regret.py": "2233bc8a645cd7d8c7e124d2654cff2642fce5741551a164fab1d3f06057072b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/reward/setpoint_energy_carbon_regret_test.py": "e93b5e2185538174a05ea000dc4caa525d6f97b1871740e600df4445b0b49d32",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/reward/setpoint_energy_carbon_reward.py": "192233518f4412ccbcba5296197b6f33e35f9fbb1342336608779a1e0569631a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/air_handler.py": "46b7e1dfa7272506f6940313c7d5c5efc3d2ee3f5473a92b06bb267c1ed03525",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/air_source_heat_pump.py": "39b3739e631feeb7fe9eea6f287a5f971c55630a062176b8c27550fdf5d9a2b7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/base_convection_simulator.py": "df1d6e2bfff9b003d496825b82fa81b756c358bd4b26468b187455e4c719b0da",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/boiler.py": "99597817e1df2a39e5118a85c6c1efec91074693d3b4c636c948aed47c12d5d2",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/boiler_energy_balance_test.py": "7ba6eaacb3a765ec74e90817d04ff8544c27d1ad8948324db08dd31ce7dad81f",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/building.py": "086e5f71cab2b5540a8a9dc9e7a107b0d51acd540a9ab1a366793227bffa723f",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/building_utils.py": "ec105bd20b0241a94d4758dc8a737ce1f1bb59bb345f7613c6ca775b46b42438",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/closed_loop_stability_test.py": "15d4a6f8c0b911659e7fa653f66ba3f193d059e3fe23db678c3fb98095cbf75b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/constants.py": "ba7087a50ea6990eb25b9d8f536926ffe932f9a05c5237545e63ea9ff2bf6d0a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/finite_difference_solver.py": "af34df297474002d1ffa0503220d6e6a80b5e4c375c39cd6af1c10a4a5d59dbc",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/finite_difference_solver_test.py": "a8751f34eec3306c937475c4c31a2bac8e1e9c2a10da1ae03e2c2a3d40e11021",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/hot_water_heat_source.py": "eae2f393a16b12b57229fcce5351cb7973a2aeaaa706bb5e8fbd7cf99467a067",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/hot_water_system.py": "ea23fe4e1ee57a8a7a2ac0fdbdec884f1e9d6daaf68f6d94fe88b3c3c67e4426",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/hvac.py": "538b3863965759db5207022d5d4072eb75295db0095cd28914acd68bc323d134",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/hvac_floorplan_based.py": "3a6ed4e95c1e635e850eea78d25fba76bda6c5ef5f578c321bfc7a10fc610755",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/pump.py": "1bbd12dbcc352ce993e31f656700980e5f99bb16e941608fd549b59580145030",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/randomized_arrival_departure_occupancy.py": "a93f561e283ce562752a27075810a1bf12ee242e1e7d0c11b99c885bea461312",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/rejection_simulator_building.py": "e83a81881222de7f3ec4c122ad0a632d71fe3e21a142ceb0e793ed06a677da10",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/return_air_mixing_test.py": "96fdc6d1ee5901ff06016f8b94c0028241450e37e6ce7f4fa3b35994b8dcf7e1",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/setpoint_schedule.py": "2935624b3aec941073972e3a71b9c7f036e6bbf81e27ed3421b2ecc0a83916ad",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/simulator.py": "1987729b046ecc519bf276d869d0b405b606b0e386755079b3a31fe5e4b37fc2",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/simulator_building.py": "3dc142b05116323d245a23b3529a59aa49ab12c6b31c5242eb33139e896843ae",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/simulator_building_test_lib.py": "9d584c586a46abf44ddbc5a966d9adc069e7019bca8022dede8f2d92f31587ee",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/simulator_flexible_floor_plan.py": "7e4616b6dac496bc2c04cfee8f2e5e19ae47553e7c6a50043aba24ad419b656c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/smart_device.py": "44eb84b27a2d5285d448d7f30584a7f6219a1754d3b50bb93507010d36c906c3",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/step_function_occupancy.py": "3165484b7e9e43d1895015db4fcb77a0f19bf4230485980c0ce360c894ad9fcb",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/stochastic_convection_simulator.py": "69753916cc62de3d0e5a360d42928443fd4d32297ecb266fd655649beac6eb45",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/stochastic_occupancy.py": "14601df3f2196a0eaaa6f5d549658e255cdc1a577c8cc93f553e536e8e343d5a",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/thermal_diffuser_utils.py": "ef872450cfa5766c8ef5e0f09c7a00cb427071cd21855a0fbf363d9218c9a314",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/thermostat.py": "a7e296ca739f65a1bd389cee6b191e3bee1c5529615b8926ce09de286fd8b7a0",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/vav.py": "e3dc3bb576fcd483bc58e954ea21cdfb008292092f204a1ee165a0e7922f9310",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/weather_controller.py": "77ff53c3272257119690ca009e3b08dcda399b101cb66f38c1755a4c6380ae19",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/simulator/zone_floor_area_test.py": "3e8b8be7399688a3ae3c5519d258f8d7508116a99d2e504171ef254808313261",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/agent_utils.py": "227398ce58a1dab95bc3502e90ff8354e0c6c76e40225c2b202190fe2db9b68c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/bidict.py": "7b2274f7f6b8d245531e63779c2282b61e5ed4173d6d4e51c273cbce13c90a8d",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/bounded_action_normalizer.py": "d0279b7d5957c32d1c53f84a23d17dec93aebcc8eaeceaf816494cbec6848097",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/building_image_generator.py": "9bd178b93b3ac37fef86cfb7f4cacec196c0ab4f4aa4c67a93d5800fa84838a5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/building_renderer.py": "bfa62f65127d25833448f8314958cb584e7932c40d4083d6dd808ffc1b26b34b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/config_generator.py": "c33f773c393f5a4bd909dc9ddc73e871fd1dda52a3d7fa8f4675457479f5f353",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/constants.py": "ef00633d9483408243604e6c609e00b0b647f0f2798e77399ef5335a9e0cbdd5",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/controller_reader.py": "e9e42e43afb5c1a9229b2999c10574196edffa5de6af64134e9a5b45649a9fa1",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/controller_writer.py": "5ecfd968c88c030d11ece180794f9145270693f9e4eedbc39605b71f2b82838b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/conversion_utils.py": "73eadf1ec76426f95d7866c08f11a309186c172b28c6127e510d5362e18d5838",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/energy_utils.py": "9d1238becfa7e9d12c9c57acf52909ac05d94da5ee82995a17f3da728abc65e9",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/environment_utils.py": "89929b55b282475a3015c148c7b56d16c5cbfd6b2c34eeadfdc07c5d0e111609",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/floor_generator.py": "dfe1892835322da328f4e14a97a005dbfa30feef5ae8c4a02e07597b4da753bf",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/histogram_reducer.py": "9141738d48b4c9d26a53492dde502f0773a4613f3303f20cafaa792bcc7fdd7f",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/materials.py": "34f83d8cb5e46a8e19ed95289215393819980a34a9cded869375dd11be8a712f",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/observation_normalizer.py": "37a15fc641a63ec5ff5b914c68cc3e7ba0bfea6254e658252606627e1bf06fac",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/occupancy_features_utils.py": "6e09eccdaa8a788f4f82aa0fa971122daa61b3bdb590a333eb2e244bfa245766",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/plot_utils.py": "59eb8d360304f48455cf4d389823b3212fba6761b47bfe7e173cc65caf83df9b",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/reader_lib.py": "ed1e12105b5b7a623911d26aec2dfc9c926eea8aec31c965c47aa35e1a0ee9f4",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/real_building_temperature_array_generator.py": "e90f7f52c04a73fec5d1079fa6b2909e2e53b0cc81c5a86abb5698ae041197c7",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/reducer.py": "a821a7a9e4ffba9213e51be3bad1cca38dcc09e38b3017e9001a5650039c9eb2",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/regression_building_utils.py": "1f99b8ade1e96f7579c2a54f768a20c22842dcbde63942fb32b866f553d7d97d",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/rl_types.py": "e112aacc5eec2da5ccf4fec91d506590e314c87a918961103df1f0c52f1cd78c",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/run_command_predictor.py": "0b450b2b658661e4b9d0e4c6fe70294adfbfde6d6a6d64f0037a78ac19e1f327",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/scenario_generator.py": "db19359c50879156ff48761c0925460f01a1c42e1cc329d4ef401563dc96c128",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/scenario_generator_test.py": "946d115f6d9836d062b694de5ce0503442aee50fa5f82097bdcbb3d91e8b6103",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/serialization.py": "222188149ad6092576a85d322209c4fecd99f43bb5e9dfd567ee5d0b0c153f65",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/temperature_conversion.py": "642cccf95a1fcd298d287aafd7d6575b54b8714044a7967e49eacc62cbc18b91",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/test_utils.py": "9e2f10bee209393d994ff7e88d52be381591ca9c4a43d75ac496c90441109f36",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/visual_logger.py": "93b6baae65e3789c9ae54e00caf4b546bed360ec77d20019940132ba54cefaf1",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/writer_lib.py": "107e13011c5620283bd638a797ca63d15dac94390c10a383dd4cb0947e050862",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/proto_parsers/device_info_parser.py": "6f96d511d4fa4da0c8da60790359785832621119fa88877728b0cc17e8982974",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/proto_parsers/observation_response_parser.py": "d455f513ed26ea9c34def719faa1f5e28c7605ad1ba1d079bfe41f7db539197e",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/proto_parsers/reward_info_parser.py": "4aeb02a68800253fd5752b3884745f7db54e62c9cdb12935883bd4bfa1e247a3",
+    "experiments/round2/baselines_20261202_v2/smart_buildings/smart_control/utils/proto_parsers/zone_info_parser.py": "c118ac2b9703a039324b5b80f74005767de2855c84c553e8349c931b270cf242",
+    "reports/scripts/run_fixed_price.py": "58af6d4a373d84077bc1b30b0d3ed5f145743e04660fcec9e86178a10761b02a",
+    "experiments/round2/fixed_price_20261224/levels.json": "0277f55c086344c7df940692d3eb98ee21ab5fa30c2726afbc1bc9f7beb09be3",
+    "experiments/round2/fresh_release_audit_20261222/plan.json": "a371aa427b68f1230b27ca6ac42472c45e524c3accde08494106297c53413ca5",
+    "reports/scripts/run_release_carryover.py": "7dc358dc810c57f003a55c07b9f18a0f1ac7339713943980af94d3e6cc698bf2",
+    "reports/scripts/analyze_release_carryover.py": "a0c6782b4a30f523e3069e12107b72df42b171109169cc87d9f7ed0dbb34f0af",
+    "reports/scripts/fixed_price_plan.py": "2e41d2b4c1741bb2982ca8c1b178d0da02391e279f6419a683cad9074e0b1af5",
+    "reports/scripts/fixed_price_levels.py": "fb03fbd156c4843932bbef8dd3dc4c912220f624447b58f6ba3ca612236436cc",
+    "reports/scripts/analyze_fixed_price.py": "22cf3c7b342394567c98726d072e2ec167b73c79a62d1943f129cc7d79e78be5",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014100__atlanta_4__elreyleon.json": "c648f474e1cea3ea09429103a1cacbeb1681c4a14f45e8d93a9668904e0634c6",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014200__atlanta_5__elreyleon.json": "a8fd5e513f113553d98288c8707b4cf15ca176f0bcd5a0ce3565bcbb6521239e",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014300__minneapolis_1__elreyleon.json": "bd22cf37926cbb8c07f24729d06d105f70d2fd6fd03ab53ec1e48385f10b2d56",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014100__fairbanks_2__elreyleon.json": "21f9334f3c161763a539c438e1fcebc60c8270d8676b6b90a6bc821a3b67e61b",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014200__denver_2__elreyleon.json": "d00fcff4ace3cf2f28a4103c54c69d14bbb20ca36a0ecbefeb6a629c86fc817a",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014300__phoenix_6__elreyleon.json": "44d5b0307a9033e0060110590e619ad1218a6c2799d0b5cfdb96fad9f5b8b4d8",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014101__atlanta_4__elreyleon.json": "46160fd5984540c8f0d1d88228ff216a6ce8d7043ec1002f9ea7e84b5446f5c6",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014200__minneapolis_7__elreyleon.json": "35dda514e9c2c5fe0f5c6a4feba38363982dae96e07e2f37ddd4c80161e9ec2d",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014300__singapore_3__elreyleon.json": "e99fb71a4760f4486836b92c4fa4daa8618a76a27b0d945c3a7457592b61cd1b",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014101__fairbanks_2__elreyleon.json": "560a0d72aa2ad566f65cd3abb4b7d2827fb1ea3d30a6e7ca680b27e0b28fd04c",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014201__atlanta_5__elreyleon.json": "fc94d8517c56004ce4850444b4bf8d604922ac554dba32347215fed51221d55e",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014305__minneapolis_1__elreyleon.json": "7a7dea8a81db5d3007ab57ea375eacdcfc1deec397ecd88ba3cf0a8530eb57f0",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014108__atlanta_4__elreyleon.json": "c888a72bd8229bf934c00cd11c60a85761cb5d01dc603fa88058334843b4f768",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014201__denver_2__elreyleon.json": "c06aa6020423a63b0ffbbbaa9df8af6272b0670ff436df1fb5ebcd9be4729027",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014305__phoenix_6__elreyleon.json": "56bba6a853552d343da53666743b5e6b7550701082f688a91645a0f0c04518c4",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014108__fairbanks_2__elreyleon.json": "bda725a81d1fe01ed5f259bce3f07481a888dec905a76d62f70bb2306c5473e3",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014201__minneapolis_7__elreyleon.json": "2ece7c0eff80275a0fce8b2bc09f90a839ff419623995852e85945ea89ab84fe",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014305__singapore_3__elreyleon.json": "2054af0853d3fa68c767a7697a8724662307e4bacfecf5ab5b40c1ad23c9780b",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014109__atlanta_4__elreyleon.json": "d7b6d6dd4cbea5e49cf3ee7fe1d0083eac5e6c825ddd85aa3a555e27b2173810",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014202__atlanta_5__elreyleon.json": "658bf08230bb83574eef785aac80df0f712337f17624f11951846f3404747076",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014308__minneapolis_1__elreyleon.json": "1476864b1ab5ae86c3e190f5e22db96109cd43aaf5f340cf2cd998abc4456626",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014109__fairbanks_2__elreyleon.json": "d2c895c0c01ca94ee3459e5486d57501d636dda56266350a91eda1b46a0d1e07",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014202__denver_2__elreyleon.json": "6fa8dd7dd6a659e999df1707960cb89f8f7d09ef1e2a3d5b235adc68f05a25bb",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014308__phoenix_6__elreyleon.json": "cec1b61c76e70ad2b915bdfb40bd3aef760dcddea6eb29ed8d7458e59fe7dd59",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014113__atlanta_4__elreyleon.json": "9b7b3647246b5e79a25fc15a0b59cc5f4ea45ffda4f86b1c7703ca6c2beb3224",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014202__minneapolis_7__elreyleon.json": "97d215d08dfdf53730e9429f3693bfe0f57bc2373025341712ec826a62ab1e62",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014308__singapore_3__elreyleon.json": "2af89142aa08d361c608eb6746d21e8340684d993a462ded367ee740ca71237e",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014113__fairbanks_2__elreyleon.json": "91be6f5f14007ee8c8ed831ee11a38b53ee3a0edd632205abc6161ec2eec7ab3",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014203__atlanta_5__elreyleon.json": "9a4b59672fa858712a666108ad20ff447074b42c1d48ab091eb095f8d57268de",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014310__minneapolis_1__elreyleon.json": "e7029076ef817a7c8622543f0d8a7bfe2a02761e3b52f12f1615eed6dce0378f",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014117__atlanta_4__elreyleon.json": "e8e953a4bf839436ae34a4481fe70e3afc31c1288acb9fbd33c9108afda428b2",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014203__denver_2__elreyleon.json": "e291dbc38234f97e83b1cf01c1038e03e45fdb95f91fe9ac820e79df714a9517",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014310__phoenix_6__elreyleon.json": "0d1f1f99257803677a46c4ee31903583e487427feef354b4e468efa4739ded4a",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014117__fairbanks_2__elreyleon.json": "234dbe6ad0135fcd96c016278c63713ec8f5625927d137375cc71ab5696b1fbc",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014203__minneapolis_7__elreyleon.json": "4808a813786b220896f3ccd0abd3a2ff9508942d5342bd729be4cdc7e9b0b581",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014310__singapore_3__elreyleon.json": "e6f2de21ad259a699433911667fde7a9e20a3892ef5299812c8305b3b1f57df1",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014208__atlanta_5__elreyleon.json": "0c0089c438064b608bfe348fe394599709ce9f4cfef3b7a00688e396fdb06555",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014311__minneapolis_1__elreyleon.json": "d3490e4ed79e52d104d567d06aaaab19428a9f75d0051005f763cbc1b5af332b",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014208__denver_2__elreyleon.json": "5c46fcd31f088b1c04184717894d051fb2851f2675c632fa5e1d305dadbd9d18",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014311__phoenix_6__elreyleon.json": "d21b54598d23b44a9bda0bcd7c93cc8129d00f7526c5df67e1460125625c39fd",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014208__minneapolis_7__elreyleon.json": "4438871558e06fd4e15ddc1742c44dade023c31b0b44f82041925173ada6eda5",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014311__singapore_3__elreyleon.json": "0f274a49c80700a45b1453c6326f5dee07ef29be5bddc849d96606f5d6044101",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014211__atlanta_5__elreyleon.json": "ec737bb5fc0a12895b74029e0542cb06809598a5ebc1bbbeb970fc7645165021",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014312__minneapolis_1__elreyleon.json": "7ad5664d50bcf01778c5f01c5c13c7414305fd43d182fc9ec07eac3ee81d9880",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014211__denver_2__elreyleon.json": "f7e36eba67f699fe9707aaacb6af6b529b986f44beb04e1dbff12d739add266a",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014312__phoenix_6__elreyleon.json": "74d2b2459261fbe8ca4b9d8cb3de378192c0533c382a51342443371018c9cbde",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014211__minneapolis_7__elreyleon.json": "bc51c6ea671772d8e8bb2cf615f6eb8a99a952fbd09a149de90d1ee0161d2348",
+    "experiments/round2/fresh_release_audit_20261222/runs/main__building_2027014312__singapore_3__elreyleon.json": "452ccb443de2a4201e45ce7937b2aa61ce9e14d67350efb993dcd0bc9b9e59c8"
+  },
+  "locked_at": "2026-12-24T19:20:39.803673+07:00",
+  "levels_x_published": [
+    2,
+    4
+  ],
+  "published_price_w_per_k": 34146.45207138393,
+  "tasks": [
+    {
+      "id": "building_2027014100__atlanta_4__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014100",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014100__atlanta_4__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014100",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014200__atlanta_5__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014200",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014200__atlanta_5__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014200",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014300__minneapolis_1__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014300",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014300__minneapolis_1__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014300",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014100__fairbanks_2__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014100",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014100__fairbanks_2__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014100",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014200__denver_2__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014200",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014200__denver_2__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014200",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014300__phoenix_6__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014300",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014300__phoenix_6__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014300",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014101__atlanta_4__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014101",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014101__atlanta_4__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014101",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014200__minneapolis_7__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014200",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014200__minneapolis_7__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014200",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014300__singapore_3__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014300",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014300__singapore_3__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014300",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014101__fairbanks_2__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014101",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014101__fairbanks_2__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014101",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014201__atlanta_5__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014201",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014201__atlanta_5__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014201",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014305__minneapolis_1__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014305",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014305__minneapolis_1__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014305",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014108__atlanta_4__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014108",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014108__atlanta_4__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014108",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014201__denver_2__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014201",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014201__denver_2__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014201",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014305__phoenix_6__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014305",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014305__phoenix_6__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014305",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014108__fairbanks_2__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014108",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014108__fairbanks_2__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014108",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014201__minneapolis_7__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014201",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014201__minneapolis_7__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014201",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014305__singapore_3__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014305",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014305__singapore_3__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014305",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014109__atlanta_4__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014109",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014109__atlanta_4__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014109",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014202__atlanta_5__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014202",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014202__atlanta_5__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014202",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014308__minneapolis_1__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014308",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014308__minneapolis_1__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014308",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014109__fairbanks_2__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014109",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014109__fairbanks_2__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014109",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014202__denver_2__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014202",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014202__denver_2__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014202",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014308__phoenix_6__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014308",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014308__phoenix_6__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014308",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014113__atlanta_4__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014113",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014113__atlanta_4__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014113",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014202__minneapolis_7__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014202",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014202__minneapolis_7__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014202",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014308__singapore_3__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014308",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014308__singapore_3__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014308",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014113__fairbanks_2__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014113",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014113__fairbanks_2__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014113",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014203__atlanta_5__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014203",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014203__atlanta_5__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014203",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014310__minneapolis_1__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014310",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014310__minneapolis_1__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014310",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014117__atlanta_4__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014117",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014117__atlanta_4__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014117",
+        "weather": "atlanta_4",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014203__denver_2__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014203",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014203__denver_2__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014203",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014310__phoenix_6__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014310",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014310__phoenix_6__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014310",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014117__fairbanks_2__x2",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014117",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014117__fairbanks_2__x4",
+      "case": {
+        "group": "fresh5",
+        "building": "building_2027014117",
+        "weather": "fairbanks_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh5"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014203__minneapolis_7__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014203",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014203__minneapolis_7__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014203",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014310__singapore_3__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014310",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014310__singapore_3__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014310",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014208__atlanta_5__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014208",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014208__atlanta_5__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014208",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014311__minneapolis_1__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014311",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014311__minneapolis_1__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014311",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014208__denver_2__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014208",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014208__denver_2__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014208",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014311__phoenix_6__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014311",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014311__phoenix_6__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014311",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014208__minneapolis_7__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014208",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014208__minneapolis_7__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014208",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014311__singapore_3__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014311",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014311__singapore_3__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014311",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014211__atlanta_5__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014211",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014211__atlanta_5__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014211",
+        "weather": "atlanta_5",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014312__minneapolis_1__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014312",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014312__minneapolis_1__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014312",
+        "weather": "minneapolis_1",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014211__denver_2__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014211",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014211__denver_2__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014211",
+        "weather": "denver_2",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014312__phoenix_6__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014312",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014312__phoenix_6__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014312",
+        "weather": "phoenix_6",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014211__minneapolis_7__x2",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014211",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014211__minneapolis_7__x4",
+      "case": {
+        "group": "fresh6",
+        "building": "building_2027014211",
+        "weather": "minneapolis_7",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh6"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014312__singapore_3__x2",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014312",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x2",
+      "level": 2,
+      "steps": 8640
+    },
+    {
+      "id": "building_2027014312__singapore_3__x4",
+      "case": {
+        "group": "fresh7",
+        "building": "building_2027014312",
+        "weather": "singapore_3",
+        "scenarios": "smart_buildings/holdout_split_m1_20261220_fresh7"
+      },
+      "arm": "x4",
+      "level": 4,
+      "steps": 8640
+    }
+  ],
+  "question": "The controller weighs energy against discomfort with one number, the comfort price: one kelvin outside the temperature band in one zone counts as much as 34,146 W of heat. This is the published price, the value in the public notebook. Our combined guard lets this price rise, for each air handler, while one of its zones stays outside the band. Is this adaptation needed, or does a higher fixed price do as well?",
+  "notation": "2x, 4x and 8x stand for two, four and eight times the published price.",
+  "arms": {
+    "x2": "The combined guard (adaptive price and delayed release, M1+R2 in the records) with one change: the price of every air handler stays at 2x from the first step to the last.",
+    "x4": "The same at 4x.",
+    "stored": "Runs that already exist on the same 48 cases: the unchanged controller (published price, its own release of empty rooms), the combined guard as it is, called adaptive here, and the reference Hot Loop Full."
+  },
+  "why_these_levels": "Doubling steps from the published price. Before the lock we solved the decisions of the unchanged controller again at other prices (levels.json), on the 18 cases of another cohort: Fresh-6 of the paper, buildings 2027015100 to 2027015302 in price_release_20261223, not the group that the task list of this plan calls fresh6. None of them is in this test. We take 16x as the largest possible effect. In the next step, 2x gives 81% of its cut in comfort loss and 70% of its added energy and carbon cost; 4x gives 99% and 94%, 8x almost 100% and 98%. 8x, the cap of the adaptive price, would therefore do nearly the same as 4x and was left out. No price between 1x and 2x is run, although the adaptive price was below 2x in 91% of its values on Fresh-6 and 1.5x already gives 58% and 46% of the largest effect. This favours the adaptive price.",
+  "why_these_cases": "Fresh-5 is the largest cohort of new buildings and the only one with all six climates. We chose it knowing the results of the adaptive arm: -1.53% here, -1.25% over all 108 cases of Fresh-1 to Fresh-5, +0.74% on Fresh-1. The cases are not new for the guard, but its rule was frozen on 8 December 2026, before these buildings were generated on 20 December, and has not changed since. The two fixed levels were chosen on 24 December, after these results were known and without any complete run at a higher fixed price.",
+  "definitions": {
+    "pooled_loss": "Sum of the loss over the 48 cases.",
+    "better_fixed_price": "The level with the lower pooled loss. It is picked after the runs, which favours the fixed price.",
+    "value": "adaptive_vs_better_fixed_pct: pooled loss of the adaptive arm divided by that of the better fixed price, minus 1, in percent.",
+    "breach": "A case whose loss is more than 3% above that of the reference.",
+    "pass_rule": "The rule of the paper for a guarded controller: no breach, and a pooled loss at least 1% below that of the reference.",
+    "interval": "95% percentile interval from 10,000 draws of the 18 buildings, all cases and arms of a building together. The better level is picked again in every draw."
+  },
+  "known_before_lock": [
+    "Adaptive arm on these 48 cases against the unchanged controller: pooled loss -1.53% (95% interval -2.37 to -0.47). The comfort loss falls by 3.99% and the energy and carbon cost rises by 2.46%, both in percent of the pooled loss of the unchanged controller. The loss is lower in 21 cases and higher in 27. Breaches fall from 7 to 1, an Atlanta case at +4.58%, so the adaptive arm does not meet the pass rule here.",
+    "By the highest price that the adaptive arm reached in a case: 8x in 16 cases, which hold 59% of the pooled loss of the unchanged controller (their loss changes by -2.49%); between 2x and 8x in 15 cases (-0.97%); at most 2x in 17 cases (+1.17%, probably because the delayed release saves less than the release of the unchanged controller).",
+    "Because these runs exist, the prediction holds exactly if neither fixed price lowers the pooled loss of the unchanged controller by 1.529% or more.",
+    "Three of the 48 cases were replayed earlier at the published price, and single decisions were solved again at up to 4x. In building_2027014109 (atlanta_4) and building_2027014300 (singapore_3), the air valve of the zone in which an earlier release had added the most discomfort opens fully from 2.5x on. In building_2027014300 (minneapolis_1) it stays at 61% from 1.5x to 4x, and on the costliest morning 2x and 4x give the same heating.",
+    "In levels.json, the added energy and carbon cost is larger than the avoided comfort loss at both levels (2.13 against 0.69% of the loss at 2x, 2.85 against 0.84% at 4x). This calculation looks one step ahead and cannot say which price is best: in the 30-day runs on Fresh-6, the adaptive price (there without the delayed release) cut the comfort loss by 1.44% and added 0.67% of energy and carbon cost.",
+    "On Fresh-6 the adaptive price was on average 1.34x while people were in the building, exactly 1x in 81% of the values and above 4x in 5%. Both fixed levels therefore charge more than the adaptive price in most steps.",
+    "Sigalov and Antsev report for their own controller that the loss rises by 0.4% at twice its comfort price, by 0.8% at four times and by 21% at half of it. A heavier price on discomfort that persists raised it by 3 to 10%.",
+    "Harness tests before the lock ran the first 600 steps of building_2027014109 in atlanta_4 at 4x. They compared the commands with a separate calculation and printed no loss.",
+    "Not known: any complete run of this controller at a fixed price other than the published one, on these or other cases."
+  ],
+  "prediction": "The pooled loss with the adaptive price is lower than with either fixed price (adaptive_vs_better_fixed_pct < 0).",
+  "decision": "The value over all 48 cases decides between held and failed; a tie counts as failed. If its interval contains 0, the paper says so next to the outcome. No further level will be run to change this outcome; if one is run later, the paper reports it as a separate test.",
+  "reading": {
+    "held": "The paper keeps the adaptive price and gives both fixed prices next to it. This covers these two levels only: if 2x is the better one, the best fixed price may lie below it, and the paper says that it was not run.",
+    "failed": "The paper says that on these cases the better of the two fixed prices costs no more than the adaptive price, so the test shows no gain from the adaptation, and that a fixed price is simpler. The adaptive price stays in the paper as the version that ran on the other cohorts. The intervals against each level alone stand next to the outcome, because picking the better level moves the interval up.",
+    "not_separated": "If the interval contains 0, whatever the outcome, the paper says that the test does not separate the two kinds of price and that a fixed one is simpler.",
+    "breaches": "Held or failed rests on the pooled loss alone. The breaches of all arms stand next to it, and whether an arm meets the pass rule. If the version with the lower pooled loss leaves more breaches than the other, the paper recommends neither and says which one costs less and which one protects better. If a fixed price leaves one breach or none, the paper says that the fall from 7 breaches does not need an adaptive price."
+  },
+  "secondary": [
+    "Change of the pooled loss, comfort loss, and energy and carbon cost of every arm against the unchanged controller, and of the pooled loss against the reference, with intervals; adaptive arm against each fixed price.",
+    "Breaches, worst case and pass rule of every arm; cases in which an arm has a higher loss than the unchanged controller; cases in which the adaptive arm has a lower loss than each fixed price.",
+    "The same changes by weather window, by the highest price that the adaptive arm reached (8x, between 2x and 8x, at most 2x), and by case.",
+    "The value of the prediction with each building left out, and the mean over the cases of the change of the adaptive arm against each fixed price.",
+    "What the better of the two levels in each case would give, a choice that nobody can make in advance.",
+    "Released and false steps of the fixed-price arms and of the unchanged controller, and the counts of the delayed release in all guarded arms, to see whether anything other than the price differs."
+  ],
+  "reporting": "The outcome appears in the paper with its value and interval, held or failed, in the table of predictions and in the section on the guards. The secondary values go into fixed_price_evidence.json. No outcome is computed before all 96 runs are complete. If a run cannot be completed, the paper says which and why and gives no outcome.",
+  "retry": "Runs are deterministic. A run that exits with an error is repeated unchanged, at most 2 attempts each time the queue is started. A finished run is never repeated."
+}
